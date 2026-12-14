@@ -4,6 +4,8 @@
 
 ## 시뮬레이션과 궤적 변환
 
+[시뮬레이션 파일 안내와 CSV 열 설명](simulation/README.md)
+
 | 단계 | 현재 결과 |
 | --- | --- |
 | IMLE-VLA 정책 실행 | 공개 LIBERO 체크포인트 `imle_vla_libero_h10_overall`을 추가 학습 없이 실행 |
