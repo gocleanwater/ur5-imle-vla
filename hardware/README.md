@@ -5,8 +5,8 @@
 | 장비 | 모델 및 버전 |
 | --- | --- |
 | 로봇팔 | Universal Robots UR5. 명판상 세부 모델 확인 필요 |
-| 로봇 컨트롤러 소프트웨어 | PolyScope / URSoftware `3.15.8.106339` (2026-12-07 확인) |
-| 안전 프로세서 | URSafetyA `3.5.2`, URSafetyB `3.5.4` (업데이트 후 확인) |
+| 로봇 컨트롤러 소프트웨어 | PolyScope / URSoftware `3.15.8.106339` |
+| 안전 프로세서 | URSafetyA `3.5.2`, URSafetyB `3.5.4` |
 | 그리퍼 | Robotiq 2F Adaptive Gripper. 세부 모델(2F-85 또는 2F-140), 그리퍼 펌웨어, Robotiq URCap 버전 확인 필요 |
 
 [Universal Robots PolyScope 3.15 릴리스 노트](https://www.universal-robots.com/articles/ur/release-notes/release-note-software-version-315xx/) · [Robotiq 2F 매뉴얼](https://assets.robotiq.com/website-assets/support_documents/document/2F-85_2F-140_UR_PDF_20210623.pdf)
