@@ -16,10 +16,10 @@
 
 UR5에 장착한 Robotiq 2F-85 그리퍼에 Arducam B044601 카메라를 다는 마운트입니다. 파일명을 누르면 GitHub의 3D 뷰어로 열립니다.
 
-| 앞 클램프 | 하단 클램프 | 뒤쪽 프레임 |
+| 앞 클램프 (20°) | 하단 클램프 | 뒤쪽 프레임 |
 | :-: | :-: | :-: |
-| <img src="assets/mount-front-clamp-35mm.png" width="260" alt="앞 클램프 3D 모델"> | <img src="assets/mount-lower-clamp.png" width="260" alt="하단 클램프 3D 모델"> | <img src="assets/mount-rear-frame-35mm.png" width="260" alt="뒤쪽 프레임 3D 모델"> |
-| [`front_clamp_35mm.stl`](hardware/camera-mount/stl/front_clamp_35mm.stl) | [`lower_clamp.stl`](hardware/camera-mount/stl/lower_clamp.stl) | [`rear_frame_35mm.stl`](hardware/camera-mount/stl/rear_frame_35mm.stl) |
+| <img src="assets/mount-front-clamp-35mm.png" width="260" alt="20° 기울인 앞 클램프 3D 모델"> | <img src="assets/mount-lower-clamp.png" width="260" alt="하단 클램프 3D 모델"> | <img src="assets/mount-rear-frame-35mm.png" width="260" alt="뒤쪽 프레임 3D 모델"> |
+| [`front_clamp_35mm_tilt20_inward_flat.stl`](hardware/camera-mount/stl/front_clamp_35mm_tilt20_inward_flat.stl) | [`lower_clamp.stl`](hardware/camera-mount/stl/lower_clamp.stl) | [`rear_frame_35mm.stl`](hardware/camera-mount/stl/rear_frame_35mm.stl) |
 
 부품 크기와 로봇·카메라·서버 사양은 [실험 장비 문서](hardware/README.md)에 있습니다.
 

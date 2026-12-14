@@ -41,7 +41,7 @@
 
 | 미리보기 | 부품 | 크기 (mm) |
 | :-: | --- | --- |
-| <img src="../assets/mount-front-clamp-35mm.png" width="200" alt="앞 클램프 3D 모델"> | **앞 클램프**<br>[`front_clamp_35mm.stl`](camera-mount/stl/front_clamp_35mm.stl) | 111.2 × 96.2 × 18.0 |
+| <img src="../assets/mount-front-clamp-35mm.png" width="200" alt="20° 기울인 앞 클램프 3D 모델"> | **앞 클램프 (20°)**<br>[`front_clamp_35mm_tilt20_inward_flat.stl`](camera-mount/stl/front_clamp_35mm_tilt20_inward_flat.stl) | 111.2 × 95.3 × 25.5 |
 | <img src="../assets/mount-lower-clamp.png" width="200" alt="하단 클램프 3D 모델"> | **하단 클램프**<br>[`lower_clamp.stl`](camera-mount/stl/lower_clamp.stl) | 111.2 × 44.3 × 18.0 |
 | <img src="../assets/mount-rear-frame-35mm.png" width="200" alt="뒤쪽 프레임 3D 모델"> | **뒤쪽 프레임**<br>[`rear_frame_35mm.stl`](camera-mount/stl/rear_frame_35mm.stl) | 62.9 × 46.9 × 6.0 |
 
