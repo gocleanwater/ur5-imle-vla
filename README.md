@@ -35,7 +35,7 @@
 
 [로봇팔·그리퍼·카메라 모델과 서버 사양](hardware/README.md)
 
-UR5와 Robotiq 2F 그리퍼에 Arducam B044601 카메라를 장착하기 위한 마운트를 설계했습니다. [출력용 STL 폴더](hardware/camera-mount/stl/)에 세 부품이 있습니다.
+UR5와 Robotiq 2F-85 그리퍼에 Arducam B044601 카메라를 장착하기 위한 마운트를 설계했습니다. [출력용 STL 폴더](hardware/camera-mount/stl/)에 세 부품이 있습니다.
 
 | 부품 | 출력 파일 |
 | --- | --- |
