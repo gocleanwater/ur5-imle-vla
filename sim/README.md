@@ -73,7 +73,7 @@ IMLE-VLA 저자들이 공개한 가중치 가운데 LIBERO로 학습한 `imle_vl
 
 ## 실행
 
-MuJoCo 3.8, robosuite 1.4(2F-85 모델), ROS 2 Jazzy의 `ur_description`, 그리고 [IMLE-VLA](https://github.com/kianhk6/IMLE-VLA)의 `lerobot` 환경에서 실행했습니다. 추론은 NVIDIA TITAN RTX 24 GB에서 했습니다. 모델을 불러올 때 RAM을 15 GB 이상 쓰므로 RAM 32 GB 서버에서는 모델을 한 번에 하나만 실행합니다. 두 개를 동시에 불러왔을 때 메모리 부족으로 한쪽이 종료된 적이 있습니다.
+MuJoCo 3.8, robosuite 1.4(2F-85 모델), ROS 2 Jazzy의 `ur_description`, 그리고 [IMLE-VLA](https://github.com/kianhk6/IMLE-VLA)의 `lerobot` 환경에서 실행했습니다. 추론은 NVIDIA TITAN RTX 24 GB에서 했습니다.
 
 ```bash
 # 시연 기록: ~/ur5-runs/push_t/<episode_id>/에 저장하고 바로 검증
