@@ -31,7 +31,9 @@
 | 접시 옆의 그릇 들어 옮기기 | [Spatial 08](simulation/franka/videos/libero-spatial-08.mp4?raw=true) |
 | 나무 수납장 위의 그릇 들어 옮기기 | [Spatial 09](simulation/franka/videos/libero-spatial-09.mp4?raw=true) |
 
-## 카메라와 3D 프린팅
+## 실험 장비와 3D 프린팅
+
+[로봇팔·그리퍼·카메라 모델과 서버 사양](hardware/README.md)
 
 UR5와 Robotiq 2F 그리퍼에 Arducam B044601 카메라를 장착하기 위한 마운트를 설계했습니다. [출력용 STL 폴더](hardware/camera-mount/stl/)에 세 부품이 있습니다.
 
