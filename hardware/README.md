@@ -1,36 +1,66 @@
 # 실험 장비
 
+[← 처음으로](../README.md)
+
+- [로봇팔과 그리퍼](#로봇팔과-그리퍼)
+- [카메라와 마운트](#카메라와-마운트)
+- [시뮬레이션 서버](#시뮬레이션-서버)
+
 ## 로봇팔과 그리퍼
 
 | 장비 | 모델 및 버전 |
 | --- | --- |
-| 로봇팔 | Universal Robots UR5. 명판상 세부 모델 확인 필요 |
+| 로봇팔 | Universal Robots UR5 (CB-Series) |
 | 로봇 컨트롤러 소프트웨어 | PolyScope / URSoftware `3.15.8.106339` |
 | 안전 프로세서 | URSafetyA `3.5.2`, URSafetyB `3.5.4` |
 | 그리퍼 | Robotiq 2F-85 Adaptive Gripper |
 | 그리퍼 펌웨어 | `GC3-1.6.9` |
-| 그리퍼 드라이버 | `DCU-2.0.0`. PolyScope에 설치된 Robotiq URCap 패키지 버전은 별도 확인 필요 |
+| 그리퍼 드라이버 | `DCU-2.0.0` |
 
-[Universal Robots PolyScope 3.15 릴리스 노트](https://www.universal-robots.com/articles/ur/release-notes/release-note-software-version-315xx/) · [Robotiq 2F 매뉴얼](https://assets.robotiq.com/website-assets/support_documents/document/2F-85_2F-140_UR_PDF_20210623.pdf)
+로봇팔의 CB-Series 구분은 PolyScope 3.x 버전을 근거로 적었습니다.
+
+**참고 문서** · [PolyScope 3.15 릴리스 노트](https://www.universal-robots.com/articles/ur/release-notes/release-note-software-version-315xx/) · [Robotiq 2F 매뉴얼](https://assets.robotiq.com/website-assets/support_documents/document/2F-85_2F-140_UR_PDF_20210623.pdf)
 
 ## 카메라와 마운트
 
-- **카메라 모델** · Arducam **B044601**. 마운트 설계에 사용한 모델이며, 설치된 카메라의 펌웨어 버전은 확인이 필요하다.
-- **제조사 사양** · 8 MP 컬러 USB UVC 카메라 모듈, 3264 × 2448, 광각 M12 렌즈, HDR 지원. [Arducam 제품 사양](https://www.arducam.com/8mp-imx179-usb-camera-module-with-wide-angle-115h-m12-lens-for-windows-linux-android-and-mac-os.html)
-- **출력용 마운트** · 앞 클램프, 하단 클램프, 뒤쪽 프레임. [STL 파일 3개](camera-mount/stl/)
+### 카메라
+
+| 항목 | 제조사 사양 |
+| --- | --- |
+| 모델 | Arducam **B044601** |
+| 방식 | 8 MP 컬러 USB UVC 카메라 모듈 |
+| 최대 해상도 | 3264 × 2448 |
+| 렌즈 | 광각 M12 (수평 화각 115°) |
+| HDR | 지원 |
+
+**참고 문서** · [Arducam 제품 사양](https://www.arducam.com/8mp-imx179-usb-camera-module-with-wide-angle-115h-m12-lens-for-windows-linux-android-and-mac-os.html)
+
+### 출력용 부품
+
+| 미리보기 | 부품 | 크기 (mm) |
+| :-: | --- | --- |
+| <img src="../assets/mount-front-clamp-35mm.png" width="200" alt="앞 클램프 3D 모델"> | **앞 클램프**<br>[`front_clamp_35mm.stl`](camera-mount/stl/front_clamp_35mm.stl) | 111.2 × 96.2 × 18.0 |
+| <img src="../assets/mount-lower-clamp.png" width="200" alt="하단 클램프 3D 모델"> | **하단 클램프**<br>[`lower_clamp.stl`](camera-mount/stl/lower_clamp.stl) | 111.2 × 44.3 × 18.0 |
+| <img src="../assets/mount-rear-frame-35mm.png" width="200" alt="뒤쪽 프레임 3D 모델"> | **뒤쪽 프레임**<br>[`rear_frame_35mm.stl`](camera-mount/stl/rear_frame_35mm.stl) | 62.9 × 46.9 × 6.0 |
+
+STL에는 단위 정보가 없으므로 슬라이서에서 **mm**로 불러오세요. 크기는 STL 파일의 외곽 치수입니다.
 
 ## 시뮬레이션 서버
 
-IMLE-VLA 시뮬레이션 및 추론에 사용하는 서버 구성이다.
+IMLE-VLA 추론과 Franka의 LIBERO 평가에 사용한 서버입니다.
 
 | 항목 | 사양 |
 | --- | --- |
-| 운영체제 | Ubuntu 24.04.5 LTS, x86_64 |
-| Linux 커널 | `7.0.0-44-generic` |
-| CPU | AMD Ryzen 7 PRO 4750G, 8코어 16스레드 |
-| 메모리 | 32 GB (8 GB 모듈 4개) |
 | 추론용 GPU | NVIDIA TITAN RTX 24 GB |
 | NVIDIA 드라이버 | `580.196.07` |
-| 스토리지 | NVMe 디스크 931.5 GiB |
+| CPU | AMD Ryzen 7 PRO 4750G, 8코어 16스레드 |
+| 메모리 | 32 GB (8 GB × 4) |
+| 스토리지 | NVMe 931.5 GiB |
+| 운영체제 | Ubuntu 24.04.5 LTS, x86_64 |
+| Linux 커널 | `7.0.0-44-generic` |
 
-Franka의 LIBERO 평가에는 TITAN RTX를 사용했다. [시뮬레이션 영상](../simulation/franka/videos/)
+## 확인이 필요한 항목
+
+- [ ] UR5 명판의 세부 모델
+- [ ] PolyScope에 설치된 Robotiq URCap 패키지 버전
+- [ ] 설치된 카메라의 펌웨어 버전
