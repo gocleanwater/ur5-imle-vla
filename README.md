@@ -15,6 +15,16 @@
 
 궤적은 시뮬레이터에서 관측한 Franka의 손끝 자세를 사용합니다. UR5용 CSV에는 시점별 목표 위치·방향과 계산한 관절각이 들어 있습니다.
 
+## 접시 밀기 궤적 CSV
+
+세 파일은 [접시 밀기 영상](simulation/franka/videos/libero-goal-05-plate-push.mp4?raw=true)에 대응하는 120개 샘플을 담고 있습니다.
+
+| 데이터 | 내용 |
+| --- | --- |
+| [Franka TCP 원본](simulation/franka/trajectories/tcp.csv) | 시뮬레이션 시각, 실제 손끝 위치·방향, 손가락 상태와 그리퍼 명령 |
+| [UR5 변환 경로](simulation/ur5/trajectories/ur5_tcp_preview.csv) | Franka 원본의 위치 이동량을 20%로 줄인 UR5 목표 자세 |
+| [UR5 역기구학 결과](simulation/ur5/trajectories/ur5_ik_checked.csv) | 각 UR5 목표 자세에 대응하는 여섯 관절의 목표각 |
+
 ## Franka 시뮬레이션 영상
 
 | 작업 | 영상 |
@@ -46,8 +56,7 @@ UR5와 Robotiq 2F-85 그리퍼에 Arducam B044601 카메라를 장착하기 위�
 ## 공개 예정 자료
 
 - LIBERO 평가 결과
-- Franka 손끝 궤적 기록 스크립트와 접시 밀기 CSV
-- UR5 목표 자세 및 역기구학 결과 CSV
+- Franka 손끝 궤적 기록 스크립트
 - 카메라 마운트 조립 자료
 
 ## 사용한 프로젝트
