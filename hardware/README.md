@@ -2,14 +2,14 @@
 
 ## 로봇팔과 그리퍼
 
-| 장비 | 모델 및 버전 | 확인 근거 |
-| --- | --- | --- |
-| 로봇팔 | Universal Robots UR5 | 프로젝트 장비 명칭. 로봇 본체와 제어함의 명판상 세부 모델은 확인 필요 |
-| 로봇 컨트롤러 소프트웨어 | PolyScope / URSoftware `3.15.8.106339` | 2026-12-07 업데이트 직후 Dashboard Server에서 확인 |
-| 안전 프로세서 | URSafetyA `3.5.2`, URSafetyB `3.5.4` | 업데이트 전 티치 펜던트에 표시된 버전. 업데이트 후 버전은 확인 필요 |
-| 그리퍼 | Robotiq 2F Adaptive Gripper | 제품 라벨로 시리즈 확인. 세부 모델(2F-85 또는 2F-140), 그리퍼 펌웨어, Robotiq URCap 버전은 확인 필요 |
+| 장비 | 모델 및 버전 |
+| --- | --- |
+| 로봇팔 | Universal Robots UR5. 명판상 세부 모델 확인 필요 |
+| 로봇 컨트롤러 소프트웨어 | PolyScope / URSoftware `3.15.8.106339` (2026-12-07 확인) |
+| 안전 프로세서 | 업데이트 후 버전 미확인. 업데이트 전에는 URSafetyA `3.5.2`, URSafetyB `3.5.4` |
+| 그리퍼 | Robotiq 2F Adaptive Gripper. 세부 모델(2F-85 또는 2F-140), 그리퍼 펌웨어, Robotiq URCap 버전 확인 필요 |
 
-2026-12-14에 컨트롤러를 다시 조회했으나 응답을 받지 못했다. 위 소프트웨어 버전은 마지막으로 확인한 값이다. [Universal Robots PolyScope 3.15 릴리스 노트](https://www.universal-robots.com/articles/ur/release-notes/release-note-software-version-315xx/) · [Robotiq 2F 매뉴얼](https://assets.robotiq.com/website-assets/support_documents/document/2F-85_2F-140_UR_PDF_20210623.pdf)
+2026-12-14 원격 조회에서 컨트롤러 응답을 받지 못했다. [Universal Robots PolyScope 3.15 릴리스 노트](https://www.universal-robots.com/articles/ur/release-notes/release-note-software-version-315xx/) · [Robotiq 2F 매뉴얼](https://assets.robotiq.com/website-assets/support_documents/document/2F-85_2F-140_UR_PDF_20210623.pdf)
 
 ## 카메라와 마운트
 
