@@ -1,0 +1,61 @@
+view,variant,step,phase,prompt,samples,x_mean_mm,y_mean_mm,z_mean_mm,x_std_mm,y_std_mm,z_std_mm
+recorded,normal,0,settle,push the red block to the green area,16,51.4,175.4,-128.8,5.8,7.7,3.6
+recorded,normal,0,settle,push the T-shaped block to the green target,16,33.5,199.5,-101.3,4.9,7.4,3.1
+recorded,normal,0,settle,push the plate to the front of the stove,16,159.6,213.1,-119.5,6.3,8.5,3.9
+recorded,mirrored,0,settle,push the red block to the green area,16,-3.5,75.1,-129.0,5.1,4.9,4.0
+recorded,mirrored,0,settle,push the T-shaped block to the green target,16,-6.3,76.2,-84.8,2.8,4.1,3.5
+recorded,mirrored,0,settle,push the plate to the front of the stove,16,73.9,36.5,-132.4,10.8,6.2,7.1
+recorded,normal,200,descend,push the red block to the green area,16,15.6,210.5,-108.7,3.8,7.6,3.3
+recorded,normal,200,descend,push the T-shaped block to the green target,16,8.2,215.3,-85.1,3.1,6.9,3.0
+recorded,normal,200,descend,push the plate to the front of the stove,16,87.0,264.1,-112.4,5.7,7.9,3.4
+recorded,mirrored,200,descend,push the red block to the green area,16,31.2,108.5,-103.7,5.9,4.1,3.2
+recorded,mirrored,200,descend,push the T-shaped block to the green target,16,13.2,103.3,-69.7,3.2,3.3,2.7
+recorded,mirrored,200,descend,push the plate to the front of the stove,16,97.2,93.2,-125.0,11.0,6.7,6.0
+recorded,normal,350,approach,push the red block to the green area,16,-12.4,267.8,-78.3,2.0,5.8,3.1
+recorded,normal,350,approach,push the T-shaped block to the green target,16,-19.2,268.4,-67.4,1.9,5.7,2.9
+recorded,normal,350,approach,push the plate to the front of the stove,16,13.7,323.0,-100.3,3.4,5.2,3.0
+recorded,mirrored,350,approach,push the red block to the green area,16,-64.0,90.3,-73.0,4.7,3.1,2.6
+recorded,mirrored,350,approach,push the T-shaped block to the green target,16,-38.0,76.6,-54.2,2.8,2.6,2.3
+recorded,mirrored,350,approach,push the plate to the front of the stove,16,-45.1,68.6,-78.0,12.2,5.3,6.2
+recorded,normal,500,approach,push the red block to the green area,16,-13.2,257.7,-81.8,1.8,5.8,2.8
+recorded,normal,500,approach,push the T-shaped block to the green target,16,-17.2,248.8,-71.8,1.8,5.8,2.3
+recorded,normal,500,approach,push the plate to the front of the stove,16,31.7,315.7,-112.0,3.4,5.6,2.8
+recorded,mirrored,500,approach,push the red block to the green area,16,-48.6,105.8,-64.8,3.8,2.9,2.6
+recorded,mirrored,500,approach,push the T-shaped block to the green target,16,-21.6,84.7,-37.4,2.8,2.6,2.5
+recorded,mirrored,500,approach,push the plate to the front of the stove,16,-22.7,93.4,-67.5,9.6,5.5,5.1
+recorded,normal,667,push,push the red block to the green area,16,-18.7,253.3,-84.3,2.3,6.3,2.9
+recorded,normal,667,push,push the T-shaped block to the green target,16,-20.7,246.6,-73.8,2.3,6.3,2.5
+recorded,normal,667,push,push the plate to the front of the stove,16,25.7,317.9,-119.0,3.5,6.2,2.7
+recorded,mirrored,667,push,push the red block to the green area,16,-35.9,111.9,-68.9,3.9,3.1,2.5
+recorded,mirrored,667,push,push the T-shaped block to the green target,16,-18.9,89.6,-43.4,2.6,2.6,2.6
+recorded,mirrored,667,push,push the plate to the front of the stove,16,-3.5,88.3,-78.5,10.2,6.2,5.8
+recorded,normal,900,push,push the red block to the green area,16,-24.2,273.5,-94.6,1.8,5.7,2.6
+recorded,normal,900,push,push the T-shaped block to the green target,16,-27.3,263.2,-85.0,2.0,5.4,2.4
+recorded,normal,900,push,push the plate to the front of the stove,16,14.2,322.6,-130.2,3.1,5.8,2.9
+recorded,mirrored,900,push,push the red block to the green area,16,-39.5,127.3,-76.2,3.5,4.5,2.5
+recorded,mirrored,900,push,push the T-shaped block to the green target,16,-24.6,102.2,-46.3,2.4,3.7,2.7
+recorded,mirrored,900,push,push the plate to the front of the stove,16,-8.9,65.9,-95.5,10.0,7.2,6.2
+libero,normal,0,settle,push the red block to the green area,16,17.4,262.0,57.6,1.9,5.1,7.4
+libero,normal,0,settle,push the T-shaped block to the green target,16,9.1,239.4,91.5,1.7,4.2,6.4
+libero,normal,0,settle,push the plate to the front of the stove,16,15.8,355.5,-80.0,1.8,3.8,6.0
+libero,mirrored,0,settle,push the red block to the green area,16,-35.2,322.1,16.4,2.4,7.0,7.8
+libero,mirrored,0,settle,push the T-shaped block to the green target,16,-29.6,296.0,65.3,2.0,7.5,7.4
+libero,mirrored,0,settle,push the plate to the front of the stove,16,-94.4,421.2,-80.5,2.1,4.2,3.4
+libero,normal,200,descend,push the red block to the green area,16,10.1,222.1,62.6,1.7,5.1,6.3
+libero,normal,200,descend,push the T-shaped block to the green target,16,0.7,213.7,90.4,1.4,4.9,5.2
+libero,normal,200,descend,push the plate to the front of the stove,16,-2.5,348.5,-63.0,1.3,4.1,6.1
+libero,mirrored,200,descend,push the red block to the green area,16,-55.5,320.0,-9.9,3.0,7.4,7.7
+libero,mirrored,200,descend,push the T-shaped block to the green target,16,-52.6,307.6,35.0,2.5,8.0,8.2
+libero,mirrored,200,descend,push the plate to the front of the stove,16,-117.0,424.7,-97.3,1.7,3.7,3.2
+libero,normal,350,approach,push the red block to the green area,16,42.5,241.5,188.3,1.7,4.9,5.8
+libero,normal,350,approach,push the T-shaped block to the green target,16,22.1,234.2,199.5,1.2,4.7,4.7
+libero,normal,350,approach,push the plate to the front of the stove,16,5.6,352.0,56.2,1.6,4.0,7.3
+libero,mirrored,350,approach,push the red block to the green area,16,-27.9,274.8,79.6,2.1,8.2,8.0
+libero,mirrored,350,approach,push the T-shaped block to the green target,16,-34.6,255.8,114.1,2.0,7.1,7.8
+libero,mirrored,350,approach,push the plate to the front of the stove,16,-97.8,434.2,-58.9,1.8,4.9,4.2
+libero,normal,500,approach,push the red block to the green area,16,25.1,293.9,72.8,1.7,4.6,5.6
+libero,normal,500,approach,push the T-shaped block to the green target,16,17.3,293.8,108.2,1.7,5.3,6.2
+libero,normal,500,approach,push the plate to the front of the stove,16,1.7,359.0,-33.3,1.7,3.6,5.5
+libero,mirrored,500,approach,push the red block to the green area,16,-37.5,297.3,24.0,3.1,7.3,8.6
+libero,mirrored,500,approach,push the T-shaped block to the green target,16,-37.7,286.6,61.9,3.0,7.1,9.1
+libero,mirrored,500,approach,push the plate to the front of the stove,16,-105.6,422.4,-75.2,1.5,3.5,3.7
