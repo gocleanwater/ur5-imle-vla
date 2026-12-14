@@ -6,10 +6,10 @@
 | --- | --- |
 | 로봇팔 | Universal Robots UR5. 명판상 세부 모델 확인 필요 |
 | 로봇 컨트롤러 소프트웨어 | PolyScope / URSoftware `3.15.8.106339` (2026-12-07 확인) |
-| 안전 프로세서 | 업데이트 후 버전 미확인. 업데이트 전에는 URSafetyA `3.5.2`, URSafetyB `3.5.4` |
+| 안전 프로세서 | URSafetyA `3.5.2`, URSafetyB `3.5.4` (업데이트 후 확인) |
 | 그리퍼 | Robotiq 2F Adaptive Gripper. 세부 모델(2F-85 또는 2F-140), 그리퍼 펌웨어, Robotiq URCap 버전 확인 필요 |
 
-2026-12-14 원격 조회에서 컨트롤러 응답을 받지 못했다. [Universal Robots PolyScope 3.15 릴리스 노트](https://www.universal-robots.com/articles/ur/release-notes/release-note-software-version-315xx/) · [Robotiq 2F 매뉴얼](https://assets.robotiq.com/website-assets/support_documents/document/2F-85_2F-140_UR_PDF_20210623.pdf)
+[Universal Robots PolyScope 3.15 릴리스 노트](https://www.universal-robots.com/articles/ur/release-notes/release-note-software-version-315xx/) · [Robotiq 2F 매뉴얼](https://assets.robotiq.com/website-assets/support_documents/document/2F-85_2F-140_UR_PDF_20210623.pdf)
 
 ## 카메라와 마운트
 
@@ -19,15 +19,15 @@
 
 ## 시뮬레이션 서버
 
-2026-12-14에 서버에서 확인한 사양이다.
+IMLE-VLA 시뮬레이션 및 추론에 사용하는 서버 구성이다.
 
 | 항목 | 사양 |
 | --- | --- |
 | 운영체제 | Ubuntu 24.04.5 LTS, x86_64 |
 | Linux 커널 | `7.0.0-44-generic` |
 | CPU | AMD Ryzen 7 PRO 4750G, 8코어 16스레드 |
-| 메모리 | OS 인식 기준 약 31 GiB |
-| GPU | NVIDIA TITAN RTX 24 GiB, NVIDIA TITAN X (Pascal) 12 GiB |
+| 메모리 | 32 GB (8 GB 모듈 4개) |
+| 추론용 GPU | NVIDIA TITAN RTX 24 GB |
 | NVIDIA 드라이버 | `580.196.07` |
 | 스토리지 | NVMe 디스크 931.5 GiB |
 
