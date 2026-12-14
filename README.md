@@ -15,20 +15,38 @@
 
 궤적은 시뮬레이터에서 관측한 Franka의 손끝 자세를 사용합니다. UR5용 CSV에는 시점별 목표 위치·방향과 계산한 관절각이 들어 있습니다.
 
+## Franka 시뮬레이션 영상
+
+| 작업 | 영상 |
+| --- | --- |
+| 접시를 스토브 앞으로 밀기 | [LIBERO Goal 05](simulation/franka/videos/libero-goal-05-plate-push.mp4?raw=true) |
+| 접시와 라메킨 사이의 그릇 들어 옮기기 | [Spatial 00](simulation/franka/videos/libero-spatial-00.mp4?raw=true) |
+| 라메킨 옆의 그릇 들어 옮기기 | [Spatial 01](simulation/franka/videos/libero-spatial-01.mp4?raw=true) |
+| 테이블 중앙의 그릇 들어 옮기기 | [Spatial 02](simulation/franka/videos/libero-spatial-02.mp4?raw=true) |
+| 과자 상자 위의 그릇 들어 옮기기 | [Spatial 03](simulation/franka/videos/libero-spatial-03.mp4?raw=true) |
+| 나무 수납장 맨 위 서랍의 그릇 들어 옮기기 | [Spatial 04](simulation/franka/videos/libero-spatial-04.mp4?raw=true) |
+| 라메킨 위의 그릇 들어 옮기기 | [Spatial 05](simulation/franka/videos/libero-spatial-05.mp4?raw=true) |
+| 과자 상자 옆의 그릇 들어 옮기기 | [Spatial 06](simulation/franka/videos/libero-spatial-06.mp4?raw=true) |
+| 스토브 위의 그릇 들어 옮기기 | [Spatial 07](simulation/franka/videos/libero-spatial-07.mp4?raw=true) |
+| 접시 옆의 그릇 들어 옮기기 | [Spatial 08](simulation/franka/videos/libero-spatial-08.mp4?raw=true) |
+| 나무 수납장 위의 그릇 들어 옮기기 | [Spatial 09](simulation/franka/videos/libero-spatial-09.mp4?raw=true) |
+
 ## 카메라와 3D 프린팅
 
-UR5와 Robotiq 2F 그리퍼에 Arducam B044601 카메라를 장착하기 위한 마운트를 설계했습니다. 현재 출력용 STL은 카메라 쪽 앞 클램프, 하단 클램프, 뒤쪽 프레임의 세 부품으로 구성됩니다.
+UR5와 Robotiq 2F 그리퍼에 Arducam B044601 카메라를 장착하기 위한 마운트를 설계했습니다. [출력용 STL 폴더](hardware/camera-mount/stl/)에 세 부품이 있습니다.
 
-- `front_clamp_35mm.stl`
-- `lower_clamp.stl`
-- `rear_frame_35mm.stl`
+| 부품 | 출력 파일 |
+| --- | --- |
+| 앞 클램프 | [front_clamp_35mm.stl](hardware/camera-mount/stl/front_clamp_35mm.stl) |
+| 하단 클램프 | [lower_clamp.stl](hardware/camera-mount/stl/lower_clamp.stl) |
+| 뒤쪽 프레임 | [rear_frame_35mm.stl](hardware/camera-mount/stl/rear_frame_35mm.stl) |
 
 ## 공개 예정 자료
 
-- LIBERO 평가 결과와 Franka 시뮬레이션 영상
+- LIBERO 평가 결과
 - Franka 손끝 궤적 기록 스크립트와 접시 밀기 CSV
 - UR5 목표 자세 및 역기구학 결과 CSV
-- 카메라 마운트 출력용 STL과 조립 자료
+- 카메라 마운트 조립 자료
 
 ## 사용한 프로젝트
 
