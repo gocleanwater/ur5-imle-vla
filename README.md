@@ -1,0 +1,38 @@
+# IMLE-VLA 기반 Franka → UR5 궤적 전이 실험
+
+공개 IMLE-VLA 정책이 시뮬레이션에서 만든 Franka의 손끝 궤적을 UR5가 재현할 수 있는지 연구하고 있습니다. Franka에서 물체 조작 작업을 실행해 손끝 위치·방향과 그리퍼 상태를 기록하고, UR5에서 같은 손끝 자세를 만드는 관절각을 계산합니다. 실제 장비에서 카메라 관측을 활용할 수 있도록 그리퍼에 장착할 카메라 마운트도 함께 설계하고 있습니다.
+
+## 시뮬레이션과 궤적 변환
+
+| 단계 | 현재 결과 |
+| --- | --- |
+| IMLE-VLA 정책 실행 | 공개 LIBERO 체크포인트 `imle_vla_libero_h10_overall`을 추가 학습 없이 실행 |
+| Franka 그릇 옮기기 | LIBERO Spatial의 10개 작업을 각 1회 실행해 10회 성공 |
+| Franka 접시 밀기 | LIBERO Goal에서 접시를 스토브 앞으로 미는 작업 1회 성공 |
+| 손끝 궤적 추출 | 접시 밀기에서 손끝 위치·방향, 손가락 관절 상태, 그리퍼 명령을 120스텝 기록 |
+| UR5 경로 생성 | 시작점 기준 위치 이동량을 원본의 20%로 줄이고, 역기구학(IK)으로 목표 자세 120개에 대한 UR5의 여섯 관절각을 저장 |
+| 실물 UR5 재현 | 실행 시작 응답을 확인하지 못해 저장된 경로의 실물 재현은 아직 검증 중 |
+
+궤적은 시뮬레이터에서 관측한 Franka의 손끝 자세를 사용합니다. UR5용 CSV에는 시점별 목표 위치·방향과 계산한 관절각이 들어 있습니다.
+
+## 카메라와 3D 프린팅
+
+UR5와 Robotiq 2F 그리퍼에 Arducam B044601 카메라를 장착하기 위한 마운트를 설계했습니다. 현재 출력용 STL은 카메라 쪽 앞 클램프, 하단 클램프, 뒤쪽 프레임의 세 부품으로 구성됩니다.
+
+- `front_clamp_35mm.stl`
+- `lower_clamp.stl`
+- `rear_frame_35mm.stl`
+
+## 공개 예정 자료
+
+- LIBERO 평가 결과와 Franka 시뮬레이션 영상
+- Franka 손끝 궤적 기록 스크립트와 접시 밀기 CSV
+- UR5 목표 자세 및 역기구학 결과 CSV
+- 카메라 마운트 출력용 STL과 조립 자료
+
+## 사용한 프로젝트
+
+- [IMLE-VLA 논문](https://arxiv.org/abs/2609.10915)
+- [IMLE-VLA 공식 코드](https://github.com/kianhk6/IMLE-VLA)
+- [IMLE-VLA 공식 체크포인트](https://huggingface.co/kinster/IMLE-VLA)
+- [LIBERO 시뮬레이션 벤치마크](https://github.com/Lifelong-Robot-Learning/LIBERO)
