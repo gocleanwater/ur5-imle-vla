@@ -25,6 +25,8 @@
 
 ### 카메라
 
+[손목·외부 카메라 배치와 IMLE-VLA 관측 구성](camera-observations.md)
+
 | 항목 | 제조사 사양 |
 | --- | --- |
 | 모델 | Arducam **B044601** |
