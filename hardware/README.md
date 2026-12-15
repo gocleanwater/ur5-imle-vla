@@ -5,6 +5,8 @@
 - [로봇팔과 그리퍼](#로봇팔과-그리퍼)
 - [카메라와 마운트](#카메라와-마운트)
 - [추론 서버](#추론-서버)
+- [학습 서버](#학습-서버)
+- [연구실 사진](#연구실-사진)
 
 ## 로봇팔과 그리퍼
 
@@ -60,6 +62,36 @@ IMLE-VLA 추론에 사용하는 서버입니다.
 | 스토리지 | NVMe 931.5 GiB |
 | 운영체제 | Ubuntu 24.04.5 LTS, x86_64 |
 | Linux 커널 | `7.0.0-44-generic` |
+
+## 학습 서버
+
+시뮬레이션 시연으로 IMLE-VLA를 학습하고 시험하는 연구실 공용 서버입니다. GPU마다 Docker 컨테이너를 하나씩 두고 학습과 시험을 나눠 돌립니다.
+
+| 항목 | 사양 |
+| --- | --- |
+| 학습용 GPU | NVIDIA GeForce RTX 5090 32 GB × 2 (공용 서버라 다른 사용자가 쓰면 비켜 줌) |
+| NVIDIA 드라이버 | `570.211.01` (CUDA 12.8) |
+| CPU | AMD Ryzen 9 9950X, 16코어 32스레드 |
+| 메모리 | 64 GB |
+| 스토리지 | NVMe 3.6 TB, 홈 폴더는 연구실 NAS |
+| 운영체제 | Ubuntu 24.04.2 LTS, x86_64 |
+| Linux 커널 | `6.17.0-35-generic` |
+| 학습 환경 | Docker, `pytorch/pytorch:2.7.1-cuda12.8-cudnn9-devel` (PyTorch 2.7.1 + CUDA 12.8) |
+
+RTX 5090(Blackwell, `sm_120`)은 CUDA 12.8 이상으로 빌드된 PyTorch가 필요합니다.
+
+## 연구실 사진
+
+실물 UR5와 탁자입니다. 사진을 누르면 원본(4000 × 3000)이 열립니다. 위치 정보는 지웠습니다.
+이 사진들에서 잘라 낸 탁자·바닥·벽 무늬를 시뮬레이션에도 썼습니다(연구실 배경 시연).
+
+| 정면 1 | 옆 | 뒤 |
+| :-: | :-: | :-: |
+| <a href="photos/frontal_scene_view_0.jpeg"><img src="../assets/lab/frontal_scene_view_0.jpg" width="240" alt="UR5 정면 1"></a> | <a href="photos/side_view.jpeg"><img src="../assets/lab/side_view.jpg" width="240" alt="UR5 옆모습"></a> | <a href="photos/back_view.jpeg"><img src="../assets/lab/back_view.jpg" width="240" alt="UR5 뒷모습"></a> |
+| **대각선** | **정면 2** | **정면 3** |
+| <a href="photos/diagonal_view.jpeg"><img src="../assets/lab/diagonal_view.jpg" width="240" alt="UR5 대각선"></a> | <a href="photos/frontal_scene_view_1.jpeg"><img src="../assets/lab/frontal_scene_view_1.jpg" width="240" alt="UR5 정면 2"></a> | <a href="photos/frontal_scene_view_2.jpeg"><img src="../assets/lab/frontal_scene_view_2.jpg" width="240" alt="UR5 정면 3"></a> |
+
+탁자 표면: [1](photos/table_0.jpeg) · [2](photos/table_1.jpeg) · [3](photos/table_3.jpeg) · [4](photos/table_4.jpeg)
 
 ## 확인이 필요한 항목
 
