@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" font-family="Noto Sans KR, sans-serif">
+<rect width="720" height="330" fill="#191919"/>
+<text x="56" y="22" font-size="15" font-weight="700" fill="#efefef">1라운드 저장본별 성공 수 (확신 정도 방식, 1900-1949번 50번씩)</text>
+<line x1="56" x2="696" y1="272.0" y2="272.0" stroke="#333333" stroke-width="1"/>
+<text x="48" y="276.0" font-size="12" fill="#9c9c9c" text-anchor="end">0</text>
+<line x1="56" x2="696" y1="196.0" y2="196.0" stroke="#333333" stroke-width="1"/>
+<text x="48" y="200.0" font-size="12" fill="#9c9c9c" text-anchor="end">4</text>
+<line x1="56" x2="696" y1="120.0" y2="120.0" stroke="#333333" stroke-width="1"/>
+<text x="48" y="124.0" font-size="12" fill="#9c9c9c" text-anchor="end">8</text>
+<line x1="56" x2="696" y1="44.0" y2="44.0" stroke="#333333" stroke-width="1"/>
+<text x="48" y="48.0" font-size="12" fill="#9c9c9c" text-anchor="end">12</text>
+<path d="M70.08,272.0 V238.0 Q70.08,234.0 74.08,234.0 H101.92 Q105.92,234.0 105.92,238.0 V272.0 Z" fill="#338ced"/>
+<text x="88.0" y="290.0" font-size="12" fill="#9c9c9c" text-anchor="middle">4k</text>
+<path d="M134.08,272.0 V200.0 Q134.08,196.0 138.08,196.0 H165.92000000000002 Q169.92000000000002,196.0 169.92000000000002,200.0 V272.0 Z" fill="#338ced"/>
+<text x="152.0" y="290.0" font-size="12" fill="#9c9c9c" text-anchor="middle">8k</text>
+<path d="M198.08,272.0 V200.0 Q198.08,196.0 202.08,196.0 H229.92000000000002 Q233.92000000000002,196.0 233.92000000000002,200.0 V272.0 Z" fill="#338ced"/>
+<text x="216.0" y="290.0" font-size="12" fill="#9c9c9c" text-anchor="middle">12k</text>
+<path d="M262.08,272.0 V219.0 Q262.08,215.0 266.08,215.0 H293.91999999999996 Q297.91999999999996,215.0 297.91999999999996,219.0 V272.0 Z" fill="#338ced"/>
+<text x="280.0" y="290.0" font-size="12" fill="#9c9c9c" text-anchor="middle">16k</text>
+<path d="M326.08,272.0 V86.0 Q326.08,82.0 330.08,82.0 H357.91999999999996 Q361.91999999999996,82.0 361.91999999999996,86.0 V272.0 Z" fill="#338ced"/>
+<text x="344.0" y="76.0" font-size="12" fill="#efefef" text-anchor="middle">10</text>
+<text x="344.0" y="290.0" font-size="12" fill="#9c9c9c" text-anchor="middle">20k</text>
+<path d="M390.08,272.0 V67.0 Q390.08,63.0 394.08,63.0 H421.91999999999996 Q425.91999999999996,63.0 425.91999999999996,67.0 V272.0 Z" fill="#338ced"/>
+<text x="408.0" y="57.0" font-size="12" fill="#efefef" text-anchor="middle">11</text>
+<text x="408.0" y="290.0" font-size="12" fill="#9c9c9c" text-anchor="middle">24k</text>
+<path d="M454.08,272.0 V181.0 Q454.08,177.0 458.08,177.0 H485.91999999999996 Q489.91999999999996,177.0 489.91999999999996,181.0 V272.0 Z" fill="#338ced"/>
+<text x="472.0" y="290.0" font-size="12" fill="#9c9c9c" text-anchor="middle">28k</text>
+<path d="M518.08,272.0 V143.0 Q518.08,139.0 522.08,139.0 H549.9200000000001 Q553.9200000000001,139.0 553.9200000000001,143.0 V272.0 Z" fill="#338ced"/>
+<text x="536.0" y="290.0" font-size="12" fill="#9c9c9c" text-anchor="middle">32k</text>
+<path d="M582.08,272.0 V105.0 Q582.08,101.0 586.08,101.0 H613.9200000000001 Q617.9200000000001,101.0 617.9200000000001,105.0 V272.0 Z" fill="#84b9f3"/>
+<text x="600.0" y="95.0" font-size="12" fill="#efefef" text-anchor="middle">9</text>
+<text x="600.0" y="290.0" font-size="12" fill="#9c9c9c" text-anchor="middle">36k</text>
+<path d="M646.08,272.0 V105.0 Q646.08,101.0 650.08,101.0 H677.9200000000001 Q681.9200000000001,101.0 681.9200000000001,105.0 V272.0 Z" fill="#338ced"/>
+<text x="664.0" y="95.0" font-size="12" fill="#efefef" text-anchor="middle">9</text>
+<text x="664.0" y="290.0" font-size="12" fill="#9c9c9c" text-anchor="middle">40k</text>
+<line x1="56" x2="696" y1="191.25" y2="191.25" stroke="#9c9c9c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="64" y="185.25" font-size="12" fill="#9c9c9c" text-anchor="start">학습 전 모델 (200번 중 17번, 50번당 4.25)</text>
+<text x="376.0" y="316" font-size="12" fill="#9c9c9c" text-anchor="middle">학습 걸음 · 색이 다른 막대 = 2라운드 출발점 36,000 (200번으로 다시 재면 56번)</text>
+<text x="20" y="158.0" font-size="12" fill="#9c9c9c" text-anchor="middle" transform="rotate(-90 20 158.0)">성공 (50번 중)</text>
+</svg>
