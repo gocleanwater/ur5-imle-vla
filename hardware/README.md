@@ -30,13 +30,14 @@
 
 [손목·외부 카메라 배치와 IMLE-VLA 관측 구성](camera-observations.md)
 
-| 항목 | 제조사 사양 |
+| 항목 | 내용 |
 | --- | --- |
 | 모델 | Arducam **B044601** |
 | 방식 | 8 MP 컬러 USB UVC 카메라 모듈 |
 | 최대 해상도 | 3264 × 2448 |
 | 렌즈 | 광각 M12 (수평 85°, 수직 65°) |
 | HDR | 지원 |
+| 펌웨어 버전 | 확인 못함 |
 
 **참고 문서** · [Arducam 제품 사양](https://www.arducam.com/8mp-imx179-usb-camera-module-with-wide-angle-115h-m12-lens-for-windows-linux-android-and-mac-os.html)
 
@@ -107,8 +108,3 @@ RTX 5090(Blackwell, `sm_120`)은 CUDA 12.8 이상으로 빌드된 PyTorch가 필
 </table>
 
 탁자 표면: [1](photos/table_0.jpeg) · [2](photos/table_1.jpeg) · [3](photos/table_3.jpeg) · [4](photos/table_4.jpeg)
-
-## 확인이 필요한 항목
-
-- [ ] **Robotiq URCap 패키지 버전** · 티치 펜던트의 **로봇 설정 → URCaps** 목록에서 Robotiq 항목의 버전 확인. 위 그리퍼 펌웨어와 드라이버 버전은 장치에서 별도로 조회한 값입니다. [Universal Robots CB3 URCaps 안내](https://docs.universal-robots.com/Universal_Robots_ROS2_Documentation/doc/ur_client_library/doc/setup/robot_setup.html)
-- [ ] **Arducam B044601 펌웨어 버전** · 2026-12-16 손목 카메라에서 읽은 `bcdDevice 1.00`은 USB 장치 릴리스 번호입니다. Arducam이 공개한 USB 2.0 UVC 설정 도구는 장치 이름과 일련번호를 다룹니다. 설치된 펌웨어 빌드 버전은 B044601용 조회 절차를 제조사에 확인해야 합니다. [Arducam UVC 설정 도구 안내](https://docs.arducam.com/UVC-Camera/UVC-Camera-Configuration-Guide/) · [USB 장치 디스크립터 설명](https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/usb-device-descriptors)
