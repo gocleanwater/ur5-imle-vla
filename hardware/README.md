@@ -13,13 +13,14 @@
 | 장비 | 모델 및 버전 |
 | --- | --- |
 | 로봇팔 | Universal Robots UR5 (CB-Series) |
+| 로봇팔 명판 | 제조일 2021-05-07, 본체 18.4 kg, IP54, 최대 가반하중 5 kg, 최대 도달 거리 850 mm |
 | 로봇 컨트롤러 소프트웨어 | PolyScope / URSoftware `3.15.8.106339` |
 | 안전 프로세서 | URSafetyA `3.5.2`, URSafetyB `3.5.4` |
 | 그리퍼 | Robotiq 2F-85 Adaptive Gripper |
 | 그리퍼 펌웨어 | `GC3-1.6.9` |
 | 그리퍼 드라이버 | `DCU-2.0.0` |
 
-로봇팔의 CB-Series 구분은 PolyScope 3.x 버전을 근거로 적었습니다.
+본체 명판에서 모델명 `UR5`와 제원을 확인했습니다. CB-Series 구분은 티치 펜던트에 표시된 PolyScope 3.x 버전을 근거로 적었습니다.
 
 **참고 문서** · [PolyScope 3.15 릴리스 노트](https://www.universal-robots.com/articles/ur/release-notes/release-note-software-version-315xx/) · [Robotiq 2F 매뉴얼](https://assets.robotiq.com/website-assets/support_documents/document/2F-85_2F-140_UR_PDF_20210623.pdf)
 
@@ -34,7 +35,7 @@
 | 모델 | Arducam **B044601** |
 | 방식 | 8 MP 컬러 USB UVC 카메라 모듈 |
 | 최대 해상도 | 3264 × 2448 |
-| 렌즈 | 광각 M12 (수평 화각 115°) |
+| 렌즈 | 광각 M12 (수평 85°, 수직 65°) |
 | HDR | 지원 |
 
 **참고 문서** · [Arducam 제품 사양](https://www.arducam.com/8mp-imx179-usb-camera-module-with-wide-angle-115h-m12-lens-for-windows-linux-android-and-mac-os.html)
@@ -95,6 +96,5 @@ RTX 5090(Blackwell, `sm_120`)은 CUDA 12.8 이상으로 빌드된 PyTorch가 필
 
 ## 확인이 필요한 항목
 
-- [ ] UR5 명판의 세부 모델
-- [ ] PolyScope에 설치된 Robotiq URCap 패키지 버전
-- [ ] 설치된 카메라의 펌웨어 버전
+- [ ] **Robotiq URCap 패키지 버전** · 티치 펜던트의 **로봇 설정 → URCaps** 목록에서 Robotiq 항목의 버전 확인. 위 그리퍼 펌웨어와 드라이버 버전은 장치에서 별도로 조회한 값입니다. [Universal Robots CB3 URCaps 안내](https://docs.universal-robots.com/Universal_Robots_ROS2_Documentation/doc/ur_client_library/doc/setup/robot_setup.html)
+- [ ] **Arducam 펌웨어 버전** · 2026-12-16 손목 카메라의 USB 장치 릴리스 번호는 `bcdDevice 1.00`으로 관측했습니다. 실제 펌웨어 빌드 버전은 별도 확인이 필요합니다. [USB 장치 디스크립터 설명](https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/usb-device-descriptors)
