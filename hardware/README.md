@@ -86,11 +86,25 @@ RTX 5090(Blackwell, `sm_120`)은 CUDA 12.8 이상으로 빌드된 PyTorch가 필
 실물 UR5와 Push-T 작업대의 현재 배치입니다. 사진을 누르면 전체 크기 사진이 열립니다. 위치 정보는 제거했습니다.
 시뮬레이션의 연구실 배경에는 이전 배치 사진에서 잘라낸 탁자·바닥·벽 무늬를 사용했습니다.
 
-| 작업대 바닥 뷰 | 왼쪽 앞 대각선 | 오른쪽 앞 대각선 | 뒤 |
-| :-: | :-: | :-: | :-: |
-| <a href="photos/workspace_top_view.jpeg"><img src="../assets/lab/workspace_top_view.jpg" width="180" alt="위에서 본 작업대와 초록색 T 목표 영역"></a> | <a href="photos/robot_front_left_diagonal.jpeg"><img src="../assets/lab/robot_front_left_diagonal.jpg" width="180" alt="왼쪽 앞 대각선에서 본 연구실 배치"></a> | <a href="photos/robot_front_right_diagonal.jpeg"><img src="../assets/lab/robot_front_right_diagonal.jpg" width="180" alt="오른쪽 앞 대각선에서 본 연구실 배치"></a> | <a href="photos/robot_back.jpeg"><img src="../assets/lab/robot_back.jpg" width="180" alt="뒤에서 본 연구실 배치"></a> |
-| **왼쪽** | **오른쪽** | **왼쪽 뒤 대각선** | **오른쪽 뒤 대각선** |
-| <a href="photos/robot_left.jpeg"><img src="../assets/lab/robot_left.jpg" width="180" alt="왼쪽에서 본 연구실 배치"></a> | <a href="photos/robot_right.jpeg"><img src="../assets/lab/robot_right.jpg" width="180" alt="오른쪽에서 본 연구실 배치"></a> | <a href="photos/robot_back_left_diagonal.jpeg"><img src="../assets/lab/robot_back_left_diagonal.jpg" width="180" alt="왼쪽 뒤 대각선에서 본 연구실 배치"></a> | <a href="photos/robot_back_right_diagonal.jpeg"><img src="../assets/lab/robot_back_right_diagonal.jpg" width="180" alt="오른쪽 뒤 대각선에서 본 연구실 배치"></a> |
+<table>
+  <tbody>
+  <tr>
+    <td align="center"><strong>작업대 바닥 뷰</strong><br /><a href="photos/workspace_top_view.jpeg"><img src="../assets/lab/workspace_top_view.jpg" width="240" alt="위에서 본 작업대와 초록색 T 목표 영역" /></a></td>
+    <td align="center"><strong>왼쪽 앞 대각선</strong><br /><a href="photos/robot_front_left_diagonal.jpeg"><img src="../assets/lab/robot_front_left_diagonal.jpg" width="240" alt="왼쪽 앞 대각선에서 본 연구실 배치" /></a></td>
+    <td align="center"><strong>오른쪽 앞 대각선</strong><br /><a href="photos/robot_front_right_diagonal.jpeg"><img src="../assets/lab/robot_front_right_diagonal.jpg" width="240" alt="오른쪽 앞 대각선에서 본 연구실 배치" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>뒤</strong><br /><a href="photos/robot_back.jpeg"><img src="../assets/lab/robot_back.jpg" width="240" alt="뒤에서 본 연구실 배치" /></a></td>
+    <td align="center"><strong>왼쪽</strong><br /><a href="photos/robot_left.jpeg"><img src="../assets/lab/robot_left.jpg" width="240" alt="왼쪽에서 본 연구실 배치" /></a></td>
+    <td align="center"><strong>오른쪽</strong><br /><a href="photos/robot_right.jpeg"><img src="../assets/lab/robot_right.jpg" width="240" alt="오른쪽에서 본 연구실 배치" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>왼쪽 뒤 대각선</strong><br /><a href="photos/robot_back_left_diagonal.jpeg"><img src="../assets/lab/robot_back_left_diagonal.jpg" width="240" alt="왼쪽 뒤 대각선에서 본 연구실 배치" /></a></td>
+    <td align="center"><strong>오른쪽 뒤 대각선</strong><br /><a href="photos/robot_back_right_diagonal.jpeg"><img src="../assets/lab/robot_back_right_diagonal.jpg" width="240" alt="오른쪽 뒤 대각선에서 본 연구실 배치" /></a></td>
+    <td></td>
+  </tr>
+  </tbody>
+</table>
 
 탁자 표면: [1](photos/table_0.jpeg) · [2](photos/table_1.jpeg) · [3](photos/table_3.jpeg) · [4](photos/table_4.jpeg)
 
