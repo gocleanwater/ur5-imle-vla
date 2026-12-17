@@ -89,7 +89,7 @@ RTX 5090(Blackwell, `sm_120`)은 CUDA 12.8 이상으로 빌드된 PyTorch가 필
 <table>
   <tbody>
   <tr>
-    <td align="center"><strong>작업대 바닥 뷰</strong><br /><a href="photos/workspace_top_view.jpeg"><img src="../assets/lab/workspace_top_view.jpg" width="240" alt="위에서 본 작업대와 초록색 T 목표 영역" /></a></td>
+    <td align="center"><strong>외부 카메라 설치 쪽</strong><br /><a href="photos/robot_front_scene_camera.jpeg"><img src="../assets/lab/robot_front_scene_camera.jpg" width="240" alt="외부 카메라 설치 쪽에서 본 연구실 배치" /></a></td>
     <td align="center"><strong>왼쪽 앞 대각선</strong><br /><a href="photos/robot_front_left_diagonal.jpeg"><img src="../assets/lab/robot_front_left_diagonal.jpg" width="240" alt="왼쪽 앞 대각선에서 본 연구실 배치" /></a></td>
     <td align="center"><strong>오른쪽 앞 대각선</strong><br /><a href="photos/robot_front_right_diagonal.jpeg"><img src="../assets/lab/robot_front_right_diagonal.jpg" width="240" alt="오른쪽 앞 대각선에서 본 연구실 배치" /></a></td>
   </tr>
@@ -101,7 +101,7 @@ RTX 5090(Blackwell, `sm_120`)은 CUDA 12.8 이상으로 빌드된 PyTorch가 필
   <tr>
     <td align="center"><strong>왼쪽 뒤 대각선</strong><br /><a href="photos/robot_back_left_diagonal.jpeg"><img src="../assets/lab/robot_back_left_diagonal.jpg" width="240" alt="왼쪽 뒤 대각선에서 본 연구실 배치" /></a></td>
     <td align="center"><strong>오른쪽 뒤 대각선</strong><br /><a href="photos/robot_back_right_diagonal.jpeg"><img src="../assets/lab/robot_back_right_diagonal.jpg" width="240" alt="오른쪽 뒤 대각선에서 본 연구실 배치" /></a></td>
-    <td></td>
+    <td align="center"><strong>작업대 바닥 뷰</strong><br /><a href="photos/workspace_top_view.jpeg"><img src="../assets/lab/workspace_top_view.jpg" width="240" alt="위에서 본 작업대와 초록색 T 목표 영역" /></a></td>
   </tr>
   </tbody>
 </table>
