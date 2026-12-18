@@ -94,9 +94,9 @@ flowchart LR
 
 <a href="videos/push_t_failures_stage1.mp4?raw=true"><img src="assets/push_t_failures_stage1.gif" width="300" alt="1단계 모델의 실패 장면"></a>
 
-**실물 UR5에서 1라운드 36,000 (5배속)** · 블록 옆 높은 곳에서 맴돌기만 합니다. 원래 29초 영상을 5배 빠르게 했습니다.
+**실물 UR5에서 1라운드 36,000 (5배속)** · T자 블록을 지나쳐 로봇 기준 계속 왼쪽으로 가기만 합니다.
 
-<a href="videos/real_036000_failure_5x.mp4?raw=true"><img src="assets/real_036000_failure_5x.gif" width="300" alt="실물 UR5가 36,000 모델로 블록 옆에서 맴도는 모습, 5배속"></a>
+<a href="videos/real_036000_failure_5x.mp4?raw=true"><img src="assets/real_036000_failure_5x.gif" width="300" alt="실물 UR5가 36,000 모델로 T자 블록을 지나쳐 왼쪽으로 계속 가는 모습, 5배속"></a>
 
 ## 2라운드: 실패에서 다시 배우기
 
