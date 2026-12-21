@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 342" width="960" height="342" font-family="Segoe UI, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+<title>다시 계획하는 시점을 바꾼 실험</title>
+<rect x="0" y="0" width="960" height="342" rx="16" fill="#f4f7fb"/>
+<text x="32" y="43" font-size="25" font-weight="700" text-anchor="start" fill="#172b43">다시 계획하는 시점을 바꾼 실험</text>
+<text x="32" y="74" font-size="17" font-weight="400" text-anchor="start" fill="#50657b">1단계 모델   /   방법별 200회   ·   막대 길이는 성공 횟수</text>
+<text x="32" y="118" font-size="18" font-weight="700" text-anchor="start" fill="#172b43">확신 정도</text>
+<rect x="202" y="101" width="560" height="21" rx="5" fill="#e1e8f1"/>
+<rect x="202" y="101" width="560" height="21" rx="5" fill="#007c72"/>
+<text x="820" y="118" font-size="19" font-weight="700" text-anchor="end" fill="#172b43">17</text>
+<text x="926" y="118" font-size="18" font-weight="500" text-anchor="end" fill="#50657b">8.5%</text>
+<text x="32" y="157" font-size="18" font-weight="500" text-anchor="start" fill="#172b43">움직임 크기</text>
+<rect x="202" y="140" width="560" height="21" rx="5" fill="#e1e8f1"/>
+<rect x="202" y="140" width="164.706" height="21" rx="5" fill="#5479bd"/>
+<text x="820" y="157" font-size="19" font-weight="700" text-anchor="end" fill="#172b43">5</text>
+<text x="926" y="157" font-size="18" font-weight="500" text-anchor="end" fill="#50657b">2.5%</text>
+<text x="32" y="196" font-size="18" font-weight="500" text-anchor="start" fill="#172b43">기본 5스텝</text>
+<rect x="202" y="179" width="560" height="21" rx="5" fill="#e1e8f1"/>
+<rect x="202" y="179" width="98.8235" height="21" rx="5" fill="#5479bd"/>
+<text x="820" y="196" font-size="19" font-weight="700" text-anchor="end" fill="#172b43">3</text>
+<text x="926" y="196" font-size="18" font-weight="500" text-anchor="end" fill="#50657b">1.5%</text>
+<text x="32" y="235" font-size="18" font-weight="500" text-anchor="start" fill="#172b43">RTC 지연 3</text>
+<rect x="202" y="218" width="560" height="21" rx="5" fill="#e1e8f1"/>
+<rect x="202" y="218" width="32.9412" height="21" rx="5" fill="#5479bd"/>
+<text x="820" y="235" font-size="19" font-weight="700" text-anchor="end" fill="#172b43">1</text>
+<text x="926" y="235" font-size="18" font-weight="500" text-anchor="end" fill="#50657b">0.5%</text>
+<text x="32" y="274" font-size="18" font-weight="500" text-anchor="start" fill="#172b43">기본 10스텝</text>
+<rect x="202" y="257" width="560" height="21" rx="5" fill="#e1e8f1"/>
+<rect x="202" y="257" width="32.9412" height="21" rx="5" fill="#5479bd"/>
+<text x="820" y="274" font-size="19" font-weight="700" text-anchor="end" fill="#172b43">1</text>
+<text x="926" y="274" font-size="18" font-weight="500" text-anchor="end" fill="#50657b">0.5%</text>
+<text x="32" y="313" font-size="18" font-weight="500" text-anchor="start" fill="#172b43">RTC 지연 4</text>
+<rect x="202" y="296" width="560" height="21" rx="5" fill="#e1e8f1"/>
+<rect x="202" y="296" width="0" height="21" rx="5" fill="#5479bd"/>
+<text x="820" y="313" font-size="19" font-weight="700" text-anchor="end" fill="#172b43">0</text>
+<text x="926" y="313" font-size="18" font-weight="500" text-anchor="end" fill="#50657b">0%</text>
+</svg>
