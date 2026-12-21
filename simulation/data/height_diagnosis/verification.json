@@ -1,0 +1,11 @@
+{
+  "prediction_batches": 423,
+  "candidate_paths": 3384,
+  "predicted_actions": 169200,
+  "identical_state_noise_camera_comparisons": 108,
+  "closed_loop_rollouts": 27,
+  "closed_loop_policy_calls": 584,
+  "closed_loop_goal_success": 0,
+  "closed_loop_press_stops": 9,
+  "height_pair_up_down_count": 5
+}
