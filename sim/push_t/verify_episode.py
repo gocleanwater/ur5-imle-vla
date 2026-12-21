@@ -76,7 +76,7 @@ def verify_episode(directory):
     m["rows"], m["physics_steps"], m["frames"] = len(rows), len(rows) - 1, {}
     unmatched, bad_frames = [], []
     for camera in sorted(CAMERAS):
-        files = {str(p.relative_to(directory)) for p in (directory / "frames" / camera).iterdir()}
+        files = {p.relative_to(directory).as_posix() for p in (directory / "frames" / camera).iterdir()}
         m["frames"][camera] = len(files)
         listed = {r["frames"][camera]: (r["episode_id"], r["step_id"], camera) for r in rows}
         unmatched += sorted(files ^ set(listed))
