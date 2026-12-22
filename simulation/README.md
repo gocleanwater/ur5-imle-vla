@@ -54,14 +54,14 @@
 
 <a href="videos/real_036000_failure_5x.mp4?raw=true"><img src="assets/real_036000_failure_5x.gif" width="300" alt="실물 UR5가 36,000 모델로 T자 블록을 지나쳐 왼쪽으로 계속 가는 모습, 5배속"></a>
 
-**3라운드 D 20,000** · 같은 초기 배치에서 [목표에 정지한 시도](videos/D_020000_1994_r1.mp4?raw=true)와 [윗면을 누른 시도](videos/D_020000_1994_r3.mp4?raw=true)를 [첫 화면](../README.md)에서 비교할 수 있습니다.
+**3라운드 D 20,000** · 같은 초기 배치에서 [목표에 정지한 시도](videos/D_020000_1994_r1.mp4?raw=true)와 [윗면을 누른 시도](videos/D_020000_1994_r3.mp4?raw=true)를 [첫 화면](../README.md#8-최종-평가)에서 비교할 수 있습니다.
 
 ## 차트 다시 만들기
 
 저장소 루트에서 Python 3.10 이상으로 실행합니다. 모두 저장소에 있는 CSV만 읽습니다.
 
 ```bash
-python simulation/plots/plot_results.py             # 후보 비교, 실행 방법, 최종 평가 (추가 패키지 없음)
+python simulation/plots/plot_results.py             # 최종 평가 400회 (추가 패키지 없음)
 python simulation/plots/plot_height_diagnosis.py    # 높이 반복 진단 5장 (numpy, matplotlib)
 python simulation/plots/plot_sim2real_followup.py   # 실물 경로와 후속 실험 4장 (numpy, matplotlib)
 ```

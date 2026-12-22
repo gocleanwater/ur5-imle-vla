@@ -95,9 +95,7 @@ def validate():
 
 def plot_predicted(output, summaries):
     scenes = {row["tag"]: row for row in read_json(FOLLOW / "plot_manifest.json")}
-    fig, axes = figure(1, 3, 14, 6.6, "같은 실패 장면에서도 후보마다 결말이 갈렸다",
-                       "실패 관측의 8후보를 각각 따라간 시뮬레이션 분기 · 위에서 본 손끝 목표 경로 · 최대 60초", top=.79, bottom=.16,
-                       note="첫 관측만 실물 영상이고 이후는 시뮬레이션 영상이다. 실물의 미래나 성공률이 아니며, 장면이 서로 달라 모델 순위로 읽지 않는다.")
+    fig, axes = figure(1, 3, 14, 6.6, top=.79, bottom=.16)
     tracks = {tag: [(row, columns(read_csv(PRED / f"{tag}_candidate{row['initial_candidate']}_predicted_path.csv"),
                                   ("target_x_m", "target_y_m"))) for row in summaries if row["group"] == tag] for tag in TAGS}
     parts = [p for tag in TAGS for p in [np.array(scenes[tag]["goal_outline_xy_m"]), *[xy for _, xy in tracks[tag]]]]
@@ -127,10 +125,8 @@ def plot_predicted(output, summaries):
 
 def plot_observed(output):
     scenes = {row["tag"]: row for row in read_json(FOLLOW / "plot_manifest.json")}
-    fig, axes = figure(2, 3, 14, 8.4, "접근은 하지만, 블록 옆에서는 높이만 오르내린다",
-                       "실물 시험에 기록된 실제 손끝 경로 · 위: 위에서 본 경로 / 아래: 탁자 위 높이", top=.84, bottom=.13,
-                       gridspec_kw={"height_ratios": [1.55, 1], "hspace": .3, "wspace": .16},
-                       note="모델 예측이 아니라 실제 기록이다. 블록은 시험 시작 때의 추정 위치다. 세 시험의 시간 길이가 다르다.")
+    fig, axes = figure(2, 3, 14, 8.4, top=.84, bottom=.13,
+                       gridspec_kw={"height_ratios": [1.55, 1], "hspace": .3, "wspace": .16})
     data = {tag: columns(read_csv(REAL / f"{tag}_full_path.csv"), ("t_seconds", "x_actual_m", "y_actual_m", "z_actual_m")) for tag in TAGS}
     parts = [p for tag in TAGS for p in [np.array(scenes[tag]["goal_outline_xy_m"]),
                                          np.array(scenes[tag]["block_at_trial_start_xy_m"]), data[tag][:, 1:3]]]
@@ -158,9 +154,7 @@ def plot_observed(output):
 
 def plot_comparisons(output, full):
     names = {"CC": "기존\n(중앙 자르기)", "BC": "외부만\n전체 영상", "CB": "손목만\n전체 영상", "BB": "둘 다\n전체 영상", "UU": "둘 다 전체\n+ 반전 제거"}
-    fig, axes = figure(1, 2, 13, 5.6, "전체 영상을 넣으면 예측은 커져도, 실제 실행분은 조금만 늘었다",
-                       "수평 이동 평균 (mm) · 관측 6개 × 난수 3개 × 후보 8개", top=.73, bottom=.2, sharey=True,
-                       note="이동이 커진 것과 블록을 잘 미는 것은 다르다. 전체 영상 조건에서는 초기 상승도 함께 늘었다.")
+    fig, axes = figure(1, 2, 13, 5.6, top=.73, bottom=.2, sharey=True)
     for ax, scope, title in zip(axes, ("D_loop", "H_loop"), ("D 20,000 · 자기 반복 장면", "H 5,000 · 자기 시험 장면")):
         rows = [row for row in full if row["scope"] == scope and row["study"] == "public_client"]
         x = np.arange(len(rows))
@@ -174,9 +168,7 @@ def plot_comparisons(output, full):
     fig.savefig(output / "full_frame_comparison.png", dpi=150)
     plt.close(fig)
 
-    fig, axes = figure(1, 2, 13, 5.4, "검사는 누름을 막았고, 외부 영상을 바꾸면 밀기가 나왔다",
-                       "저장된 행동을 복원한 시뮬레이션에서 재생한 결과", top=.74, bottom=.17, gridspec_kw={"width_ratios": [1, 1.5], "wspace": .2},
-                       note="복원 장면의 모의 결과이며 실물 측정이 아니다. 검사는 누름만 막고, 없던 수평 밀기를 만들어 주지는 않는다.")
+    fig, axes = figure(1, 2, 13, 5.4, top=.74, bottom=.17, gridspec_kw={"width_ratios": [1, 1.5], "wspace": .2})
     ax = axes[0]
     x = np.arange(2)
     bars(ax, x - .2, [100 * 86 / 480, 100 * 56 / 384], .37, BAD, "검사 없음", "{:.1f}%")

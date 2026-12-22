@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 382" width="960" height="382" font-family="Segoe UI, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
-<title>같은 배치에서 여덟 번 시도하면</title>
-<rect x="0" y="0" width="960" height="382" rx="16" fill="#f4f7fb"/>
-<text x="32" y="43" font-size="25" font-weight="700" text-anchor="start" fill="#172b43">같은 배치에서 여덟 번 시도하면</text>
-<text x="32" y="74" font-size="17" font-weight="400" text-anchor="start" fill="#50657b">D 20,000   /   최종 평가 50개 배치 × 8회   ·   한 칸은 한 번의 시도, 색은 종료 사유</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 84 960 282" width="960" height="282" font-family="Segoe UI, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+<title>최종 평가 400회의 종료 사유</title>
+<rect x="0" y="84" width="960" height="282" rx="0" fill="#ffffff"/>
 <text x="90" y="111" font-size="15" font-weight="500" text-anchor="middle" fill="#50657b">1950</text>
 <rect x="83" y="121" width="14" height="20" rx="3" fill="#cf572d"/>
 <rect x="83" y="144" width="14" height="20" rx="3" fill="#007c72"/>

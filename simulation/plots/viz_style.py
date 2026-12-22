@@ -7,7 +7,7 @@ from matplotlib import font_manager
 from matplotlib.collections import LineCollection
 from matplotlib.patches import Polygon
 
-INK, MUTED, PAPER, GRID = "#172b43", "#50657b", "#f4f7fb", "#dde5ee"
+INK, MUTED, GRID = "#172b43", "#50657b", "#dde5ee"
 BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"  # 계열 1, 2, 3
 GOAL, BLOCK, BLOCK_EDGE = "#bfe8c9", "#c3cfdb", "#7d8fa1"
 OK, BAD, TIME = "#007c72", "#cf572d", "#6d7f92"  # 목표 정지, 윗면 누름, 시간 종료
@@ -20,7 +20,7 @@ plt.rcParams.update({
     "font.family": KOREAN[:1] + ["sans-serif"],
     "axes.unicode_minus": False, "font.size": 11,
     "text.color": INK, "axes.labelcolor": MUTED, "xtick.color": MUTED, "ytick.color": MUTED,
-    "figure.facecolor": PAPER, "savefig.facecolor": PAPER, "axes.facecolor": "white",
+    "figure.facecolor": "white", "savefig.bbox": "tight", "savefig.pad_inches": .12,
     "axes.edgecolor": GRID, "axes.spines.top": False, "axes.spines.right": False,
     "axes.grid": True, "axes.grid.axis": "y", "grid.color": GRID, "grid.linewidth": .8, "axes.axisbelow": True,
     "xtick.major.size": 0, "ytick.major.size": 0, "legend.frameon": False,
@@ -29,14 +29,9 @@ plt.rcParams.update({
 })
 
 
-def figure(rows, cols, width, height, title, subtitle, top=.80, bottom=.13, note="", **kw):
-    """제목 = 그림이 말하는 내용, 부제 = 자료와 단위, 아래 = 해석할 때의 주의."""
+def figure(rows, cols, width, height, top=.80, bottom=.13, **kw):
+    """그래프만 그린다. 제목, 설명, 주의할 점은 그림이 아니라 문서 본문에 쓴다."""
     fig, axes = plt.subplots(rows, cols, figsize=(width, height), **kw)
-    inch = 1 / height
-    fig.text(.03, 1 - .24 * inch, title, fontsize=18, weight="bold", va="top")
-    fig.text(.03, 1 - .66 * inch, subtitle, fontsize=11.5, color=MUTED, va="top")
-    if note:
-        fig.text(.03, .14 * inch, note, fontsize=10, color=MUTED, va="bottom")
     fig.subplots_adjust(left=.07, right=.97, top=top, bottom=bottom)
     return fig, axes
 

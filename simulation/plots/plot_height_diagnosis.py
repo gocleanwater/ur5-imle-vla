@@ -27,9 +27,7 @@ def save(fig, name):
 
 def height_sweep():
     rows = read("height_sweep.csv")
-    fig, axes = figure(1, 3, 14, 5.4, "낮으면 올라가고, 65 mm 부근보다 높으면 내려간다",
-                       "시뮬레이션 영상에서 시작 높이만 바꿨을 때, 첫 10행동의 높이 변화 (mm, 24후보 평균)", top=.71, bottom=.19, sharey=True,
-                       note="0 위 = 상승, 0 아래 = 하강. 낮은 곳의 첫 상승은 정상적인 이동 준비일 수도 있다. 정책 안에 고정된 높이 기준이 있다는 뜻은 아니다.")
+    fig, axes = figure(1, 3, 14, 5.4, top=.71, bottom=.19, sharey=True)
     styles = {"current": ("원래 위치", BLUE, "o"), "clear_same_ray": ("바깥으로 떨어진 위치", ORANGE, "s"),
               "clear_goal_back": ("목표 반대편 위치", AQUA, "D")}
     for ax, (scene, title) in zip(axes, SCENES.items()):
@@ -50,10 +48,8 @@ def height_sweep():
 
 def height_and_camera():
     pairs, cameras = read("height_pairs.csv"), read("domain_comparison.csv")
-    fig, axes = figure(1, 2, 14, 5.6, "실물 영상에서는 거의 옆으로 가지 않고, 높이만 되돌리려 한다",
-                       "왼쪽: 실물 관측 6쌍 / 오른쪽: 상태와 난수는 그대로 두고 카메라 영상만 교체", top=.76, bottom=.18,
-                       gridspec_kw={"wspace": .16},
-                       note="관측 쌍은 시각이 서로 다르고 블록 추정 신뢰도가 낮다. 수평 이동이 크다고 목표를 맞춘 것은 아니다.")
+    fig, axes = figure(1, 2, 14, 5.6, top=.76, bottom=.18,
+                       gridspec_kw={"wspace": .16})
     ax, x = axes[0], np.arange(len(pairs))
     bars(ax, x - .2, [float(r["low_dz10_mean_mm"]) for r in pairs], .37, BLUE, "손이 낮을 때 (33–41 mm)", "{:+.1f}")
     bars(ax, x + .2, [float(r["high_dz10_mean_mm"]) for r in pairs], .37, ORANGE, "손이 높을 때 (48–57 mm)", "{:+.1f}")
@@ -74,9 +70,8 @@ def height_and_camera():
 
 def closed_loop():
     rows = read("closed_loop_seed1001.csv")
-    fig, axes = figure(2, 3, 14, 7.8, "계속 다시 보며 실행하면 움직이지만, 목표에 멈추지는 못했다",
-                       "시뮬레이션 영상으로 재관측하며 최대 20초 실행 · 난수 1001", top=.79, bottom=.12, sharey="row", sharex=True,
-                       gridspec_kw={"hspace": .16}, note="× = 윗면 누름으로 중단, ● = 20초 종료. 9개 실행 중 목표 정지 성공은 없다.")
+    fig, axes = figure(2, 3, 14, 7.8, top=.79, bottom=.12, sharey="row", sharex=True,
+                       gridspec_kw={"hspace": .16})
     styles = {"current_z040": ("원래 위치 (높이 40 mm)", BLUE), "clear_goal_back_z010": ("멀리 떨어진 낮은 위치", ORANGE),
               "ready_z010": ("바로 밀 수 있는 낮은 위치", AQUA)}
     for k, (scene, title) in enumerate(SCENES.items()):
@@ -102,11 +97,9 @@ def closed_loop():
 
 def paths50():
     rows = read("paths50_seed1001.csv")
-    for case, who in (("161621_p1_low", "D 20,000 · 높이 반복 장면"), ("165628_p1_low", "H 5,000 · 시험 장면")):
-        fig, axes = figure(2, 4, 14, 7.2, f"{who}: 실물 외부 영상에서는 수평 계획이 짧다",
-                           "한 관측에서 나온 8후보의 전체 50행동 · 진한 선 = 실제로 선택되는 후보 · 난수 1001", top=.80, bottom=.13,
-                           sharex="row", sharey="row", gridspec_kw={"hspace": .42, "wspace": .1},
-                           note="위: 위에서 본 이동 (출발점 = 0) / 아래: 행동 순서에 따른 높이 변화. 외부/손목 영상만 바꾸고 상태와 난수는 같다.")
+    for case in ("161621_p1_low", "165628_p1_low"):
+        fig, axes = figure(2, 4, 14, 7.2, top=.80, bottom=.13,
+                           sharex="row", sharey="row", gridspec_kw={"hspace": .42, "wspace": .1})
         for k, camera in enumerate(CAMERAS):
             top, down = axes[:, k]
             for candidate in range(1, 9):
