@@ -119,7 +119,7 @@ flowchart LR
 
 | 성공: 옆에서 밀어 목표에 정지 | 실패: 윗면을 누름 |
 | :---: | :---: |
-| <a href="simulation/videos/D_020000_1994_r1.mp4?raw=true"><img src="simulation/assets/D_020000_1994_r1.gif" width="380" alt="D 20,000이 블록을 옆에서 밀어 목표에 맞추는 장면"></a> | <a href="simulation/videos/D_020000_1994_r3.mp4?raw=true"><img src="simulation/assets/D_020000_1994_r3.gif" width="380" alt="같은 모델이 같은 배치에서 블록 윗면을 누르는 장면"></a> |
+| <a href="simulation/videos/D_020000_1994_r1.mp4?raw=true"><img src="simulation/assets/D_020000_1994_r1.gif" width="340" alt="D 20,000이 블록을 옆에서 밀어 목표에 맞추는 장면"></a> | <a href="simulation/videos/D_020000_1994_r3.mp4?raw=true"><img src="simulation/assets/D_020000_1994_r3.gif" width="340" alt="같은 모델이 같은 배치에서 블록 윗면을 누르는 장면"></a> |
 
 아래는 400번이 각각 어떻게 끝났는지입니다. 가로는 배치 번호, 세로는 반복입니다. 실패 322번 중 **183번이 윗면 누르기**였습니다.
 
@@ -133,7 +133,7 @@ flowchart LR
 
 | D 20,000 (8배속) | F 3,750 (5배속) | H 5,000 (13배속) |
 | :---: | :---: | :---: |
-| <a href="simulation/videos/Round3_D20000.mp4?raw=true"><img src="simulation/assets/real_round3_D20000.gif" width="260" alt="D 20,000이 블록 옆에서 높이만 바꾸는 실물 영상"></a> | <a href="simulation/videos/Round3_F3750.mp4?raw=true"><img src="simulation/assets/real_round3_F3750.gif" width="260" alt="F 3,750이 블록 옆에서 높이만 바꾸는 실물 영상"></a> | <a href="simulation/videos/Round3_H5000.mp4?raw=true"><img src="simulation/assets/real_round3_H5000.gif" width="260" alt="H 5,000이 블록 옆에서 조금씩 미는 실물 영상"></a> |
+| <a href="simulation/videos/Round3_D20000.mp4?raw=true"><img src="simulation/assets/real_round3_D20000.gif" width="220" alt="D 20,000이 블록 옆에서 높이만 바꾸는 실물 영상"></a> | <a href="simulation/videos/Round3_F3750.mp4?raw=true"><img src="simulation/assets/real_round3_F3750.gif" width="220" alt="F 3,750이 블록 옆에서 높이만 바꾸는 실물 영상"></a> | <a href="simulation/videos/Round3_H5000.mp4?raw=true"><img src="simulation/assets/real_round3_H5000.gif" width="220" alt="H 5,000이 블록 옆에서 조금씩 미는 실물 영상"></a> |
 
 실제로 기록된 손끝 경로입니다. 위는 탁자를 위에서 본 모습, 아래는 손끝 높이입니다. 처음 두 시험은 블록 옆에 도착한 뒤 약 200초 동안 옆으로는 조금만 움직이고 높이만 계속 바뀝니다.
 
