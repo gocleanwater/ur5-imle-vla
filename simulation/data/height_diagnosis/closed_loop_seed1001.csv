@@ -1,0 +1,2562 @@
+case,stop,t_seconds,tcp_height_mm,block_goal_distance_mm
+press_current_z040,pressed block top,0.05,40.031,139.933
+press_current_z040,pressed block top,0.1,40.187,139.933
+press_current_z040,pressed block top,0.15,40.653,139.933
+press_current_z040,pressed block top,0.2,41.908,139.933
+press_current_z040,pressed block top,0.25,44.689,139.933
+press_current_z040,pressed block top,0.3,49.464,139.933
+press_current_z040,pressed block top,0.35,55.485,139.933
+press_current_z040,pressed block top,0.4,61.038,139.933
+press_current_z040,pressed block top,0.45,65.472,139.933
+press_current_z040,pressed block top,0.5,69.018,139.933
+press_current_z040,pressed block top,0.55,69.374,139.933
+press_current_z040,pressed block top,0.6,66.065,139.933
+press_current_z040,pressed block top,0.65,62.889,139.933
+press_current_z040,pressed block top,0.7,59.557,139.933
+press_current_z040,pressed block top,0.75,55.75,139.933
+press_current_z040,pressed block top,0.8,51.137,139.933
+press_current_z040,pressed block top,0.85,46.441,139.933
+press_current_z040,pressed block top,0.9,41.288,139.933
+press_current_z040,pressed block top,0.95,35.778,139.933
+press_current_z040,pressed block top,1.0,30.222,139.933
+press_current_z040,pressed block top,1.05,24.704,139.933
+press_current_z040,pressed block top,1.1,19.334,139.933
+press_current_z040,pressed block top,1.15,15.533,139.933
+press_current_z040,pressed block top,1.2,13.65,139.933
+press_current_z040,pressed block top,1.25,13.022,139.933
+press_current_z040,pressed block top,1.3,12.83,139.933
+press_current_z040,pressed block top,1.35,12.715,139.933
+press_current_z040,pressed block top,1.4,12.534,139.933
+press_current_z040,pressed block top,1.45,12.251,139.933
+press_current_z040,pressed block top,1.5,11.924,139.933
+press_current_z040,pressed block top,1.55,11.605,139.933
+press_current_z040,pressed block top,1.6,11.311,139.933
+press_current_z040,pressed block top,1.65,11.173,139.585
+press_current_z040,pressed block top,1.7,11.051,138.571
+press_current_z040,pressed block top,1.75,10.877,137.288
+press_current_z040,pressed block top,1.8,10.671,135.849
+press_current_z040,pressed block top,1.85,10.437,134.263
+press_current_z040,pressed block top,1.9,10.182,132.493
+press_current_z040,pressed block top,1.95,9.932,130.503
+press_current_z040,pressed block top,2.0,9.695,128.404
+press_current_z040,pressed block top,2.05,10.766,126.639
+press_current_z040,pressed block top,2.1,14.571,125.848
+press_current_z040,pressed block top,2.15,19.906,125.837
+press_current_z040,pressed block top,2.2,26.546,125.842
+press_current_z040,pressed block top,2.25,34.458,125.843
+press_current_z040,pressed block top,2.3,43.144,125.843
+press_current_z040,pressed block top,2.35,51.623,125.843
+press_current_z040,pressed block top,2.4,58.892,125.843
+press_current_z040,pressed block top,2.45,64.5,125.843
+press_current_z040,pressed block top,2.5,68.168,125.843
+press_current_z040,pressed block top,2.55,69.942,125.843
+press_current_z040,pressed block top,2.6,69.998,125.843
+press_current_z040,pressed block top,2.65,68.696,125.843
+press_current_z040,pressed block top,2.7,67.22,125.843
+press_current_z040,pressed block top,2.75,66.87,125.843
+press_current_z040,pressed block top,2.8,67.019,125.843
+press_current_z040,pressed block top,2.85,65.877,125.843
+press_current_z040,pressed block top,2.9,62.838,125.843
+press_current_z040,pressed block top,2.95,58.057,125.843
+press_current_z040,pressed block top,3.0,51.771,125.843
+press_current_z040,pressed block top,3.05,44.361,125.843
+press_current_z040,pressed block top,3.1,37.929,126.167
+press_current_z040,pressed block top,3.15,37.201,126.962
+press_current_z040,pressed block top,3.2,36.432,127.432
+press_current_z040,pressed block top,3.25,35.827,127.636
+press_current_z040,pressed block top,3.3,35.507,127.645
+press_clear_goal_back_z010,20 seconds,0.05,9.782,139.933
+press_clear_goal_back_z010,20 seconds,0.1,9.234,139.933
+press_clear_goal_back_z010,20 seconds,0.15,8.575,139.933
+press_clear_goal_back_z010,20 seconds,0.2,7.907,139.933
+press_clear_goal_back_z010,20 seconds,0.25,7.632,139.933
+press_clear_goal_back_z010,20 seconds,0.3,8.141,139.933
+press_clear_goal_back_z010,20 seconds,0.35,9.475,139.933
+press_clear_goal_back_z010,20 seconds,0.4,11.545,139.933
+press_clear_goal_back_z010,20 seconds,0.45,14.4,139.933
+press_clear_goal_back_z010,20 seconds,0.5,18.447,139.933
+press_clear_goal_back_z010,20 seconds,0.55,24.241,139.933
+press_clear_goal_back_z010,20 seconds,0.6,32.184,139.933
+press_clear_goal_back_z010,20 seconds,0.65,41.338,139.933
+press_clear_goal_back_z010,20 seconds,0.7,50.489,139.933
+press_clear_goal_back_z010,20 seconds,0.75,58.579,139.933
+press_clear_goal_back_z010,20 seconds,0.8,64.71,139.933
+press_clear_goal_back_z010,20 seconds,0.85,68.493,139.933
+press_clear_goal_back_z010,20 seconds,0.9,70.062,139.933
+press_clear_goal_back_z010,20 seconds,0.95,69.892,139.933
+press_clear_goal_back_z010,20 seconds,1.0,67.412,139.933
+press_clear_goal_back_z010,20 seconds,1.05,62.863,139.933
+press_clear_goal_back_z010,20 seconds,1.1,59.76,139.933
+press_clear_goal_back_z010,20 seconds,1.15,59.984,139.933
+press_clear_goal_back_z010,20 seconds,1.2,61.942,139.933
+press_clear_goal_back_z010,20 seconds,1.25,63.615,139.933
+press_clear_goal_back_z010,20 seconds,1.3,63.391,139.933
+press_clear_goal_back_z010,20 seconds,1.35,60.536,139.933
+press_clear_goal_back_z010,20 seconds,1.4,55.385,139.933
+press_clear_goal_back_z010,20 seconds,1.45,48.516,139.933
+press_clear_goal_back_z010,20 seconds,1.5,40.605,139.933
+press_clear_goal_back_z010,20 seconds,1.55,32.295,139.933
+press_clear_goal_back_z010,20 seconds,1.6,24.321,139.933
+press_clear_goal_back_z010,20 seconds,1.65,17.751,139.933
+press_clear_goal_back_z010,20 seconds,1.7,13.232,139.933
+press_clear_goal_back_z010,20 seconds,1.75,10.762,139.933
+press_clear_goal_back_z010,20 seconds,1.8,9.919,139.933
+press_clear_goal_back_z010,20 seconds,1.85,9.754,139.933
+press_clear_goal_back_z010,20 seconds,1.9,9.707,139.933
+press_clear_goal_back_z010,20 seconds,1.95,9.601,139.933
+press_clear_goal_back_z010,20 seconds,2.0,9.382,139.933
+press_clear_goal_back_z010,20 seconds,2.05,9.062,139.933
+press_clear_goal_back_z010,20 seconds,2.1,8.772,139.933
+press_clear_goal_back_z010,20 seconds,2.15,8.529,139.933
+press_clear_goal_back_z010,20 seconds,2.2,8.19,139.933
+press_clear_goal_back_z010,20 seconds,2.25,7.802,139.933
+press_clear_goal_back_z010,20 seconds,2.3,7.469,139.933
+press_clear_goal_back_z010,20 seconds,2.35,7.174,139.933
+press_clear_goal_back_z010,20 seconds,2.4,6.907,139.933
+press_clear_goal_back_z010,20 seconds,2.45,6.697,139.933
+press_clear_goal_back_z010,20 seconds,2.5,6.555,139.793
+press_clear_goal_back_z010,20 seconds,2.55,6.479,138.419
+press_clear_goal_back_z010,20 seconds,2.6,5.895,136.622
+press_clear_goal_back_z010,20 seconds,2.65,5.245,134.582
+press_clear_goal_back_z010,20 seconds,2.7,4.974,132.699
+press_clear_goal_back_z010,20 seconds,2.75,4.786,130.64
+press_clear_goal_back_z010,20 seconds,2.8,4.697,128.591
+press_clear_goal_back_z010,20 seconds,2.85,4.536,126.968
+press_clear_goal_back_z010,20 seconds,2.9,4.474,125.123
+press_clear_goal_back_z010,20 seconds,2.95,4.607,123.014
+press_clear_goal_back_z010,20 seconds,3.0,4.527,121.126
+press_clear_goal_back_z010,20 seconds,3.05,4.623,119.079
+press_clear_goal_back_z010,20 seconds,3.1,4.571,117.291
+press_clear_goal_back_z010,20 seconds,3.15,4.51,115.838
+press_clear_goal_back_z010,20 seconds,3.2,4.46,114.537
+press_clear_goal_back_z010,20 seconds,3.25,4.444,113.186
+press_clear_goal_back_z010,20 seconds,3.3,4.428,111.817
+press_clear_goal_back_z010,20 seconds,3.35,4.48,110.212
+press_clear_goal_back_z010,20 seconds,3.4,4.465,108.583
+press_clear_goal_back_z010,20 seconds,3.45,4.401,107.031
+press_clear_goal_back_z010,20 seconds,3.5,4.478,105.438
+press_clear_goal_back_z010,20 seconds,3.55,4.585,104.031
+press_clear_goal_back_z010,20 seconds,3.6,4.716,102.449
+press_clear_goal_back_z010,20 seconds,3.65,4.788,100.727
+press_clear_goal_back_z010,20 seconds,3.7,4.783,99.108
+press_clear_goal_back_z010,20 seconds,3.75,4.746,97.415
+press_clear_goal_back_z010,20 seconds,3.8,4.791,96.083
+press_clear_goal_back_z010,20 seconds,3.85,4.829,94.534
+press_clear_goal_back_z010,20 seconds,3.9,4.841,92.954
+press_clear_goal_back_z010,20 seconds,3.95,4.799,91.686
+press_clear_goal_back_z010,20 seconds,4.0,4.881,90.396
+press_clear_goal_back_z010,20 seconds,4.05,4.915,89.019
+press_clear_goal_back_z010,20 seconds,4.1,4.939,87.965
+press_clear_goal_back_z010,20 seconds,4.15,4.98,86.76
+press_clear_goal_back_z010,20 seconds,4.2,4.962,85.958
+press_clear_goal_back_z010,20 seconds,4.25,4.928,84.979
+press_clear_goal_back_z010,20 seconds,4.3,5.047,83.926
+press_clear_goal_back_z010,20 seconds,4.35,4.992,82.994
+press_clear_goal_back_z010,20 seconds,4.4,4.986,82.205
+press_clear_goal_back_z010,20 seconds,4.45,5.045,81.31
+press_clear_goal_back_z010,20 seconds,4.5,5.025,80.574
+press_clear_goal_back_z010,20 seconds,4.55,4.899,79.785
+press_clear_goal_back_z010,20 seconds,4.6,4.633,79.292
+press_clear_goal_back_z010,20 seconds,4.65,4.497,78.86
+press_clear_goal_back_z010,20 seconds,4.7,4.46,78.443
+press_clear_goal_back_z010,20 seconds,4.75,4.388,78.13
+press_clear_goal_back_z010,20 seconds,4.8,4.403,77.788
+press_clear_goal_back_z010,20 seconds,4.85,4.408,77.365
+press_clear_goal_back_z010,20 seconds,4.9,4.425,77.016
+press_clear_goal_back_z010,20 seconds,4.95,4.413,76.828
+press_clear_goal_back_z010,20 seconds,5.0,4.447,76.686
+press_clear_goal_back_z010,20 seconds,5.05,4.461,76.804
+press_clear_goal_back_z010,20 seconds,5.1,4.473,76.883
+press_clear_goal_back_z010,20 seconds,5.15,4.546,76.842
+press_clear_goal_back_z010,20 seconds,5.2,4.548,77.03
+press_clear_goal_back_z010,20 seconds,5.25,4.571,77.157
+press_clear_goal_back_z010,20 seconds,5.3,4.627,77.186
+press_clear_goal_back_z010,20 seconds,5.35,4.594,77.279
+press_clear_goal_back_z010,20 seconds,5.4,4.525,77.284
+press_clear_goal_back_z010,20 seconds,5.45,4.527,77.285
+press_clear_goal_back_z010,20 seconds,5.5,4.548,77.285
+press_clear_goal_back_z010,20 seconds,5.55,4.568,77.285
+press_clear_goal_back_z010,20 seconds,5.6,4.582,77.285
+press_clear_goal_back_z010,20 seconds,5.65,4.594,77.285
+press_clear_goal_back_z010,20 seconds,5.7,4.615,77.285
+press_clear_goal_back_z010,20 seconds,5.75,4.664,77.285
+press_clear_goal_back_z010,20 seconds,5.8,4.721,77.285
+press_clear_goal_back_z010,20 seconds,5.85,4.772,77.285
+press_clear_goal_back_z010,20 seconds,5.9,4.835,77.285
+press_clear_goal_back_z010,20 seconds,5.95,4.905,77.285
+press_clear_goal_back_z010,20 seconds,6.0,4.982,77.285
+press_clear_goal_back_z010,20 seconds,6.05,5.069,77.285
+press_clear_goal_back_z010,20 seconds,6.1,5.144,77.285
+press_clear_goal_back_z010,20 seconds,6.15,5.203,77.285
+press_clear_goal_back_z010,20 seconds,6.2,5.26,77.285
+press_clear_goal_back_z010,20 seconds,6.25,5.321,77.285
+press_clear_goal_back_z010,20 seconds,6.3,5.392,77.285
+press_clear_goal_back_z010,20 seconds,6.35,5.484,77.285
+press_clear_goal_back_z010,20 seconds,6.4,5.582,77.285
+press_clear_goal_back_z010,20 seconds,6.45,5.674,77.285
+press_clear_goal_back_z010,20 seconds,6.5,5.764,77.285
+press_clear_goal_back_z010,20 seconds,6.55,5.53,77.285
+press_clear_goal_back_z010,20 seconds,6.6,5.097,77.285
+press_clear_goal_back_z010,20 seconds,6.65,4.967,77.285
+press_clear_goal_back_z010,20 seconds,6.7,4.991,77.285
+press_clear_goal_back_z010,20 seconds,6.75,5.08,77.285
+press_clear_goal_back_z010,20 seconds,6.8,5.174,77.285
+press_clear_goal_back_z010,20 seconds,6.85,5.249,77.285
+press_clear_goal_back_z010,20 seconds,6.9,5.327,77.285
+press_clear_goal_back_z010,20 seconds,6.95,5.417,77.285
+press_clear_goal_back_z010,20 seconds,7.0,5.525,77.285
+press_clear_goal_back_z010,20 seconds,7.05,5.649,77.285
+press_clear_goal_back_z010,20 seconds,7.1,5.758,77.285
+press_clear_goal_back_z010,20 seconds,7.15,5.838,77.285
+press_clear_goal_back_z010,20 seconds,7.2,5.909,77.285
+press_clear_goal_back_z010,20 seconds,7.25,5.995,77.285
+press_clear_goal_back_z010,20 seconds,7.3,6.104,77.285
+press_clear_goal_back_z010,20 seconds,7.35,6.231,77.285
+press_clear_goal_back_z010,20 seconds,7.4,6.36,77.285
+press_clear_goal_back_z010,20 seconds,7.45,6.478,77.285
+press_clear_goal_back_z010,20 seconds,7.5,6.587,77.285
+press_clear_goal_back_z010,20 seconds,7.55,6.273,77.285
+press_clear_goal_back_z010,20 seconds,7.6,5.682,77.285
+press_clear_goal_back_z010,20 seconds,7.65,5.472,77.285
+press_clear_goal_back_z010,20 seconds,7.7,5.474,77.285
+press_clear_goal_back_z010,20 seconds,7.75,5.578,77.285
+press_clear_goal_back_z010,20 seconds,7.8,5.713,77.285
+press_clear_goal_back_z010,20 seconds,7.85,5.844,77.285
+press_clear_goal_back_z010,20 seconds,7.9,5.964,77.285
+press_clear_goal_back_z010,20 seconds,7.95,6.081,77.285
+press_clear_goal_back_z010,20 seconds,8.0,6.206,77.285
+press_clear_goal_back_z010,20 seconds,8.05,6.353,77.285
+press_clear_goal_back_z010,20 seconds,8.1,6.502,77.285
+press_clear_goal_back_z010,20 seconds,8.15,6.644,77.285
+press_clear_goal_back_z010,20 seconds,8.2,6.787,77.285
+press_clear_goal_back_z010,20 seconds,8.25,6.922,77.285
+press_clear_goal_back_z010,20 seconds,8.3,7.055,77.285
+press_clear_goal_back_z010,20 seconds,8.35,7.173,77.285
+press_clear_goal_back_z010,20 seconds,8.4,7.266,77.285
+press_clear_goal_back_z010,20 seconds,8.45,7.346,77.285
+press_clear_goal_back_z010,20 seconds,8.5,7.411,77.285
+press_clear_goal_back_z010,20 seconds,8.55,7.166,77.285
+press_clear_goal_back_z010,20 seconds,8.6,6.749,77.285
+press_clear_goal_back_z010,20 seconds,8.65,6.654,77.285
+press_clear_goal_back_z010,20 seconds,8.7,6.713,77.285
+press_clear_goal_back_z010,20 seconds,8.75,6.829,77.285
+press_clear_goal_back_z010,20 seconds,8.8,6.961,77.285
+press_clear_goal_back_z010,20 seconds,8.85,7.087,77.285
+press_clear_goal_back_z010,20 seconds,8.9,7.215,77.285
+press_clear_goal_back_z010,20 seconds,8.95,7.344,77.285
+press_clear_goal_back_z010,20 seconds,9.0,7.49,77.285
+press_clear_goal_back_z010,20 seconds,9.05,7.644,77.285
+press_clear_goal_back_z010,20 seconds,9.1,7.761,77.285
+press_clear_goal_back_z010,20 seconds,9.15,7.827,77.285
+press_clear_goal_back_z010,20 seconds,9.2,7.867,77.285
+press_clear_goal_back_z010,20 seconds,9.25,7.913,77.285
+press_clear_goal_back_z010,20 seconds,9.3,7.971,77.285
+press_clear_goal_back_z010,20 seconds,9.35,8.026,77.285
+press_clear_goal_back_z010,20 seconds,9.4,8.085,77.285
+press_clear_goal_back_z010,20 seconds,9.45,8.154,77.285
+press_clear_goal_back_z010,20 seconds,9.5,8.253,77.285
+press_clear_goal_back_z010,20 seconds,9.55,8.161,77.285
+press_clear_goal_back_z010,20 seconds,9.6,7.937,77.285
+press_clear_goal_back_z010,20 seconds,9.65,7.919,77.285
+press_clear_goal_back_z010,20 seconds,9.7,7.978,77.285
+press_clear_goal_back_z010,20 seconds,9.75,8.039,77.285
+press_clear_goal_back_z010,20 seconds,9.8,8.105,77.285
+press_clear_goal_back_z010,20 seconds,9.85,8.191,77.285
+press_clear_goal_back_z010,20 seconds,9.9,8.273,77.285
+press_clear_goal_back_z010,20 seconds,9.95,8.351,77.285
+press_clear_goal_back_z010,20 seconds,10.0,8.461,77.285
+press_clear_goal_back_z010,20 seconds,10.05,8.436,77.285
+press_clear_goal_back_z010,20 seconds,10.1,8.356,77.285
+press_clear_goal_back_z010,20 seconds,10.15,8.465,77.285
+press_clear_goal_back_z010,20 seconds,10.2,8.598,77.285
+press_clear_goal_back_z010,20 seconds,10.25,8.737,77.285
+press_clear_goal_back_z010,20 seconds,10.3,8.853,77.285
+press_clear_goal_back_z010,20 seconds,10.35,8.961,77.285
+press_clear_goal_back_z010,20 seconds,10.4,9.086,77.285
+press_clear_goal_back_z010,20 seconds,10.45,9.274,77.285
+press_clear_goal_back_z010,20 seconds,10.5,9.493,77.285
+press_clear_goal_back_z010,20 seconds,10.55,9.754,77.285
+press_clear_goal_back_z010,20 seconds,10.6,10.111,77.285
+press_clear_goal_back_z010,20 seconds,10.65,10.404,77.285
+press_clear_goal_back_z010,20 seconds,10.7,10.638,77.285
+press_clear_goal_back_z010,20 seconds,10.75,10.889,77.285
+press_clear_goal_back_z010,20 seconds,10.8,11.159,77.285
+press_clear_goal_back_z010,20 seconds,10.85,11.465,77.285
+press_clear_goal_back_z010,20 seconds,10.9,11.864,77.285
+press_clear_goal_back_z010,20 seconds,10.95,12.395,77.285
+press_clear_goal_back_z010,20 seconds,11.0,13.161,77.285
+press_clear_goal_back_z010,20 seconds,11.05,13.871,77.285
+press_clear_goal_back_z010,20 seconds,11.1,14.281,77.285
+press_clear_goal_back_z010,20 seconds,11.15,15.266,77.285
+press_clear_goal_back_z010,20 seconds,11.2,17.619,77.285
+press_clear_goal_back_z010,20 seconds,11.25,21.835,77.285
+press_clear_goal_back_z010,20 seconds,11.3,27.982,77.285
+press_clear_goal_back_z010,20 seconds,11.35,35.573,77.285
+press_clear_goal_back_z010,20 seconds,11.4,43.645,77.285
+press_clear_goal_back_z010,20 seconds,11.45,51.292,77.285
+press_clear_goal_back_z010,20 seconds,11.5,57.764,77.285
+press_clear_goal_back_z010,20 seconds,11.55,63.059,77.285
+press_clear_goal_back_z010,20 seconds,11.6,67.016,77.285
+press_clear_goal_back_z010,20 seconds,11.65,68.908,77.285
+press_clear_goal_back_z010,20 seconds,11.7,69.543,77.285
+press_clear_goal_back_z010,20 seconds,11.75,69.93,77.285
+press_clear_goal_back_z010,20 seconds,11.8,70.495,77.285
+press_clear_goal_back_z010,20 seconds,11.85,71.321,77.285
+press_clear_goal_back_z010,20 seconds,11.9,72.172,77.285
+press_clear_goal_back_z010,20 seconds,11.95,72.963,77.285
+press_clear_goal_back_z010,20 seconds,12.0,73.897,77.285
+press_clear_goal_back_z010,20 seconds,12.05,75.115,77.285
+press_clear_goal_back_z010,20 seconds,12.1,76.462,77.285
+press_clear_goal_back_z010,20 seconds,12.15,77.67,77.285
+press_clear_goal_back_z010,20 seconds,12.2,78.701,77.285
+press_clear_goal_back_z010,20 seconds,12.25,79.65,77.285
+press_clear_goal_back_z010,20 seconds,12.3,80.62,77.285
+press_clear_goal_back_z010,20 seconds,12.35,81.591,77.285
+press_clear_goal_back_z010,20 seconds,12.4,82.476,77.285
+press_clear_goal_back_z010,20 seconds,12.45,83.137,77.285
+press_clear_goal_back_z010,20 seconds,12.5,83.543,77.285
+press_clear_goal_back_z010,20 seconds,12.55,83.843,77.285
+press_clear_goal_back_z010,20 seconds,12.6,84.146,77.285
+press_clear_goal_back_z010,20 seconds,12.65,84.382,77.285
+press_clear_goal_back_z010,20 seconds,12.7,84.49,77.285
+press_clear_goal_back_z010,20 seconds,12.75,84.436,77.285
+press_clear_goal_back_z010,20 seconds,12.8,84.134,77.285
+press_clear_goal_back_z010,20 seconds,12.85,83.392,77.285
+press_clear_goal_back_z010,20 seconds,12.9,82.083,77.285
+press_clear_goal_back_z010,20 seconds,12.95,80.307,77.285
+press_clear_goal_back_z010,20 seconds,13.0,78.519,77.285
+press_clear_goal_back_z010,20 seconds,13.05,77.065,77.285
+press_clear_goal_back_z010,20 seconds,13.1,75.789,77.285
+press_clear_goal_back_z010,20 seconds,13.15,74.538,77.285
+press_clear_goal_back_z010,20 seconds,13.2,73.034,77.285
+press_clear_goal_back_z010,20 seconds,13.25,71.272,77.285
+press_clear_goal_back_z010,20 seconds,13.3,69.674,77.285
+press_clear_goal_back_z010,20 seconds,13.35,68.399,77.285
+press_clear_goal_back_z010,20 seconds,13.4,67.347,77.285
+press_clear_goal_back_z010,20 seconds,13.45,66.019,77.285
+press_clear_goal_back_z010,20 seconds,13.5,63.626,77.285
+press_clear_goal_back_z010,20 seconds,13.55,58.917,77.285
+press_clear_goal_back_z010,20 seconds,13.6,51.404,77.285
+press_clear_goal_back_z010,20 seconds,13.65,42.745,77.285
+press_clear_goal_back_z010,20 seconds,13.7,34.018,77.285
+press_clear_goal_back_z010,20 seconds,13.75,26.021,77.285
+press_clear_goal_back_z010,20 seconds,13.8,19.514,77.285
+press_clear_goal_back_z010,20 seconds,13.85,15.126,77.285
+press_clear_goal_back_z010,20 seconds,13.9,12.866,77.285
+press_clear_goal_back_z010,20 seconds,13.95,12.044,77.285
+press_clear_goal_back_z010,20 seconds,14.0,11.805,77.285
+press_clear_goal_back_z010,20 seconds,14.05,11.723,77.285
+press_clear_goal_back_z010,20 seconds,14.1,11.669,77.285
+press_clear_goal_back_z010,20 seconds,14.15,11.612,77.285
+press_clear_goal_back_z010,20 seconds,14.2,11.554,77.285
+press_clear_goal_back_z010,20 seconds,14.25,11.506,77.285
+press_clear_goal_back_z010,20 seconds,14.3,11.481,77.285
+press_clear_goal_back_z010,20 seconds,14.35,11.471,77.285
+press_clear_goal_back_z010,20 seconds,14.4,11.478,77.285
+press_clear_goal_back_z010,20 seconds,14.45,11.496,77.285
+press_clear_goal_back_z010,20 seconds,14.5,11.503,77.285
+press_clear_goal_back_z010,20 seconds,14.55,11.968,77.285
+press_clear_goal_back_z010,20 seconds,14.6,13.716,77.285
+press_clear_goal_back_z010,20 seconds,14.65,17.073,77.285
+press_clear_goal_back_z010,20 seconds,14.7,22.376,77.285
+press_clear_goal_back_z010,20 seconds,14.75,29.459,77.285
+press_clear_goal_back_z010,20 seconds,14.8,37.721,77.285
+press_clear_goal_back_z010,20 seconds,14.85,46.197,77.285
+press_clear_goal_back_z010,20 seconds,14.9,53.908,77.285
+press_clear_goal_back_z010,20 seconds,14.95,60.101,77.285
+press_clear_goal_back_z010,20 seconds,15.0,64.384,77.285
+press_clear_goal_back_z010,20 seconds,15.05,66.831,77.285
+press_clear_goal_back_z010,20 seconds,15.1,67.92,77.285
+press_clear_goal_back_z010,20 seconds,15.15,68.119,77.285
+press_clear_goal_back_z010,20 seconds,15.2,67.561,77.285
+press_clear_goal_back_z010,20 seconds,15.25,66.202,77.285
+press_clear_goal_back_z010,20 seconds,15.3,64.304,77.285
+press_clear_goal_back_z010,20 seconds,15.35,61.802,77.285
+press_clear_goal_back_z010,20 seconds,15.4,59.478,77.285
+press_clear_goal_back_z010,20 seconds,15.45,58.525,77.285
+press_clear_goal_back_z010,20 seconds,15.5,59.052,77.285
+press_clear_goal_back_z010,20 seconds,15.55,58.263,77.285
+press_clear_goal_back_z010,20 seconds,15.6,55.794,77.285
+press_clear_goal_back_z010,20 seconds,15.65,54.64,77.285
+press_clear_goal_back_z010,20 seconds,15.7,54.572,77.285
+press_clear_goal_back_z010,20 seconds,15.75,55.086,77.285
+press_clear_goal_back_z010,20 seconds,15.8,56.119,77.285
+press_clear_goal_back_z010,20 seconds,15.85,57.715,77.285
+press_clear_goal_back_z010,20 seconds,15.9,59.61,77.285
+press_clear_goal_back_z010,20 seconds,15.95,61.663,77.285
+press_clear_goal_back_z010,20 seconds,16.0,63.725,77.285
+press_clear_goal_back_z010,20 seconds,16.05,65.468,77.285
+press_clear_goal_back_z010,20 seconds,16.1,66.776,77.285
+press_clear_goal_back_z010,20 seconds,16.15,67.398,77.285
+press_clear_goal_back_z010,20 seconds,16.2,66.754,77.285
+press_clear_goal_back_z010,20 seconds,16.25,64.362,77.285
+press_clear_goal_back_z010,20 seconds,16.3,60.0,77.285
+press_clear_goal_back_z010,20 seconds,16.35,53.742,77.285
+press_clear_goal_back_z010,20 seconds,16.4,46.027,77.285
+press_clear_goal_back_z010,20 seconds,16.45,37.637,77.285
+press_clear_goal_back_z010,20 seconds,16.5,29.422,77.285
+press_clear_goal_back_z010,20 seconds,16.55,22.253,77.285
+press_clear_goal_back_z010,20 seconds,16.6,16.778,77.285
+press_clear_goal_back_z010,20 seconds,16.65,13.226,77.285
+press_clear_goal_back_z010,20 seconds,16.7,11.342,77.285
+press_clear_goal_back_z010,20 seconds,16.75,10.605,77.285
+press_clear_goal_back_z010,20 seconds,16.8,10.354,77.285
+press_clear_goal_back_z010,20 seconds,16.85,10.278,77.285
+press_clear_goal_back_z010,20 seconds,16.9,10.275,77.285
+press_clear_goal_back_z010,20 seconds,16.95,10.305,77.285
+press_clear_goal_back_z010,20 seconds,17.0,10.344,77.285
+press_clear_goal_back_z010,20 seconds,17.05,10.375,77.285
+press_clear_goal_back_z010,20 seconds,17.1,10.389,77.285
+press_clear_goal_back_z010,20 seconds,17.15,10.366,77.285
+press_clear_goal_back_z010,20 seconds,17.2,10.333,77.285
+press_clear_goal_back_z010,20 seconds,17.25,10.341,77.285
+press_clear_goal_back_z010,20 seconds,17.3,10.401,77.285
+press_clear_goal_back_z010,20 seconds,17.35,10.482,77.285
+press_clear_goal_back_z010,20 seconds,17.4,10.564,77.285
+press_clear_goal_back_z010,20 seconds,17.45,10.63,77.285
+press_clear_goal_back_z010,20 seconds,17.5,10.691,77.268
+press_clear_goal_back_z010,20 seconds,17.55,10.733,77.307
+press_clear_goal_back_z010,20 seconds,17.6,10.799,77.377
+press_clear_goal_back_z010,20 seconds,17.65,10.944,77.492
+press_clear_goal_back_z010,20 seconds,17.7,11.024,77.614
+press_clear_goal_back_z010,20 seconds,17.75,11.092,77.704
+press_clear_goal_back_z010,20 seconds,17.8,11.171,77.866
+press_clear_goal_back_z010,20 seconds,17.85,11.213,78.135
+press_clear_goal_back_z010,20 seconds,17.9,11.216,78.587
+press_clear_goal_back_z010,20 seconds,17.95,11.246,79.279
+press_clear_goal_back_z010,20 seconds,18.0,11.299,79.901
+press_clear_goal_back_z010,20 seconds,18.05,11.498,80.552
+press_clear_goal_back_z010,20 seconds,18.1,11.774,81.189
+press_clear_goal_back_z010,20 seconds,18.15,11.896,81.53
+press_clear_goal_back_z010,20 seconds,18.2,12.039,81.611
+press_clear_goal_back_z010,20 seconds,18.25,12.023,82.048
+press_clear_goal_back_z010,20 seconds,18.3,11.937,82.449
+press_clear_goal_back_z010,20 seconds,18.35,11.983,82.791
+press_clear_goal_back_z010,20 seconds,18.4,11.819,83.252
+press_clear_goal_back_z010,20 seconds,18.45,11.835,83.529
+press_clear_goal_back_z010,20 seconds,18.5,11.682,83.895
+press_clear_goal_back_z010,20 seconds,18.55,11.62,84.274
+press_clear_goal_back_z010,20 seconds,18.6,11.587,84.595
+press_clear_goal_back_z010,20 seconds,18.65,11.525,84.933
+press_clear_goal_back_z010,20 seconds,18.7,11.508,85.287
+press_clear_goal_back_z010,20 seconds,18.75,11.442,85.651
+press_clear_goal_back_z010,20 seconds,18.8,11.408,85.948
+press_clear_goal_back_z010,20 seconds,18.85,11.383,86.237
+press_clear_goal_back_z010,20 seconds,18.9,11.363,86.506
+press_clear_goal_back_z010,20 seconds,18.95,11.348,86.726
+press_clear_goal_back_z010,20 seconds,19.0,11.311,86.988
+press_clear_goal_back_z010,20 seconds,19.05,11.918,87.284
+press_clear_goal_back_z010,20 seconds,19.1,14.427,87.441
+press_clear_goal_back_z010,20 seconds,19.15,18.853,87.466
+press_clear_goal_back_z010,20 seconds,19.2,25.078,87.467
+press_clear_goal_back_z010,20 seconds,19.25,32.706,87.467
+press_clear_goal_back_z010,20 seconds,19.3,40.81,87.467
+press_clear_goal_back_z010,20 seconds,19.35,48.59,87.467
+press_clear_goal_back_z010,20 seconds,19.4,55.219,87.467
+press_clear_goal_back_z010,20 seconds,19.45,59.804,87.467
+press_clear_goal_back_z010,20 seconds,19.5,62.344,87.467
+press_clear_goal_back_z010,20 seconds,19.55,63.91,87.467
+press_clear_goal_back_z010,20 seconds,19.6,65.173,87.467
+press_clear_goal_back_z010,20 seconds,19.65,65.696,87.467
+press_clear_goal_back_z010,20 seconds,19.7,66.261,87.467
+press_clear_goal_back_z010,20 seconds,19.75,67.473,87.467
+press_clear_goal_back_z010,20 seconds,19.8,69.204,87.467
+press_clear_goal_back_z010,20 seconds,19.85,71.11,87.467
+press_clear_goal_back_z010,20 seconds,19.9,73.185,87.467
+press_clear_goal_back_z010,20 seconds,19.95,75.492,87.467
+press_clear_goal_back_z010,20 seconds,20.0,77.864,87.467
+Dloop_current_z040,pressed block top,0.05,40.066,143.288
+Dloop_current_z040,pressed block top,0.1,40.329,143.288
+Dloop_current_z040,pressed block top,0.15,40.961,143.288
+Dloop_current_z040,pressed block top,0.2,42.536,143.288
+Dloop_current_z040,pressed block top,0.25,45.837,143.288
+Dloop_current_z040,pressed block top,0.3,51.217,143.288
+Dloop_current_z040,pressed block top,0.35,57.735,143.288
+Dloop_current_z040,pressed block top,0.4,63.451,143.288
+Dloop_current_z040,pressed block top,0.45,67.83,143.288
+Dloop_current_z040,pressed block top,0.5,71.126,143.288
+Dloop_current_z040,pressed block top,0.55,73.746,143.288
+Dloop_current_z040,pressed block top,0.6,74.94,143.288
+Dloop_current_z040,pressed block top,0.65,72.419,143.288
+Dloop_current_z040,pressed block top,0.7,67.028,143.288
+Dloop_current_z040,pressed block top,0.75,62.122,143.288
+Dloop_current_z040,pressed block top,0.8,57.29,143.288
+Dloop_current_z040,pressed block top,0.85,51.618,143.288
+Dloop_current_z040,pressed block top,0.9,44.713,143.288
+Dloop_current_z040,pressed block top,0.95,36.725,143.288
+Dloop_current_z040,pressed block top,1.0,28.427,143.288
+Dloop_current_z040,pressed block top,1.05,20.835,143.288
+Dloop_current_z040,pressed block top,1.1,15.177,143.288
+Dloop_current_z040,pressed block top,1.15,11.745,143.288
+Dloop_current_z040,pressed block top,1.2,10.256,143.288
+Dloop_current_z040,pressed block top,1.25,9.889,143.288
+Dloop_current_z040,pressed block top,1.3,9.836,143.288
+Dloop_current_z040,pressed block top,1.35,9.81,143.288
+Dloop_current_z040,pressed block top,1.4,9.715,143.288
+Dloop_current_z040,pressed block top,1.45,9.498,143.288
+Dloop_current_z040,pressed block top,1.5,9.229,143.288
+Dloop_current_z040,pressed block top,1.55,8.98,143.288
+Dloop_current_z040,pressed block top,1.6,8.731,143.288
+Dloop_current_z040,pressed block top,1.65,8.446,143.288
+Dloop_current_z040,pressed block top,1.7,8.126,143.288
+Dloop_current_z040,pressed block top,1.75,7.805,143.288
+Dloop_current_z040,pressed block top,1.8,7.483,143.288
+Dloop_current_z040,pressed block top,1.85,7.175,143.288
+Dloop_current_z040,pressed block top,1.9,6.914,143.288
+Dloop_current_z040,pressed block top,1.95,6.679,143.288
+Dloop_current_z040,pressed block top,2.0,6.617,142.664
+Dloop_current_z040,pressed block top,2.05,6.482,141.22
+Dloop_current_z040,pressed block top,2.1,6.282,139.345
+Dloop_current_z040,pressed block top,2.15,6.058,137.206
+Dloop_current_z040,pressed block top,2.2,5.878,134.973
+Dloop_current_z040,pressed block top,2.25,5.713,132.746
+Dloop_current_z040,pressed block top,2.3,5.499,130.611
+Dloop_current_z040,pressed block top,2.35,5.246,128.759
+Dloop_current_z040,pressed block top,2.4,5.047,127.007
+Dloop_current_z040,pressed block top,2.45,5.01,124.893
+Dloop_current_z040,pressed block top,2.5,4.911,122.83
+Dloop_current_z040,pressed block top,2.55,4.791,120.462
+Dloop_current_z040,pressed block top,2.6,4.746,118.412
+Dloop_current_z040,pressed block top,2.65,4.592,116.389
+Dloop_current_z040,pressed block top,2.7,4.613,114.094
+Dloop_current_z040,pressed block top,2.75,4.574,111.854
+Dloop_current_z040,pressed block top,2.8,4.423,109.573
+Dloop_current_z040,pressed block top,2.85,4.42,107.47
+Dloop_current_z040,pressed block top,2.9,4.495,105.401
+Dloop_current_z040,pressed block top,2.95,4.622,103.184
+Dloop_current_z040,pressed block top,3.0,4.569,100.95
+Dloop_current_z040,pressed block top,3.05,4.694,99.148
+Dloop_current_z040,pressed block top,3.1,4.808,97.263
+Dloop_current_z040,pressed block top,3.15,4.855,96.007
+Dloop_current_z040,pressed block top,3.2,4.924,94.454
+Dloop_current_z040,pressed block top,3.25,5.031,92.46
+Dloop_current_z040,pressed block top,3.3,4.991,90.514
+Dloop_current_z040,pressed block top,3.35,4.961,88.71
+Dloop_current_z040,pressed block top,3.4,4.969,87.054
+Dloop_current_z040,pressed block top,3.45,5.035,85.573
+Dloop_current_z040,pressed block top,3.5,5.07,84.166
+Dloop_current_z040,pressed block top,3.55,5.107,82.586
+Dloop_current_z040,pressed block top,3.6,5.042,81.101
+Dloop_current_z040,pressed block top,3.65,5.04,79.577
+Dloop_current_z040,pressed block top,3.7,5.125,77.905
+Dloop_current_z040,pressed block top,3.75,5.093,76.547
+Dloop_current_z040,pressed block top,3.8,5.085,75.286
+Dloop_current_z040,pressed block top,3.85,5.102,74.309
+Dloop_current_z040,pressed block top,3.9,5.134,73.191
+Dloop_current_z040,pressed block top,3.95,5.177,72.168
+Dloop_current_z040,pressed block top,4.0,5.148,71.515
+Dloop_current_z040,pressed block top,4.05,5.229,70.559
+Dloop_current_z040,pressed block top,4.1,5.393,69.55
+Dloop_current_z040,pressed block top,4.15,5.474,68.639
+Dloop_current_z040,pressed block top,4.2,5.513,67.758
+Dloop_current_z040,pressed block top,4.25,5.508,66.846
+Dloop_current_z040,pressed block top,4.3,5.531,65.818
+Dloop_current_z040,pressed block top,4.35,5.601,64.937
+Dloop_current_z040,pressed block top,4.4,5.646,64.098
+Dloop_current_z040,pressed block top,4.45,5.697,63.319
+Dloop_current_z040,pressed block top,4.5,5.783,62.633
+Dloop_current_z040,pressed block top,4.55,5.792,62.055
+Dloop_current_z040,pressed block top,4.6,5.866,61.497
+Dloop_current_z040,pressed block top,4.65,5.839,61.183
+Dloop_current_z040,pressed block top,4.7,5.89,60.864
+Dloop_current_z040,pressed block top,4.75,5.882,60.78
+Dloop_current_z040,pressed block top,4.8,5.925,60.777
+Dloop_current_z040,pressed block top,4.85,5.992,60.777
+Dloop_current_z040,pressed block top,4.9,6.044,60.777
+Dloop_current_z040,pressed block top,4.95,6.093,60.777
+Dloop_current_z040,pressed block top,5.0,6.123,60.777
+Dloop_current_z040,pressed block top,5.05,6.153,60.777
+Dloop_current_z040,pressed block top,5.1,6.188,60.777
+Dloop_current_z040,pressed block top,5.15,6.209,60.777
+Dloop_current_z040,pressed block top,5.2,6.228,60.777
+Dloop_current_z040,pressed block top,5.25,6.266,60.777
+Dloop_current_z040,pressed block top,5.3,6.311,60.777
+Dloop_current_z040,pressed block top,5.35,6.359,60.777
+Dloop_current_z040,pressed block top,5.4,6.426,60.777
+Dloop_current_z040,pressed block top,5.45,6.505,60.777
+Dloop_current_z040,pressed block top,5.5,6.592,60.777
+Dloop_current_z040,pressed block top,5.55,6.691,60.777
+Dloop_current_z040,pressed block top,5.6,6.778,60.777
+Dloop_current_z040,pressed block top,5.65,6.851,60.777
+Dloop_current_z040,pressed block top,5.7,6.926,60.777
+Dloop_current_z040,pressed block top,5.75,7.003,60.777
+Dloop_current_z040,pressed block top,5.8,7.078,60.777
+Dloop_current_z040,pressed block top,5.85,7.146,60.777
+Dloop_current_z040,pressed block top,5.9,7.212,60.777
+Dloop_current_z040,pressed block top,5.95,7.277,60.777
+Dloop_current_z040,pressed block top,6.0,7.34,60.777
+Dloop_current_z040,pressed block top,6.05,7.189,60.777
+Dloop_current_z040,pressed block top,6.1,6.923,60.777
+Dloop_current_z040,pressed block top,6.15,6.873,60.777
+Dloop_current_z040,pressed block top,6.2,6.933,60.777
+Dloop_current_z040,pressed block top,6.25,7.042,60.777
+Dloop_current_z040,pressed block top,6.3,7.163,60.777
+Dloop_current_z040,pressed block top,6.35,7.283,60.777
+Dloop_current_z040,pressed block top,6.4,7.395,60.777
+Dloop_current_z040,pressed block top,6.45,7.512,60.777
+Dloop_current_z040,pressed block top,6.5,7.63,60.777
+Dloop_current_z040,pressed block top,6.55,7.723,60.777
+Dloop_current_z040,pressed block top,6.6,7.816,60.777
+Dloop_current_z040,pressed block top,6.65,7.925,60.777
+Dloop_current_z040,pressed block top,6.7,8.067,60.777
+Dloop_current_z040,pressed block top,6.75,8.216,60.777
+Dloop_current_z040,pressed block top,6.8,8.341,60.777
+Dloop_current_z040,pressed block top,6.85,8.455,60.777
+Dloop_current_z040,pressed block top,6.9,8.554,60.777
+Dloop_current_z040,pressed block top,6.95,8.627,60.777
+Dloop_current_z040,pressed block top,7.0,8.674,60.777
+Dloop_current_z040,pressed block top,7.05,8.525,60.777
+Dloop_current_z040,pressed block top,7.1,8.273,60.777
+Dloop_current_z040,pressed block top,7.15,8.223,60.777
+Dloop_current_z040,pressed block top,7.2,8.267,60.777
+Dloop_current_z040,pressed block top,7.25,8.333,60.777
+Dloop_current_z040,pressed block top,7.3,8.397,60.777
+Dloop_current_z040,pressed block top,7.35,8.456,60.777
+Dloop_current_z040,pressed block top,7.4,8.518,60.777
+Dloop_current_z040,pressed block top,7.45,8.583,60.777
+Dloop_current_z040,pressed block top,7.5,8.644,60.777
+Dloop_current_z040,pressed block top,7.55,8.691,60.777
+Dloop_current_z040,pressed block top,7.6,8.719,60.777
+Dloop_current_z040,pressed block top,7.65,8.739,60.777
+Dloop_current_z040,pressed block top,7.7,8.759,60.777
+Dloop_current_z040,pressed block top,7.75,8.781,60.777
+Dloop_current_z040,pressed block top,7.8,8.817,60.777
+Dloop_current_z040,pressed block top,7.85,8.887,60.777
+Dloop_current_z040,pressed block top,7.9,9.028,60.777
+Dloop_current_z040,pressed block top,7.95,9.322,60.777
+Dloop_current_z040,pressed block top,8.0,9.829,60.777
+Dloop_current_z040,pressed block top,8.05,10.024,60.777
+Dloop_current_z040,pressed block top,8.1,9.953,60.777
+Dloop_current_z040,pressed block top,8.15,10.307,60.777
+Dloop_current_z040,pressed block top,8.2,10.687,60.777
+Dloop_current_z040,pressed block top,8.25,11.124,60.777
+Dloop_current_z040,pressed block top,8.3,12.261,60.777
+Dloop_current_z040,pressed block top,8.35,14.504,60.777
+Dloop_current_z040,pressed block top,8.4,18.081,60.777
+Dloop_current_z040,pressed block top,8.45,23.045,60.777
+Dloop_current_z040,pressed block top,8.5,29.3,60.777
+Dloop_current_z040,pressed block top,8.55,37.026,60.777
+Dloop_current_z040,pressed block top,8.6,45.783,60.777
+Dloop_current_z040,pressed block top,8.65,53.841,60.777
+Dloop_current_z040,pressed block top,8.7,60.157,60.777
+Dloop_current_z040,pressed block top,8.75,64.276,60.777
+Dloop_current_z040,pressed block top,8.8,66.274,60.777
+Dloop_current_z040,pressed block top,8.85,66.971,60.777
+Dloop_current_z040,pressed block top,8.9,67.286,60.777
+Dloop_current_z040,pressed block top,8.95,67.665,60.777
+Dloop_current_z040,pressed block top,9.0,68.306,60.777
+Dloop_current_z040,pressed block top,9.05,69.167,60.777
+Dloop_current_z040,pressed block top,9.1,70.107,60.777
+Dloop_current_z040,pressed block top,9.15,71.078,60.777
+Dloop_current_z040,pressed block top,9.2,72.147,60.777
+Dloop_current_z040,pressed block top,9.25,73.31,60.777
+Dloop_current_z040,pressed block top,9.3,74.56,60.777
+Dloop_current_z040,pressed block top,9.35,75.764,60.777
+Dloop_current_z040,pressed block top,9.4,76.775,60.777
+Dloop_current_z040,pressed block top,9.45,77.805,60.777
+Dloop_current_z040,pressed block top,9.5,78.891,60.777
+Dloop_current_z040,pressed block top,9.55,79.874,60.777
+Dloop_current_z040,pressed block top,9.6,80.725,60.777
+Dloop_current_z040,pressed block top,9.65,81.493,60.777
+Dloop_current_z040,pressed block top,9.7,82.317,60.777
+Dloop_current_z040,pressed block top,9.75,83.128,60.777
+Dloop_current_z040,pressed block top,9.8,83.831,60.777
+Dloop_current_z040,pressed block top,9.85,84.406,60.777
+Dloop_current_z040,pressed block top,9.9,84.864,60.777
+Dloop_current_z040,pressed block top,9.95,84.962,60.777
+Dloop_current_z040,pressed block top,10.0,84.341,60.777
+Dloop_current_z040,pressed block top,10.05,83.273,60.777
+Dloop_current_z040,pressed block top,10.1,82.23,60.777
+Dloop_current_z040,pressed block top,10.15,81.219,60.777
+Dloop_current_z040,pressed block top,10.2,79.953,60.777
+Dloop_current_z040,pressed block top,10.25,78.27,60.777
+Dloop_current_z040,pressed block top,10.3,76.358,60.777
+Dloop_current_z040,pressed block top,10.35,74.529,60.777
+Dloop_current_z040,pressed block top,10.4,72.669,60.777
+Dloop_current_z040,pressed block top,10.45,70.63,60.777
+Dloop_current_z040,pressed block top,10.5,68.734,60.777
+Dloop_current_z040,pressed block top,10.55,66.069,60.777
+Dloop_current_z040,pressed block top,10.6,60.844,60.777
+Dloop_current_z040,pressed block top,10.65,53.737,60.777
+Dloop_current_z040,pressed block top,10.7,45.317,60.777
+Dloop_current_z040,pressed block top,10.75,36.38,60.777
+Dloop_current_z040,pressed block top,10.8,27.73,60.777
+Dloop_current_z040,pressed block top,10.85,20.114,60.777
+Dloop_current_z040,pressed block top,10.9,14.179,60.777
+Dloop_current_z040,pressed block top,10.95,10.21,60.777
+Dloop_current_z040,pressed block top,11.0,8.283,60.777
+Dloop_current_z040,pressed block top,11.05,7.714,60.777
+Dloop_current_z040,pressed block top,11.1,7.4,60.777
+Dloop_current_z040,pressed block top,11.15,6.766,60.777
+Dloop_current_z040,pressed block top,11.2,5.712,60.777
+Dloop_current_z040,pressed block top,11.25,4.456,60.777
+Dloop_current_z040,pressed block top,11.3,3.209,60.777
+Dloop_current_z040,pressed block top,11.35,2.274,60.777
+Dloop_current_z040,pressed block top,11.4,1.79,60.777
+Dloop_current_z040,pressed block top,11.45,1.666,60.777
+Dloop_current_z040,pressed block top,11.5,1.924,60.777
+Dloop_current_z040,pressed block top,11.55,2.08,60.777
+Dloop_current_z040,pressed block top,11.6,1.884,60.777
+Dloop_current_z040,pressed block top,11.65,1.861,60.777
+Dloop_current_z040,pressed block top,11.7,2.257,61.502
+Dloop_current_z040,pressed block top,11.75,2.936,63.366
+Dloop_current_z040,pressed block top,11.8,3.609,64.861
+Dloop_current_z040,pressed block top,11.85,4.313,65.889
+Dloop_current_z040,pressed block top,11.9,5.127,66.423
+Dloop_current_z040,pressed block top,11.95,6.027,66.661
+Dloop_current_z040,pressed block top,12.0,6.791,66.73
+Dloop_current_z040,pressed block top,12.05,7.311,66.766
+Dloop_current_z040,pressed block top,12.1,7.634,66.775
+Dloop_current_z040,pressed block top,12.15,7.905,66.775
+Dloop_current_z040,pressed block top,12.2,8.347,66.774
+Dloop_current_z040,pressed block top,12.25,9.071,66.774
+Dloop_current_z040,pressed block top,12.3,10.052,66.774
+Dloop_current_z040,pressed block top,12.35,10.887,66.774
+Dloop_current_z040,pressed block top,12.4,11.024,66.774
+Dloop_current_z040,pressed block top,12.45,10.616,66.774
+Dloop_current_z040,pressed block top,12.5,10.468,66.774
+Dloop_current_z040,pressed block top,12.55,10.97,66.774
+Dloop_current_z040,pressed block top,12.6,12.155,66.774
+Dloop_current_z040,pressed block top,12.65,14.905,66.774
+Dloop_current_z040,pressed block top,12.7,19.056,66.774
+Dloop_current_z040,pressed block top,12.75,23.987,66.774
+Dloop_current_z040,pressed block top,12.8,29.378,66.774
+Dloop_current_z040,pressed block top,12.85,34.868,66.774
+Dloop_current_z040,pressed block top,12.9,40.14,66.774
+Dloop_current_z040,pressed block top,12.95,44.901,66.774
+Dloop_current_z040,pressed block top,13.0,48.585,66.774
+Dloop_current_z040,pressed block top,13.05,52.597,66.774
+Dloop_current_z040,pressed block top,13.1,58.744,66.774
+Dloop_current_z040,pressed block top,13.15,63.674,66.774
+Dloop_current_z040,pressed block top,13.2,66.189,66.774
+Dloop_current_z040,pressed block top,13.25,66.917,66.774
+Dloop_current_z040,pressed block top,13.3,66.772,66.774
+Dloop_current_z040,pressed block top,13.35,65.959,66.774
+Dloop_current_z040,pressed block top,13.4,64.581,66.774
+Dloop_current_z040,pressed block top,13.45,63.195,66.774
+Dloop_current_z040,pressed block top,13.5,62.645,66.774
+Dloop_current_z040,pressed block top,13.55,63.051,66.774
+Dloop_current_z040,pressed block top,13.6,63.759,66.774
+Dloop_current_z040,pressed block top,13.65,64.524,66.774
+Dloop_current_z040,pressed block top,13.7,65.099,66.774
+Dloop_current_z040,pressed block top,13.75,64.767,66.774
+Dloop_current_z040,pressed block top,13.8,63.048,66.774
+Dloop_current_z040,pressed block top,13.85,59.62,66.774
+Dloop_current_z040,pressed block top,13.9,54.344,66.774
+Dloop_current_z040,pressed block top,13.95,47.647,66.774
+Dloop_current_z040,pressed block top,14.0,40.134,66.774
+Dloop_current_z040,pressed block top,14.05,38.363,66.198
+Dloop_current_z040,pressed block top,14.1,38.225,65.526
+Dloop_current_z040,pressed block top,14.15,37.719,65.197
+Dloop_current_z040,pressed block top,14.2,37.444,64.959
+Dloop_current_z040,pressed block top,14.25,37.242,64.798
+Dloop_clear_goal_back_z010,pressed block top,0.05,9.352,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.1,7.819,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.15,6.78,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.2,7.117,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.25,8.717,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.3,11.257,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.35,14.666,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.4,19.239,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.45,25.014,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.5,31.955,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.55,40.135,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.6,49.221,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.65,57.972,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.7,65.052,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.75,69.326,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.8,70.773,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.85,69.693,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.9,64.561,143.288
+Dloop_clear_goal_back_z010,pressed block top,0.95,55.152,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.0,47.397,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.05,46.854,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.1,52.454,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.15,59.413,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.2,63.856,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.25,64.547,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.3,61.684,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.35,56.298,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.4,49.147,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.45,40.945,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.5,32.481,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.55,24.577,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.6,18.216,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.65,13.927,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.7,11.635,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.75,10.878,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.8,10.77,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.85,10.787,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.9,10.767,143.288
+Dloop_clear_goal_back_z010,pressed block top,1.95,10.674,143.288
+Dloop_clear_goal_back_z010,pressed block top,2.0,10.558,143.28
+Dloop_clear_goal_back_z010,pressed block top,2.05,10.558,143.092
+Dloop_clear_goal_back_z010,pressed block top,2.1,10.457,142.719
+Dloop_clear_goal_back_z010,pressed block top,2.15,10.32,142.243
+Dloop_clear_goal_back_z010,pressed block top,2.2,10.138,141.633
+Dloop_clear_goal_back_z010,pressed block top,2.25,9.921,140.897
+Dloop_clear_goal_back_z010,pressed block top,2.3,9.693,140.006
+Dloop_clear_goal_back_z010,pressed block top,2.35,9.466,138.988
+Dloop_clear_goal_back_z010,pressed block top,2.4,9.226,137.723
+Dloop_clear_goal_back_z010,pressed block top,2.45,9.006,136.42
+Dloop_clear_goal_back_z010,pressed block top,2.5,8.737,135.055
+Dloop_clear_goal_back_z010,pressed block top,2.55,8.702,133.548
+Dloop_clear_goal_back_z010,pressed block top,2.6,8.731,132.201
+Dloop_clear_goal_back_z010,pressed block top,2.65,8.908,130.858
+Dloop_clear_goal_back_z010,pressed block top,2.7,9.153,129.639
+Dloop_clear_goal_back_z010,pressed block top,2.75,9.746,128.403
+Dloop_clear_goal_back_z010,pressed block top,2.8,10.887,127.192
+Dloop_clear_goal_back_z010,pressed block top,2.85,12.414,126.019
+Dloop_clear_goal_back_z010,pressed block top,2.9,13.645,124.824
+Dloop_clear_goal_back_z010,pressed block top,2.95,14.842,123.581
+Dloop_clear_goal_back_z010,pressed block top,3.0,15.628,122.122
+Dloop_clear_goal_back_z010,pressed block top,3.05,18.642,121.025
+Dloop_clear_goal_back_z010,pressed block top,3.1,26.693,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.15,36.177,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.2,45.432,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.25,53.814,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.3,60.528,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.35,65.023,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.4,67.431,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.45,68.897,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.5,71.793,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.55,75.938,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.6,77.444,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.65,74.839,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.7,70.307,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.75,65.565,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.8,60.468,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.85,54.524,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.9,47.538,120.995
+Dloop_clear_goal_back_z010,pressed block top,3.95,39.66,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.0,31.457,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.05,23.764,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.1,17.471,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.15,13.276,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.2,11.148,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.25,10.434,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.3,10.258,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.35,10.188,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.4,10.096,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.45,9.951,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.5,9.769,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.55,9.589,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.6,9.416,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.65,9.203,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.7,8.952,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.75,8.698,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.8,8.452,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.85,8.227,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.9,8.018,120.995
+Dloop_clear_goal_back_z010,pressed block top,4.95,7.818,120.995
+Dloop_clear_goal_back_z010,pressed block top,5.0,7.592,120.995
+Dloop_clear_goal_back_z010,pressed block top,5.05,7.339,120.86
+Dloop_clear_goal_back_z010,pressed block top,5.1,7.454,119.316
+Dloop_clear_goal_back_z010,pressed block top,5.15,7.419,117.872
+Dloop_clear_goal_back_z010,pressed block top,5.2,7.448,116.21
+Dloop_clear_goal_back_z010,pressed block top,5.25,7.364,114.626
+Dloop_clear_goal_back_z010,pressed block top,5.3,7.368,112.942
+Dloop_clear_goal_back_z010,pressed block top,5.35,7.265,111.221
+Dloop_clear_goal_back_z010,pressed block top,5.4,7.131,109.485
+Dloop_clear_goal_back_z010,pressed block top,5.45,7.079,107.806
+Dloop_clear_goal_back_z010,pressed block top,5.5,6.942,106.154
+Dloop_clear_goal_back_z010,pressed block top,5.55,6.844,104.521
+Dloop_clear_goal_back_z010,pressed block top,5.6,6.682,102.876
+Dloop_clear_goal_back_z010,pressed block top,5.65,6.528,101.106
+Dloop_clear_goal_back_z010,pressed block top,5.7,6.376,99.105
+Dloop_clear_goal_back_z010,pressed block top,5.75,6.329,97.051
+Dloop_clear_goal_back_z010,pressed block top,5.8,6.418,94.857
+Dloop_clear_goal_back_z010,pressed block top,5.85,6.385,92.947
+Dloop_clear_goal_back_z010,pressed block top,5.9,6.412,91.059
+Dloop_clear_goal_back_z010,pressed block top,5.95,6.465,89.126
+Dloop_clear_goal_back_z010,pressed block top,6.0,6.36,87.405
+Dloop_clear_goal_back_z010,pressed block top,6.05,6.162,85.512
+Dloop_clear_goal_back_z010,pressed block top,6.1,5.989,83.838
+Dloop_clear_goal_back_z010,pressed block top,6.15,5.86,81.943
+Dloop_clear_goal_back_z010,pressed block top,6.2,5.832,80.159
+Dloop_clear_goal_back_z010,pressed block top,6.25,5.852,78.634
+Dloop_clear_goal_back_z010,pressed block top,6.3,5.909,77.103
+Dloop_clear_goal_back_z010,pressed block top,6.35,5.926,75.266
+Dloop_clear_goal_back_z010,pressed block top,6.4,5.897,73.691
+Dloop_clear_goal_back_z010,pressed block top,6.45,5.943,72.04
+Dloop_clear_goal_back_z010,pressed block top,6.5,5.972,70.413
+Dloop_clear_goal_back_z010,pressed block top,6.55,5.991,68.674
+Dloop_clear_goal_back_z010,pressed block top,6.6,5.875,67.271
+Dloop_clear_goal_back_z010,pressed block top,6.65,5.86,65.933
+Dloop_clear_goal_back_z010,pressed block top,6.7,5.934,64.583
+Dloop_clear_goal_back_z010,pressed block top,6.75,5.881,63.694
+Dloop_clear_goal_back_z010,pressed block top,6.8,5.83,62.828
+Dloop_clear_goal_back_z010,pressed block top,6.85,5.838,62.085
+Dloop_clear_goal_back_z010,pressed block top,6.9,5.872,61.248
+Dloop_clear_goal_back_z010,pressed block top,6.95,5.912,60.359
+Dloop_clear_goal_back_z010,pressed block top,7.0,5.872,59.587
+Dloop_clear_goal_back_z010,pressed block top,7.05,5.894,59.12
+Dloop_clear_goal_back_z010,pressed block top,7.1,6.004,58.357
+Dloop_clear_goal_back_z010,pressed block top,7.15,6.029,57.612
+Dloop_clear_goal_back_z010,pressed block top,7.2,6.103,56.631
+Dloop_clear_goal_back_z010,pressed block top,7.25,6.186,55.811
+Dloop_clear_goal_back_z010,pressed block top,7.3,6.182,54.995
+Dloop_clear_goal_back_z010,pressed block top,7.35,6.207,54.35
+Dloop_clear_goal_back_z010,pressed block top,7.4,6.267,53.763
+Dloop_clear_goal_back_z010,pressed block top,7.45,6.293,53.298
+Dloop_clear_goal_back_z010,pressed block top,7.5,6.329,52.928
+Dloop_clear_goal_back_z010,pressed block top,7.55,6.394,52.727
+Dloop_clear_goal_back_z010,pressed block top,7.6,6.445,52.575
+Dloop_clear_goal_back_z010,pressed block top,7.65,6.445,52.464
+Dloop_clear_goal_back_z010,pressed block top,7.7,6.49,52.346
+Dloop_clear_goal_back_z010,pressed block top,7.75,6.493,52.322
+Dloop_clear_goal_back_z010,pressed block top,7.8,6.498,52.317
+Dloop_clear_goal_back_z010,pressed block top,7.85,6.555,52.315
+Dloop_clear_goal_back_z010,pressed block top,7.9,6.615,52.315
+Dloop_clear_goal_back_z010,pressed block top,7.95,6.673,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.0,6.732,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.05,6.821,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.1,6.925,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.15,6.978,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.2,7.03,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.25,7.091,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.3,7.145,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.35,7.214,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.4,7.304,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.45,7.406,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.5,7.52,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.55,7.64,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.6,7.735,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.65,7.805,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.7,7.876,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.75,7.96,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.8,8.049,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.85,8.139,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.9,8.227,52.315
+Dloop_clear_goal_back_z010,pressed block top,8.95,8.305,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.0,8.371,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.05,8.349,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.1,8.286,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.15,8.328,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.2,8.42,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.25,8.515,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.3,8.601,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.35,8.679,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.4,8.754,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.45,8.827,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.5,8.906,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.55,8.987,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.6,9.053,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.65,9.098,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.7,9.134,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.75,9.175,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.8,9.22,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.85,9.269,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.9,9.341,52.315
+Dloop_clear_goal_back_z010,pressed block top,9.95,9.455,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.0,9.655,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.05,9.693,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.1,9.546,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.15,9.585,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.2,9.775,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.25,10.079,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.3,10.51,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.35,11.172,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.4,12.121,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.45,13.421,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.5,15.277,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.55,18.584,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.6,24.31,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.65,31.971,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.7,40.773,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.75,49.732,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.8,57.777,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.85,63.997,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.9,68.082,52.315
+Dloop_clear_goal_back_z010,pressed block top,10.95,70.176,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.0,70.914,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.05,71.29,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.1,71.845,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.15,72.633,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.2,73.56,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.25,74.645,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.3,75.828,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.35,77.018,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.4,78.24,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.45,79.728,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.5,81.301,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.55,82.297,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.6,83.224,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.65,84.549,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.7,85.662,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.75,86.527,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.8,87.226,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.85,87.812,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.9,88.277,52.315
+Dloop_clear_goal_back_z010,pressed block top,11.95,88.504,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.0,88.318,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.05,87.613,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.1,86.651,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.15,85.81,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.2,84.74,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.25,83.182,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.3,81.467,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.35,79.837,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.4,78.007,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.45,75.903,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.5,74.006,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.55,71.907,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.6,69.329,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.65,66.075,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.7,61.225,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.75,54.857,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.8,47.398,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.85,39.333,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.9,31.387,52.315
+Dloop_clear_goal_back_z010,pressed block top,12.95,24.171,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.0,18.34,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.05,14.276,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.1,11.934,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.15,10.843,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.2,10.447,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.25,10.292,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.3,10.167,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.35,10.01,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.4,9.871,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.45,9.83,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.5,9.849,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.55,10.151,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.6,11.413,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.65,14.258,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.7,18.878,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.75,24.693,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.8,31.258,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.85,38.398,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.9,45.64,52.315
+Dloop_clear_goal_back_z010,pressed block top,13.95,52.277,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.0,57.686,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.05,62.042,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.1,65.521,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.15,67.077,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.2,66.527,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.25,63.079,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.3,57.659,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.35,53.799,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.4,53.247,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.45,55.639,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.5,59.5,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.55,59.494,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.6,55.536,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.65,53.92,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.7,55.036,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.75,57.664,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.8,60.206,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.85,61.667,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.9,61.915,52.315
+Dloop_clear_goal_back_z010,pressed block top,14.95,60.681,52.315
+Dloop_clear_goal_back_z010,pressed block top,15.0,57.625,52.315
+Dloop_clear_goal_back_z010,pressed block top,15.05,52.106,52.315
+Dloop_clear_goal_back_z010,pressed block top,15.1,44.155,52.315
+Dloop_clear_goal_back_z010,pressed block top,15.15,38.437,52.038
+Dloop_clear_goal_back_z010,pressed block top,15.2,38.72,50.755
+Dloop_clear_goal_back_z010,pressed block top,15.25,38.393,50.364
+Dloop_clear_goal_back_z010,pressed block top,15.3,38.27,50.103
+Dloop_clear_goal_back_z010,pressed block top,15.35,38.263,49.88
+Hloop_current_z040,pressed block top,0.05,39.549,162.743
+Hloop_current_z040,pressed block top,0.1,38.183,162.744
+Hloop_current_z040,pressed block top,0.15,36.927,162.744
+Hloop_current_z040,pressed block top,0.2,36.564,162.744
+Hloop_current_z040,pressed block top,0.25,37.674,162.744
+Hloop_current_z040,pressed block top,0.3,40.824,162.744
+Hloop_current_z040,pressed block top,0.35,45.733,162.744
+Hloop_current_z040,pressed block top,0.4,51.309,162.744
+Hloop_current_z040,pressed block top,0.45,56.348,162.744
+Hloop_current_z040,pressed block top,0.5,59.877,162.744
+Hloop_current_z040,pressed block top,0.55,60.956,162.744
+Hloop_current_z040,pressed block top,0.6,59.741,162.744
+Hloop_current_z040,pressed block top,0.65,58.621,162.744
+Hloop_current_z040,pressed block top,0.7,58.734,162.744
+Hloop_current_z040,pressed block top,0.75,59.874,162.744
+Hloop_current_z040,pressed block top,0.8,61.455,162.744
+Hloop_current_z040,pressed block top,0.85,62.698,162.744
+Hloop_current_z040,pressed block top,0.9,62.947,162.744
+Hloop_current_z040,pressed block top,0.95,62.543,162.744
+Hloop_current_z040,pressed block top,1.0,61.793,162.744
+Hloop_current_z040,pressed block top,1.05,60.658,162.744
+Hloop_current_z040,pressed block top,1.1,59.536,162.744
+Hloop_current_z040,pressed block top,1.15,58.85,162.744
+Hloop_current_z040,pressed block top,1.2,58.637,162.744
+Hloop_current_z040,pressed block top,1.25,58.729,162.744
+Hloop_current_z040,pressed block top,1.3,58.354,162.744
+Hloop_current_z040,pressed block top,1.35,57.005,162.744
+Hloop_current_z040,pressed block top,1.4,54.501,162.744
+Hloop_current_z040,pressed block top,1.45,50.785,162.744
+Hloop_current_z040,pressed block top,1.5,45.724,162.744
+Hloop_current_z040,pressed block top,1.55,38.865,162.744
+Hloop_current_z040,pressed block top,1.6,30.346,162.744
+Hloop_current_z040,pressed block top,1.65,22.327,162.744
+Hloop_current_z040,pressed block top,1.7,16.119,162.744
+Hloop_current_z040,pressed block top,1.75,12.058,162.744
+Hloop_current_z040,pressed block top,1.8,9.928,162.744
+Hloop_current_z040,pressed block top,1.85,9.368,162.744
+Hloop_current_z040,pressed block top,1.9,9.329,162.744
+Hloop_current_z040,pressed block top,1.95,9.324,162.744
+Hloop_current_z040,pressed block top,2.0,9.267,162.744
+Hloop_current_z040,pressed block top,2.05,9.19,162.744
+Hloop_current_z040,pressed block top,2.1,9.114,162.744
+Hloop_current_z040,pressed block top,2.15,9.026,162.744
+Hloop_current_z040,pressed block top,2.2,8.888,162.744
+Hloop_current_z040,pressed block top,2.25,8.67,162.744
+Hloop_current_z040,pressed block top,2.3,8.417,162.744
+Hloop_current_z040,pressed block top,2.35,8.182,162.744
+Hloop_current_z040,pressed block top,2.4,7.961,162.744
+Hloop_current_z040,pressed block top,2.45,7.749,162.744
+Hloop_current_z040,pressed block top,2.5,7.55,162.744
+Hloop_current_z040,pressed block top,2.55,7.119,162.744
+Hloop_current_z040,pressed block top,2.6,7.056,162.744
+Hloop_current_z040,pressed block top,2.65,8.271,162.744
+Hloop_current_z040,pressed block top,2.7,10.364,162.744
+Hloop_current_z040,pressed block top,2.75,13.334,162.744
+Hloop_current_z040,pressed block top,2.8,17.707,162.744
+Hloop_current_z040,pressed block top,2.85,23.72,162.744
+Hloop_current_z040,pressed block top,2.9,31.238,162.744
+Hloop_current_z040,pressed block top,2.95,39.812,162.744
+Hloop_current_z040,pressed block top,3.0,48.667,162.744
+Hloop_current_z040,pressed block top,3.05,56.871,162.744
+Hloop_current_z040,pressed block top,3.1,63.37,162.744
+Hloop_current_z040,pressed block top,3.15,67.16,162.744
+Hloop_current_z040,pressed block top,3.2,68.583,162.744
+Hloop_current_z040,pressed block top,3.25,69.56,162.744
+Hloop_current_z040,pressed block top,3.3,70.75,162.744
+Hloop_current_z040,pressed block top,3.35,70.332,162.744
+Hloop_current_z040,pressed block top,3.4,67.966,162.744
+Hloop_current_z040,pressed block top,3.45,65.043,162.744
+Hloop_current_z040,pressed block top,3.5,61.706,162.744
+Hloop_current_z040,pressed block top,3.55,56.794,162.744
+Hloop_current_z040,pressed block top,3.6,49.358,162.744
+Hloop_current_z040,pressed block top,3.65,40.672,162.744
+Hloop_current_z040,pressed block top,3.7,31.894,162.744
+Hloop_current_z040,pressed block top,3.75,23.835,162.744
+Hloop_current_z040,pressed block top,3.8,17.107,162.744
+Hloop_current_z040,pressed block top,3.85,12.283,162.744
+Hloop_current_z040,pressed block top,3.9,9.67,162.744
+Hloop_current_z040,pressed block top,3.95,8.799,162.744
+Hloop_current_z040,pressed block top,4.0,8.621,162.744
+Hloop_current_z040,pressed block top,4.05,8.575,162.744
+Hloop_current_z040,pressed block top,4.1,8.533,162.744
+Hloop_current_z040,pressed block top,4.15,8.476,162.744
+Hloop_current_z040,pressed block top,4.2,8.392,162.744
+Hloop_current_z040,pressed block top,4.25,8.271,162.744
+Hloop_current_z040,pressed block top,4.3,8.1,162.744
+Hloop_current_z040,pressed block top,4.35,7.896,162.744
+Hloop_current_z040,pressed block top,4.4,7.682,162.744
+Hloop_current_z040,pressed block top,4.45,7.485,162.744
+Hloop_current_z040,pressed block top,4.5,7.295,162.744
+Hloop_current_z040,pressed block top,4.55,6.941,162.744
+Hloop_current_z040,pressed block top,4.6,6.741,162.744
+Hloop_current_z040,pressed block top,4.65,7.372,162.744
+Hloop_current_z040,pressed block top,4.7,8.872,162.744
+Hloop_current_z040,pressed block top,4.75,10.878,162.744
+Hloop_current_z040,pressed block top,4.8,13.719,162.744
+Hloop_current_z040,pressed block top,4.85,18.582,162.744
+Hloop_current_z040,pressed block top,4.9,25.211,162.744
+Hloop_current_z040,pressed block top,4.95,33.244,162.744
+Hloop_current_z040,pressed block top,5.0,41.422,162.744
+Hloop_current_z040,pressed block top,5.05,47.099,162.744
+Hloop_current_z040,pressed block top,5.1,48.435,162.744
+Hloop_current_z040,pressed block top,5.15,48.333,162.744
+Hloop_current_z040,pressed block top,5.2,50.793,162.744
+Hloop_current_z040,pressed block top,5.25,53.742,162.744
+Hloop_current_z040,pressed block top,5.3,54.63,162.744
+Hloop_current_z040,pressed block top,5.35,53.236,162.744
+Hloop_current_z040,pressed block top,5.4,50.01,162.744
+Hloop_current_z040,pressed block top,5.45,45.283,162.744
+Hloop_current_z040,pressed block top,5.5,39.238,162.744
+Hloop_current_z040,pressed block top,5.55,32.058,162.744
+Hloop_current_z040,pressed block top,5.6,24.481,162.744
+Hloop_current_z040,pressed block top,5.65,18.218,162.744
+Hloop_current_z040,pressed block top,5.7,14.276,162.74
+Hloop_current_z040,pressed block top,5.75,13.066,162.712
+Hloop_current_z040,pressed block top,5.8,12.513,162.683
+Hloop_current_z040,pressed block top,5.85,12.243,162.647
+Hloop_current_z040,pressed block top,5.9,12.079,162.581
+Hloop_current_z040,pressed block top,5.95,11.942,162.49
+Hloop_current_z040,pressed block top,6.0,11.817,162.362
+Hloop_current_z040,pressed block top,6.05,11.699,162.186
+Hloop_current_z040,pressed block top,6.1,11.582,161.957
+Hloop_current_z040,pressed block top,6.15,11.447,161.683
+Hloop_current_z040,pressed block top,6.2,11.3,161.347
+Hloop_current_z040,pressed block top,6.25,11.135,160.917
+Hloop_current_z040,pressed block top,6.3,10.99,160.424
+Hloop_current_z040,pressed block top,6.35,10.79,159.757
+Hloop_current_z040,pressed block top,6.4,10.63,158.952
+Hloop_current_z040,pressed block top,6.45,10.461,158.064
+Hloop_current_z040,pressed block top,6.5,10.287,157.042
+Hloop_current_z040,pressed block top,6.55,11.386,156.331
+Hloop_current_z040,pressed block top,6.6,15.656,156.3
+Hloop_current_z040,pressed block top,6.65,22.152,156.3
+Hloop_current_z040,pressed block top,6.7,30.397,156.3
+Hloop_current_z040,pressed block top,6.75,39.522,156.3
+Hloop_current_z040,pressed block top,6.8,48.468,156.3
+Hloop_current_z040,pressed block top,6.85,56.329,156.3
+Hloop_current_z040,pressed block top,6.9,62.105,156.3
+Hloop_current_z040,pressed block top,6.95,65.375,156.3
+Hloop_current_z040,pressed block top,7.0,66.934,156.3
+Hloop_current_z040,pressed block top,7.05,67.612,156.3
+Hloop_current_z040,pressed block top,7.1,67.451,156.3
+Hloop_current_z040,pressed block top,7.15,66.857,156.3
+Hloop_current_z040,pressed block top,7.2,66.299,156.3
+Hloop_current_z040,pressed block top,7.25,65.126,156.3
+Hloop_current_z040,pressed block top,7.3,62.52,156.3
+Hloop_current_z040,pressed block top,7.35,58.072,156.3
+Hloop_current_z040,pressed block top,7.4,51.785,156.3
+Hloop_current_z040,pressed block top,7.45,44.244,156.3
+Hloop_current_z040,pressed block top,7.5,36.225,156.3
+Hloop_current_z040,pressed block top,7.55,28.247,156.3
+Hloop_current_z040,pressed block top,7.6,21.061,156.3
+Hloop_current_z040,pressed block top,7.65,16.13,156.203
+Hloop_current_z040,pressed block top,7.7,13.82,156.12
+Hloop_current_z040,pressed block top,7.75,12.668,156.071
+Hloop_current_z040,pressed block top,7.8,12.122,156.001
+Hloop_current_z040,pressed block top,7.85,11.805,155.888
+Hloop_current_z040,pressed block top,7.9,11.553,155.772
+Hloop_current_z040,pressed block top,7.95,11.341,155.638
+Hloop_current_z040,pressed block top,8.0,11.161,155.464
+Hloop_current_z040,pressed block top,8.05,11.002,155.24
+Hloop_current_z040,pressed block top,8.1,10.843,154.957
+Hloop_current_z040,pressed block top,8.15,10.675,154.62
+Hloop_current_z040,pressed block top,8.2,10.508,154.214
+Hloop_current_z040,pressed block top,8.25,10.336,153.736
+Hloop_current_z040,pressed block top,8.3,10.155,153.139
+Hloop_current_z040,pressed block top,8.35,9.999,152.421
+Hloop_current_z040,pressed block top,8.4,9.857,151.605
+Hloop_current_z040,pressed block top,8.45,9.731,150.696
+Hloop_current_z040,pressed block top,8.5,9.515,149.7
+Hloop_current_z040,pressed block top,8.55,10.251,149.0
+Hloop_current_z040,pressed block top,8.6,13.437,148.977
+Hloop_current_z040,pressed block top,8.65,18.42,148.975
+Hloop_current_z040,pressed block top,8.7,25.188,148.975
+Hloop_current_z040,pressed block top,8.75,33.321,148.975
+Hloop_current_z040,pressed block top,8.8,42.094,148.975
+Hloop_current_z040,pressed block top,8.85,50.493,148.975
+Hloop_current_z040,pressed block top,8.9,57.553,148.975
+Hloop_current_z040,pressed block top,8.95,62.773,148.975
+Hloop_current_z040,pressed block top,9.0,65.874,148.975
+Hloop_current_z040,pressed block top,9.05,65.764,148.975
+Hloop_current_z040,pressed block top,9.1,65.31,148.975
+Hloop_current_z040,pressed block top,9.15,67.082,148.975
+Hloop_current_z040,pressed block top,9.2,67.073,148.975
+Hloop_current_z040,pressed block top,9.25,65.675,148.975
+Hloop_current_z040,pressed block top,9.3,64.367,148.975
+Hloop_current_z040,pressed block top,9.35,62.311,148.975
+Hloop_current_z040,pressed block top,9.4,59.303,148.975
+Hloop_current_z040,pressed block top,9.45,55.139,148.975
+Hloop_current_z040,pressed block top,9.5,49.892,148.975
+Hloop_current_z040,pressed block top,9.55,43.162,148.975
+Hloop_current_z040,pressed block top,9.6,37.689,149.39
+Hloop_current_z040,pressed block top,9.65,37.162,150.247
+Hloop_current_z040,pressed block top,9.7,36.562,150.835
+Hloop_current_z040,pressed block top,9.75,36.082,151.05
+Hloop_current_z040,pressed block top,9.8,35.857,150.969
+Hloop_clear_goal_back_z010,20 seconds,0.05,9.56,162.743
+Hloop_clear_goal_back_z010,20 seconds,0.1,8.547,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.15,7.712,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.2,7.486,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.25,8.131,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.3,9.758,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.35,12.27,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.4,15.657,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.45,20.064,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.5,25.637,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.55,32.752,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.6,41.513,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.65,50.583,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.7,58.608,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.75,64.65,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.8,68.393,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.85,69.973,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.9,70.186,162.744
+Hloop_clear_goal_back_z010,20 seconds,0.95,69.674,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.0,67.984,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.05,66.205,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.1,65.288,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.15,64.545,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.2,63.796,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.25,62.251,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.3,59.086,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.35,54.133,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.4,47.59,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.45,40.023,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.5,32.088,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.55,24.524,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.6,18.222,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.65,13.868,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.7,11.492,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.75,10.647,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.8,10.53,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.85,10.566,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.9,10.58,162.744
+Hloop_clear_goal_back_z010,20 seconds,1.95,10.553,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.0,10.492,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.05,10.432,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.1,10.375,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.15,10.249,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.2,10.026,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.25,9.751,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.3,9.468,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.35,9.184,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.4,8.932,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.45,8.698,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.5,8.452,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.55,8.429,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.6,9.17,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.65,10.754,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.7,13.041,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.75,16.428,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.8,21.332,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.85,27.923,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.9,35.874,162.744
+Hloop_clear_goal_back_z010,20 seconds,2.95,44.498,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.0,52.815,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.05,59.831,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.1,64.385,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.15,66.3,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.2,67.082,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.25,68.165,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.3,68.45,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.35,66.658,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.4,63.978,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.45,61.233,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.5,57.867,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.55,52.56,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.6,44.51,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.65,35.52,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.7,26.969,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.75,19.576,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.8,13.888,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.85,10.393,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.9,8.999,162.744
+Hloop_clear_goal_back_z010,20 seconds,3.95,8.709,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.0,8.68,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.05,8.649,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.1,8.607,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.15,8.557,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.2,8.496,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.25,8.397,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.3,8.218,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.35,7.98,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.4,7.739,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.45,7.534,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.5,7.352,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.55,6.759,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.6,6.569,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.65,7.807,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.7,9.829,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.75,12.972,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.8,17.741,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.85,24.139,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.9,31.965,162.744
+Hloop_clear_goal_back_z010,20 seconds,4.95,40.697,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.0,49.397,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.05,57.263,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.1,63.415,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.15,66.914,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.2,68.204,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.25,69.009,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.3,70.299,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.35,70.021,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.4,67.53,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.45,65.052,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.5,62.786,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.55,58.708,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.6,51.258,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.65,42.44,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.7,33.581,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.75,25.511,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.8,18.859,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.85,14.209,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.9,11.805,162.744
+Hloop_clear_goal_back_z010,20 seconds,5.95,11.03,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.0,10.881,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.05,10.846,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.1,10.806,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.15,10.749,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.2,10.677,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.25,10.592,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.3,10.467,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.35,10.292,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.4,10.117,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.45,9.962,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.5,9.802,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.55,10.154,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.6,11.645,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.65,14.339,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.7,18.761,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.75,25.11,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.8,33.158,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.85,41.925,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.9,50.419,162.744
+Hloop_clear_goal_back_z010,20 seconds,6.95,57.201,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.0,61.183,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.05,61.359,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.1,57.488,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.15,52.061,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.2,46.069,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.25,40.469,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.3,35.478,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.35,30.788,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.4,26.528,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.45,23.091,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.5,20.195,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.55,17.433,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.6,14.897,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.65,13.572,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.7,13.218,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.75,13.156,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.8,13.113,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.85,13.03,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.9,12.898,162.744
+Hloop_clear_goal_back_z010,20 seconds,7.95,12.737,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.0,12.547,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.05,12.334,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.1,12.123,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.15,11.924,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.2,11.7,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.25,11.447,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.3,11.208,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.35,10.992,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.4,10.821,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.45,10.655,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.5,10.442,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.55,12.017,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.6,17.202,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.65,24.379,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.7,32.989,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.75,42.333,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.8,51.415,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.85,59.374,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.9,65.274,162.744
+Hloop_clear_goal_back_z010,20 seconds,8.95,68.64,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.0,70.051,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.05,70.808,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.1,71.427,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.15,71.208,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.2,69.779,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.25,67.229,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.3,63.554,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.35,58.418,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.4,51.759,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.45,44.132,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.5,36.096,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.55,28.074,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.6,20.621,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.65,14.876,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.7,11.368,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.75,9.795,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.8,9.356,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.85,9.272,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.9,9.232,162.744
+Hloop_clear_goal_back_z010,20 seconds,9.95,9.154,162.744
+Hloop_clear_goal_back_z010,20 seconds,10.0,9.027,162.744
+Hloop_clear_goal_back_z010,20 seconds,10.05,8.89,162.744
+Hloop_clear_goal_back_z010,20 seconds,10.1,8.768,162.744
+Hloop_clear_goal_back_z010,20 seconds,10.15,8.648,162.744
+Hloop_clear_goal_back_z010,20 seconds,10.2,8.491,162.744
+Hloop_clear_goal_back_z010,20 seconds,10.25,8.286,162.744
+Hloop_clear_goal_back_z010,20 seconds,10.3,8.088,162.744
+Hloop_clear_goal_back_z010,20 seconds,10.35,7.921,162.744
+Hloop_clear_goal_back_z010,20 seconds,10.4,7.751,162.744
+Hloop_clear_goal_back_z010,20 seconds,10.45,7.762,162.231
+Hloop_clear_goal_back_z010,20 seconds,10.5,7.739,161.364
+Hloop_clear_goal_back_z010,20 seconds,10.55,7.587,160.411
+Hloop_clear_goal_back_z010,20 seconds,10.6,7.462,159.178
+Hloop_clear_goal_back_z010,20 seconds,10.65,7.323,157.874
+Hloop_clear_goal_back_z010,20 seconds,10.7,6.963,156.644
+Hloop_clear_goal_back_z010,20 seconds,10.75,6.806,155.361
+Hloop_clear_goal_back_z010,20 seconds,10.8,6.739,154.087
+Hloop_clear_goal_back_z010,20 seconds,10.85,6.579,152.667
+Hloop_clear_goal_back_z010,20 seconds,10.9,6.369,151.234
+Hloop_clear_goal_back_z010,20 seconds,10.95,6.281,149.68
+Hloop_clear_goal_back_z010,20 seconds,11.0,6.159,148.172
+Hloop_clear_goal_back_z010,20 seconds,11.05,6.043,146.544
+Hloop_clear_goal_back_z010,20 seconds,11.1,6.023,144.722
+Hloop_clear_goal_back_z010,20 seconds,11.15,5.956,142.765
+Hloop_clear_goal_back_z010,20 seconds,11.2,5.819,141.123
+Hloop_clear_goal_back_z010,20 seconds,11.25,5.775,139.158
+Hloop_clear_goal_back_z010,20 seconds,11.3,5.685,137.3
+Hloop_clear_goal_back_z010,20 seconds,11.35,5.501,135.683
+Hloop_clear_goal_back_z010,20 seconds,11.4,5.549,133.613
+Hloop_clear_goal_back_z010,20 seconds,11.45,5.529,131.545
+Hloop_clear_goal_back_z010,20 seconds,11.5,5.482,129.485
+Hloop_clear_goal_back_z010,20 seconds,11.55,5.463,127.958
+Hloop_clear_goal_back_z010,20 seconds,11.6,5.418,126.119
+Hloop_clear_goal_back_z010,20 seconds,11.65,5.336,124.286
+Hloop_clear_goal_back_z010,20 seconds,11.7,5.32,122.307
+Hloop_clear_goal_back_z010,20 seconds,11.75,5.288,120.161
+Hloop_clear_goal_back_z010,20 seconds,11.8,5.281,118.243
+Hloop_clear_goal_back_z010,20 seconds,11.85,5.402,116.156
+Hloop_clear_goal_back_z010,20 seconds,11.9,5.369,113.966
+Hloop_clear_goal_back_z010,20 seconds,11.95,5.374,111.87
+Hloop_clear_goal_back_z010,20 seconds,12.0,5.38,109.437
+Hloop_clear_goal_back_z010,20 seconds,12.05,5.319,107.701
+Hloop_clear_goal_back_z010,20 seconds,12.1,5.377,105.61
+Hloop_clear_goal_back_z010,20 seconds,12.15,5.371,103.45
+Hloop_clear_goal_back_z010,20 seconds,12.2,5.421,101.146
+Hloop_clear_goal_back_z010,20 seconds,12.25,5.484,99.295
+Hloop_clear_goal_back_z010,20 seconds,12.3,5.483,97.328
+Hloop_clear_goal_back_z010,20 seconds,12.35,5.469,95.418
+Hloop_clear_goal_back_z010,20 seconds,12.4,5.502,93.472
+Hloop_clear_goal_back_z010,20 seconds,12.45,5.565,91.566
+Hloop_clear_goal_back_z010,20 seconds,12.5,5.564,89.766
+Hloop_clear_goal_back_z010,20 seconds,12.55,5.782,87.573
+Hloop_clear_goal_back_z010,20 seconds,12.6,5.893,85.301
+Hloop_clear_goal_back_z010,20 seconds,12.65,5.896,83.352
+Hloop_clear_goal_back_z010,20 seconds,12.7,6.045,81.426
+Hloop_clear_goal_back_z010,20 seconds,12.75,6.132,79.693
+Hloop_clear_goal_back_z010,20 seconds,12.8,6.165,78.199
+Hloop_clear_goal_back_z010,20 seconds,12.85,6.199,76.743
+Hloop_clear_goal_back_z010,20 seconds,12.9,6.229,75.434
+Hloop_clear_goal_back_z010,20 seconds,12.95,6.281,74.074
+Hloop_clear_goal_back_z010,20 seconds,13.0,6.339,72.736
+Hloop_clear_goal_back_z010,20 seconds,13.05,6.361,71.58
+Hloop_clear_goal_back_z010,20 seconds,13.1,6.377,70.367
+Hloop_clear_goal_back_z010,20 seconds,13.15,6.429,69.578
+Hloop_clear_goal_back_z010,20 seconds,13.2,6.541,68.78
+Hloop_clear_goal_back_z010,20 seconds,13.25,6.626,67.693
+Hloop_clear_goal_back_z010,20 seconds,13.3,6.715,66.949
+Hloop_clear_goal_back_z010,20 seconds,13.35,6.76,66.169
+Hloop_clear_goal_back_z010,20 seconds,13.4,6.806,65.463
+Hloop_clear_goal_back_z010,20 seconds,13.45,6.863,64.88
+Hloop_clear_goal_back_z010,20 seconds,13.5,6.907,64.249
+Hloop_clear_goal_back_z010,20 seconds,13.55,6.699,63.93
+Hloop_clear_goal_back_z010,20 seconds,13.6,6.338,63.918
+Hloop_clear_goal_back_z010,20 seconds,13.65,6.232,63.916
+Hloop_clear_goal_back_z010,20 seconds,13.7,6.233,63.916
+Hloop_clear_goal_back_z010,20 seconds,13.75,6.268,63.916
+Hloop_clear_goal_back_z010,20 seconds,13.8,6.311,63.916
+Hloop_clear_goal_back_z010,20 seconds,13.85,6.372,63.916
+Hloop_clear_goal_back_z010,20 seconds,13.9,6.459,63.916
+Hloop_clear_goal_back_z010,20 seconds,13.95,6.553,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.0,6.665,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.05,6.8,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.1,6.927,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.15,7.044,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.2,7.162,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.25,7.296,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.3,7.451,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.35,7.606,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.4,7.757,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.45,7.893,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.5,8.019,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.55,7.823,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.6,7.416,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.65,7.319,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.7,7.383,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.75,7.489,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.8,7.592,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.85,7.691,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.9,7.817,63.916
+Hloop_clear_goal_back_z010,20 seconds,14.95,7.951,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.0,8.075,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.05,8.186,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.1,8.292,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.15,8.406,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.2,8.514,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.25,8.63,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.3,8.742,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.35,8.826,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.4,8.904,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.45,9.006,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.5,9.13,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.55,9.086,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.6,8.948,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.65,8.975,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.7,9.048,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.75,9.127,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.8,9.217,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.85,9.316,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.9,9.438,63.916
+Hloop_clear_goal_back_z010,20 seconds,15.95,9.587,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.0,9.733,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.05,9.879,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.1,10.106,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.15,10.455,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.2,10.888,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.25,11.313,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.3,11.702,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.35,12.254,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.4,13.318,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.45,15.222,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.5,18.244,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.55,23.215,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.6,30.78,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.65,39.675,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.7,48.588,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.75,56.525,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.8,62.705,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.85,66.629,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.9,68.423,63.916
+Hloop_clear_goal_back_z010,20 seconds,16.95,69.048,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.0,69.454,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.05,70.048,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.1,70.877,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.15,71.875,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.2,73.084,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.25,74.494,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.3,76.041,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.35,77.724,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.4,79.492,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.45,81.249,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.5,82.804,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.55,84.069,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.6,85.084,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.65,85.939,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.7,86.613,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.75,87.057,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.8,87.284,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.85,87.248,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.9,86.875,63.916
+Hloop_clear_goal_back_z010,20 seconds,17.95,86.052,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.0,84.565,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.05,82.803,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.1,80.75,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.15,77.781,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.2,74.643,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.25,71.857,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.3,69.544,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.35,67.528,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.4,64.703,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.45,60.103,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.5,53.749,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.55,45.984,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.6,37.574,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.65,29.192,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.7,21.565,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.75,15.512,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.8,11.284,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.85,8.807,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.9,7.665,63.916
+Hloop_clear_goal_back_z010,20 seconds,18.95,7.223,63.916
+Hloop_clear_goal_back_z010,20 seconds,19.0,7.037,63.916
+Hloop_clear_goal_back_z010,20 seconds,19.05,5.87,63.916
+Hloop_clear_goal_back_z010,20 seconds,19.1,3.839,63.916
+Hloop_clear_goal_back_z010,20 seconds,19.15,2.699,63.916
+Hloop_clear_goal_back_z010,20 seconds,19.2,2.223,63.916
+Hloop_clear_goal_back_z010,20 seconds,19.25,2.063,64.245
+Hloop_clear_goal_back_z010,20 seconds,19.3,2.342,66.759
+Hloop_clear_goal_back_z010,20 seconds,19.35,2.388,69.326
+Hloop_clear_goal_back_z010,20 seconds,19.4,2.44,72.158
+Hloop_clear_goal_back_z010,20 seconds,19.45,2.599,74.965
+Hloop_clear_goal_back_z010,20 seconds,19.5,2.863,77.755
+Hloop_clear_goal_back_z010,20 seconds,19.55,3.192,80.126
+Hloop_clear_goal_back_z010,20 seconds,19.6,3.67,81.949
+Hloop_clear_goal_back_z010,20 seconds,19.65,4.137,83.595
+Hloop_clear_goal_back_z010,20 seconds,19.7,4.641,84.893
+Hloop_clear_goal_back_z010,20 seconds,19.75,5.151,85.819
+Hloop_clear_goal_back_z010,20 seconds,19.8,5.615,86.478
+Hloop_clear_goal_back_z010,20 seconds,19.85,6.054,86.787
+Hloop_clear_goal_back_z010,20 seconds,19.9,6.464,86.925
+Hloop_clear_goal_back_z010,20 seconds,19.95,6.747,86.97
+Hloop_clear_goal_back_z010,20 seconds,20.0,6.935,86.985
+press_ready_z010,pressed block top,0.05,9.914,139.933
+press_ready_z010,pressed block top,0.1,9.848,139.933
+press_ready_z010,pressed block top,0.15,10.154,139.933
+press_ready_z010,pressed block top,0.2,10.999,139.933
+press_ready_z010,pressed block top,0.25,12.527,139.933
+press_ready_z010,pressed block top,0.3,15.094,139.933
+press_ready_z010,pressed block top,0.35,18.979,139.933
+press_ready_z010,pressed block top,0.4,24.124,139.933
+press_ready_z010,pressed block top,0.45,30.127,139.933
+press_ready_z010,pressed block top,0.5,36.614,139.933
+press_ready_z010,pressed block top,0.55,43.898,139.933
+press_ready_z010,pressed block top,0.6,52.25,139.933
+press_ready_z010,pressed block top,0.65,59.824,139.933
+press_ready_z010,pressed block top,0.7,64.969,139.933
+press_ready_z010,pressed block top,0.75,67.416,139.933
+press_ready_z010,pressed block top,0.8,68.189,139.933
+press_ready_z010,pressed block top,0.85,68.451,139.933
+press_ready_z010,pressed block top,0.9,68.62,139.933
+press_ready_z010,pressed block top,0.95,68.613,139.933
+press_ready_z010,pressed block top,1.0,68.395,139.933
+press_ready_z010,pressed block top,1.05,68.464,139.933
+press_ready_z010,pressed block top,1.1,68.694,139.933
+press_ready_z010,pressed block top,1.15,68.476,139.933
+press_ready_z010,pressed block top,1.2,67.959,139.933
+press_ready_z010,pressed block top,1.25,67.166,139.933
+press_ready_z010,pressed block top,1.3,65.721,139.933
+press_ready_z010,pressed block top,1.35,63.025,139.933
+press_ready_z010,pressed block top,1.4,58.816,139.933
+press_ready_z010,pressed block top,1.45,52.549,139.933
+press_ready_z010,pressed block top,1.5,44.527,139.933
+press_ready_z010,pressed block top,1.55,35.804,139.933
+press_ready_z010,pressed block top,1.6,27.154,139.933
+press_ready_z010,pressed block top,1.65,19.393,139.933
+press_ready_z010,pressed block top,1.7,13.37,139.933
+press_ready_z010,pressed block top,1.75,9.532,139.933
+press_ready_z010,pressed block top,1.8,7.605,139.933
+press_ready_z010,pressed block top,1.85,7.088,139.933
+press_ready_z010,pressed block top,1.9,7.018,139.933
+press_ready_z010,pressed block top,1.95,6.961,139.933
+press_ready_z010,pressed block top,2.0,6.814,139.933
+press_ready_z010,pressed block top,2.05,6.584,139.933
+press_ready_z010,pressed block top,2.1,6.327,139.933
+press_ready_z010,pressed block top,2.15,6.085,139.933
+press_ready_z010,pressed block top,2.2,5.844,139.933
+press_ready_z010,pressed block top,2.25,5.568,139.933
+press_ready_z010,pressed block top,2.3,5.269,139.933
+press_ready_z010,pressed block top,2.35,5.007,139.933
+press_ready_z010,pressed block top,2.4,4.785,139.933
+press_ready_z010,pressed block top,2.45,4.59,139.933
+press_ready_z010,pressed block top,2.5,4.427,139.933
+press_ready_z010,pressed block top,2.55,4.03,139.933
+press_ready_z010,pressed block top,2.6,3.527,139.933
+press_ready_z010,pressed block top,2.65,3.459,139.933
+press_ready_z010,pressed block top,2.7,3.784,139.933
+press_ready_z010,pressed block top,2.75,4.452,139.917
+press_ready_z010,pressed block top,2.8,5.426,138.493
+press_ready_z010,pressed block top,2.85,6.511,136.886
+press_ready_z010,pressed block top,2.9,7.984,134.847
+press_ready_z010,pressed block top,2.95,9.614,132.852
+press_ready_z010,pressed block top,3.0,10.57,130.527
+press_ready_z010,pressed block top,3.05,13.443,129.002
+press_ready_z010,pressed block top,3.1,19.727,128.498
+press_ready_z010,pressed block top,3.15,27.224,128.25
+press_ready_z010,pressed block top,3.2,35.748,128.16
+press_ready_z010,pressed block top,3.25,44.848,128.165
+press_ready_z010,pressed block top,3.3,53.514,128.166
+press_ready_z010,pressed block top,3.35,60.855,128.166
+press_ready_z010,pressed block top,3.4,66.22,128.166
+press_ready_z010,pressed block top,3.45,69.434,128.166
+press_ready_z010,pressed block top,3.5,71.073,128.166
+press_ready_z010,pressed block top,3.55,71.829,128.166
+press_ready_z010,pressed block top,3.6,72.0,128.166
+press_ready_z010,pressed block top,3.65,71.795,128.166
+press_ready_z010,pressed block top,3.7,71.31,128.166
+press_ready_z010,pressed block top,3.75,71.068,128.166
+press_ready_z010,pressed block top,3.8,71.509,128.166
+press_ready_z010,pressed block top,3.85,72.506,128.166
+press_ready_z010,pressed block top,3.9,73.606,128.166
+press_ready_z010,pressed block top,3.95,74.501,128.166
+press_ready_z010,pressed block top,4.0,75.475,128.166
+press_ready_z010,pressed block top,4.05,76.591,128.166
+press_ready_z010,pressed block top,4.1,77.434,128.166
+press_ready_z010,pressed block top,4.15,77.738,128.166
+press_ready_z010,pressed block top,4.2,77.656,128.166
+press_ready_z010,pressed block top,4.25,77.21,128.166
+press_ready_z010,pressed block top,4.3,76.307,128.166
+press_ready_z010,pressed block top,4.35,75.061,128.166
+press_ready_z010,pressed block top,4.4,73.832,128.166
+press_ready_z010,pressed block top,4.45,72.761,128.166
+press_ready_z010,pressed block top,4.5,71.679,128.166
+press_ready_z010,pressed block top,4.55,70.196,128.166
+press_ready_z010,pressed block top,4.6,68.414,128.166
+press_ready_z010,pressed block top,4.65,66.43,128.166
+press_ready_z010,pressed block top,4.7,64.837,128.166
+press_ready_z010,pressed block top,4.75,64.166,128.166
+press_ready_z010,pressed block top,4.8,64.395,128.166
+press_ready_z010,pressed block top,4.85,64.594,128.166
+press_ready_z010,pressed block top,4.9,63.661,128.166
+press_ready_z010,pressed block top,4.95,61.17,128.166
+press_ready_z010,pressed block top,5.0,57.301,128.166
+press_ready_z010,pressed block top,5.05,51.758,128.166
+press_ready_z010,pressed block top,5.1,43.767,128.166
+press_ready_z010,pressed block top,5.15,38.029,128.245
+press_ready_z010,pressed block top,5.2,38.044,128.675
+press_ready_z010,pressed block top,5.25,37.656,128.964
+press_ready_z010,pressed block top,5.3,37.337,129.21
+press_ready_z010,pressed block top,5.35,37.186,129.4
+Dloop_ready_z010,20 seconds,0.05,9.946,143.288
+Dloop_ready_z010,20 seconds,0.1,10.118,143.288
+Dloop_ready_z010,20 seconds,0.15,11.098,143.288
+Dloop_ready_z010,20 seconds,0.2,13.149,143.288
+Dloop_ready_z010,20 seconds,0.25,16.409,143.288
+Dloop_ready_z010,20 seconds,0.3,21.0,143.288
+Dloop_ready_z010,20 seconds,0.35,26.57,143.288
+Dloop_ready_z010,20 seconds,0.4,32.887,143.288
+Dloop_ready_z010,20 seconds,0.45,39.567,143.288
+Dloop_ready_z010,20 seconds,0.5,46.053,143.288
+Dloop_ready_z010,20 seconds,0.55,52.633,143.288
+Dloop_ready_z010,20 seconds,0.6,59.712,143.288
+Dloop_ready_z010,20 seconds,0.65,65.239,143.288
+Dloop_ready_z010,20 seconds,0.7,68.067,143.288
+Dloop_ready_z010,20 seconds,0.75,70.338,143.288
+Dloop_ready_z010,20 seconds,0.8,75.521,143.288
+Dloop_ready_z010,20 seconds,0.85,81.55,143.288
+Dloop_ready_z010,20 seconds,0.9,82.564,143.288
+Dloop_ready_z010,20 seconds,0.95,78.119,143.288
+Dloop_ready_z010,20 seconds,1.0,71.632,143.288
+Dloop_ready_z010,20 seconds,1.05,66.476,143.288
+Dloop_ready_z010,20 seconds,1.1,63.64,143.288
+Dloop_ready_z010,20 seconds,1.15,60.591,143.288
+Dloop_ready_z010,20 seconds,1.2,56.235,143.288
+Dloop_ready_z010,20 seconds,1.25,50.175,143.288
+Dloop_ready_z010,20 seconds,1.3,42.878,143.288
+Dloop_ready_z010,20 seconds,1.35,35.159,143.288
+Dloop_ready_z010,20 seconds,1.4,27.527,143.288
+Dloop_ready_z010,20 seconds,1.45,20.125,143.288
+Dloop_ready_z010,20 seconds,1.5,13.756,143.288
+Dloop_ready_z010,20 seconds,1.55,10.727,143.288
+Dloop_ready_z010,20 seconds,1.6,11.413,143.288
+Dloop_ready_z010,20 seconds,1.65,12.049,143.288
+Dloop_ready_z010,20 seconds,1.7,12.003,143.288
+Dloop_ready_z010,20 seconds,1.75,11.838,143.288
+Dloop_ready_z010,20 seconds,1.8,11.655,143.288
+Dloop_ready_z010,20 seconds,1.85,11.36,143.288
+Dloop_ready_z010,20 seconds,1.9,10.991,143.288
+Dloop_ready_z010,20 seconds,1.95,10.698,143.288
+Dloop_ready_z010,20 seconds,2.0,10.493,143.288
+Dloop_ready_z010,20 seconds,2.05,10.327,143.288
+Dloop_ready_z010,20 seconds,2.1,10.133,143.288
+Dloop_ready_z010,20 seconds,2.15,9.905,143.288
+Dloop_ready_z010,20 seconds,2.2,9.676,143.288
+Dloop_ready_z010,20 seconds,2.25,9.48,143.288
+Dloop_ready_z010,20 seconds,2.3,9.324,143.288
+Dloop_ready_z010,20 seconds,2.35,9.226,143.288
+Dloop_ready_z010,20 seconds,2.4,9.165,143.288
+Dloop_ready_z010,20 seconds,2.45,9.095,143.288
+Dloop_ready_z010,20 seconds,2.5,8.952,143.288
+Dloop_ready_z010,20 seconds,2.55,8.072,143.288
+Dloop_ready_z010,20 seconds,2.6,7.083,143.288
+Dloop_ready_z010,20 seconds,2.65,7.793,143.288
+Dloop_ready_z010,20 seconds,2.7,9.787,143.288
+Dloop_ready_z010,20 seconds,2.75,12.407,143.288
+Dloop_ready_z010,20 seconds,2.8,16.155,143.288
+Dloop_ready_z010,20 seconds,2.85,21.679,143.288
+Dloop_ready_z010,20 seconds,2.9,28.971,143.288
+Dloop_ready_z010,20 seconds,2.95,37.501,143.288
+Dloop_ready_z010,20 seconds,3.0,46.325,143.288
+Dloop_ready_z010,20 seconds,3.05,54.706,143.288
+Dloop_ready_z010,20 seconds,3.1,62.177,143.288
+Dloop_ready_z010,20 seconds,3.15,67.353,143.288
+Dloop_ready_z010,20 seconds,3.2,69.323,143.288
+Dloop_ready_z010,20 seconds,3.25,68.098,143.288
+Dloop_ready_z010,20 seconds,3.3,62.647,143.288
+Dloop_ready_z010,20 seconds,3.35,54.617,143.288
+Dloop_ready_z010,20 seconds,3.4,50.482,143.288
+Dloop_ready_z010,20 seconds,3.45,53.156,143.288
+Dloop_ready_z010,20 seconds,3.5,59.02,143.288
+Dloop_ready_z010,20 seconds,3.55,63.211,143.288
+Dloop_ready_z010,20 seconds,3.6,64.492,143.288
+Dloop_ready_z010,20 seconds,3.65,63.272,143.288
+Dloop_ready_z010,20 seconds,3.7,59.419,143.288
+Dloop_ready_z010,20 seconds,3.75,53.296,143.288
+Dloop_ready_z010,20 seconds,3.8,45.525,143.288
+Dloop_ready_z010,20 seconds,3.85,36.894,143.288
+Dloop_ready_z010,20 seconds,3.9,28.174,143.288
+Dloop_ready_z010,20 seconds,3.95,20.092,143.288
+Dloop_ready_z010,20 seconds,4.0,13.476,143.288
+Dloop_ready_z010,20 seconds,4.05,8.965,143.288
+Dloop_ready_z010,20 seconds,4.1,6.438,143.288
+Dloop_ready_z010,20 seconds,4.15,5.321,143.288
+Dloop_ready_z010,20 seconds,4.2,4.966,143.288
+Dloop_ready_z010,20 seconds,4.25,4.85,143.288
+Dloop_ready_z010,20 seconds,4.3,4.753,143.288
+Dloop_ready_z010,20 seconds,4.35,4.617,143.288
+Dloop_ready_z010,20 seconds,4.4,4.399,143.288
+Dloop_ready_z010,20 seconds,4.45,4.107,143.288
+Dloop_ready_z010,20 seconds,4.5,3.785,143.288
+Dloop_ready_z010,20 seconds,4.55,2.837,143.288
+Dloop_ready_z010,20 seconds,4.6,1.435,143.288
+Dloop_ready_z010,20 seconds,4.65,0.652,143.288
+Dloop_ready_z010,20 seconds,4.7,0.529,142.498
+Dloop_ready_z010,20 seconds,4.75,0.694,140.828
+Dloop_ready_z010,20 seconds,4.8,0.592,139.296
+Dloop_ready_z010,20 seconds,4.85,0.418,137.763
+Dloop_ready_z010,20 seconds,4.9,0.322,136.19
+Dloop_ready_z010,20 seconds,4.95,0.249,134.447
+Dloop_ready_z010,20 seconds,5.0,0.171,132.503
+Dloop_ready_z010,20 seconds,5.05,0.107,130.73
+Dloop_ready_z010,20 seconds,5.1,0.032,128.858
+Dloop_ready_z010,20 seconds,5.15,0.036,126.973
+Dloop_ready_z010,20 seconds,5.2,0.071,125.067
+Dloop_ready_z010,20 seconds,5.25,0.091,122.923
+Dloop_ready_z010,20 seconds,5.3,0.057,121.039
+Dloop_ready_z010,20 seconds,5.35,0.132,119.279
+Dloop_ready_z010,20 seconds,5.4,0.065,117.043
+Dloop_ready_z010,20 seconds,5.45,0.059,115.138
+Dloop_ready_z010,20 seconds,5.5,0.034,113.468
+Dloop_ready_z010,20 seconds,5.55,0.194,111.898
+Dloop_ready_z010,20 seconds,5.6,0.204,110.345
+Dloop_ready_z010,20 seconds,5.65,0.28,108.805
+Dloop_ready_z010,20 seconds,5.7,0.356,107.264
+Dloop_ready_z010,20 seconds,5.75,0.333,105.906
+Dloop_ready_z010,20 seconds,5.8,0.38,104.516
+Dloop_ready_z010,20 seconds,5.85,0.495,103.219
+Dloop_ready_z010,20 seconds,5.9,0.56,101.933
+Dloop_ready_z010,20 seconds,5.95,0.592,100.49
+Dloop_ready_z010,20 seconds,6.0,0.459,99.442
+Dloop_ready_z010,20 seconds,6.05,0.459,98.283
+Dloop_ready_z010,20 seconds,6.1,0.568,97.015
+Dloop_ready_z010,20 seconds,6.15,0.546,95.755
+Dloop_ready_z010,20 seconds,6.2,0.392,94.869
+Dloop_ready_z010,20 seconds,6.25,0.361,93.961
+Dloop_ready_z010,20 seconds,6.3,0.329,93.054
+Dloop_ready_z010,20 seconds,6.35,0.358,92.04
+Dloop_ready_z010,20 seconds,6.4,0.421,90.925
+Dloop_ready_z010,20 seconds,6.45,0.437,90.057
+Dloop_ready_z010,20 seconds,6.5,0.408,89.034
+Dloop_ready_z010,20 seconds,6.55,0.552,87.976
+Dloop_ready_z010,20 seconds,6.6,0.807,86.769
+Dloop_ready_z010,20 seconds,6.65,1.151,85.27
+Dloop_ready_z010,20 seconds,6.7,1.162,83.994
+Dloop_ready_z010,20 seconds,6.75,1.33,83.133
+Dloop_ready_z010,20 seconds,6.8,1.323,81.739
+Dloop_ready_z010,20 seconds,6.85,1.346,79.971
+Dloop_ready_z010,20 seconds,6.9,1.264,78.698
+Dloop_ready_z010,20 seconds,6.95,1.037,77.427
+Dloop_ready_z010,20 seconds,7.0,0.977,75.94
+Dloop_ready_z010,20 seconds,7.05,1.016,74.263
+Dloop_ready_z010,20 seconds,7.1,1.062,72.992
+Dloop_ready_z010,20 seconds,7.15,1.035,71.689
+Dloop_ready_z010,20 seconds,7.2,1.05,70.43
+Dloop_ready_z010,20 seconds,7.25,1.054,69.156
+Dloop_ready_z010,20 seconds,7.3,1.131,67.918
+Dloop_ready_z010,20 seconds,7.35,1.104,66.936
+Dloop_ready_z010,20 seconds,7.4,1.096,65.885
+Dloop_ready_z010,20 seconds,7.45,1.204,64.942
+Dloop_ready_z010,20 seconds,7.5,1.236,64.062
+Dloop_ready_z010,20 seconds,7.55,1.086,63.556
+Dloop_ready_z010,20 seconds,7.6,0.925,63.21
+Dloop_ready_z010,20 seconds,7.65,0.85,63.066
+Dloop_ready_z010,20 seconds,7.7,0.862,63.059
+Dloop_ready_z010,20 seconds,7.75,0.93,63.059
+Dloop_ready_z010,20 seconds,7.8,1.003,63.058
+Dloop_ready_z010,20 seconds,7.85,1.081,63.058
+Dloop_ready_z010,20 seconds,7.9,1.167,63.058
+Dloop_ready_z010,20 seconds,7.95,1.261,63.058
+Dloop_ready_z010,20 seconds,8.0,1.357,63.058
+Dloop_ready_z010,20 seconds,8.05,1.441,63.058
+Dloop_ready_z010,20 seconds,8.1,1.517,63.058
+Dloop_ready_z010,20 seconds,8.15,1.6,63.058
+Dloop_ready_z010,20 seconds,8.2,1.69,63.058
+Dloop_ready_z010,20 seconds,8.25,1.789,63.058
+Dloop_ready_z010,20 seconds,8.3,1.89,63.058
+Dloop_ready_z010,20 seconds,8.35,1.993,63.058
+Dloop_ready_z010,20 seconds,8.4,2.098,63.058
+Dloop_ready_z010,20 seconds,8.45,2.203,63.058
+Dloop_ready_z010,20 seconds,8.5,2.3,63.058
+Dloop_ready_z010,20 seconds,8.55,2.199,63.058
+Dloop_ready_z010,20 seconds,8.6,1.99,63.058
+Dloop_ready_z010,20 seconds,8.65,1.975,63.058
+Dloop_ready_z010,20 seconds,8.7,2.059,63.058
+Dloop_ready_z010,20 seconds,8.75,2.173,63.058
+Dloop_ready_z010,20 seconds,8.8,2.276,63.058
+Dloop_ready_z010,20 seconds,8.85,2.359,63.058
+Dloop_ready_z010,20 seconds,8.9,2.442,63.058
+Dloop_ready_z010,20 seconds,8.95,2.544,63.058
+Dloop_ready_z010,20 seconds,9.0,2.672,63.058
+Dloop_ready_z010,20 seconds,9.05,2.812,63.058
+Dloop_ready_z010,20 seconds,9.1,2.956,63.058
+Dloop_ready_z010,20 seconds,9.15,3.093,63.058
+Dloop_ready_z010,20 seconds,9.2,3.217,63.058
+Dloop_ready_z010,20 seconds,9.25,3.323,63.058
+Dloop_ready_z010,20 seconds,9.3,3.42,63.058
+Dloop_ready_z010,20 seconds,9.35,3.509,63.058
+Dloop_ready_z010,20 seconds,9.4,3.594,63.058
+Dloop_ready_z010,20 seconds,9.45,3.669,63.058
+Dloop_ready_z010,20 seconds,9.5,3.738,63.058
+Dloop_ready_z010,20 seconds,9.55,3.411,63.058
+Dloop_ready_z010,20 seconds,9.6,2.817,63.058
+Dloop_ready_z010,20 seconds,9.65,2.599,63.058
+Dloop_ready_z010,20 seconds,9.7,2.582,63.058
+Dloop_ready_z010,20 seconds,9.75,2.66,63.058
+Dloop_ready_z010,20 seconds,9.8,2.79,63.058
+Dloop_ready_z010,20 seconds,9.85,2.926,63.058
+Dloop_ready_z010,20 seconds,9.9,3.05,63.058
+Dloop_ready_z010,20 seconds,9.95,3.174,63.058
+Dloop_ready_z010,20 seconds,10.0,3.315,63.058
+Dloop_ready_z010,20 seconds,10.05,3.468,63.058
+Dloop_ready_z010,20 seconds,10.1,3.613,63.058
+Dloop_ready_z010,20 seconds,10.15,3.745,63.058
+Dloop_ready_z010,20 seconds,10.2,3.872,63.058
+Dloop_ready_z010,20 seconds,10.25,3.987,63.058
+Dloop_ready_z010,20 seconds,10.3,4.097,63.058
+Dloop_ready_z010,20 seconds,10.35,4.198,63.058
+Dloop_ready_z010,20 seconds,10.4,4.281,63.058
+Dloop_ready_z010,20 seconds,10.45,4.356,63.058
+Dloop_ready_z010,20 seconds,10.5,4.426,63.058
+Dloop_ready_z010,20 seconds,10.55,3.979,63.058
+Dloop_ready_z010,20 seconds,10.6,3.212,63.058
+Dloop_ready_z010,20 seconds,10.65,2.955,63.058
+Dloop_ready_z010,20 seconds,10.7,2.965,63.058
+Dloop_ready_z010,20 seconds,10.75,3.067,63.058
+Dloop_ready_z010,20 seconds,10.8,3.153,63.058
+Dloop_ready_z010,20 seconds,10.85,3.21,63.058
+Dloop_ready_z010,20 seconds,10.9,3.305,63.058
+Dloop_ready_z010,20 seconds,10.95,3.431,63.058
+Dloop_ready_z010,20 seconds,11.0,3.589,63.058
+Dloop_ready_z010,20 seconds,11.05,3.736,63.058
+Dloop_ready_z010,20 seconds,11.1,3.871,63.058
+Dloop_ready_z010,20 seconds,11.15,4.003,63.058
+Dloop_ready_z010,20 seconds,11.2,4.126,63.058
+Dloop_ready_z010,20 seconds,11.25,4.227,63.058
+Dloop_ready_z010,20 seconds,11.3,4.303,63.058
+Dloop_ready_z010,20 seconds,11.35,4.367,63.058
+Dloop_ready_z010,20 seconds,11.4,4.422,63.058
+Dloop_ready_z010,20 seconds,11.45,4.477,63.058
+Dloop_ready_z010,20 seconds,11.5,4.546,63.058
+Dloop_ready_z010,20 seconds,11.55,4.148,63.058
+Dloop_ready_z010,20 seconds,11.6,3.45,63.058
+Dloop_ready_z010,20 seconds,11.65,3.218,63.058
+Dloop_ready_z010,20 seconds,11.7,3.244,63.058
+Dloop_ready_z010,20 seconds,11.75,3.396,63.058
+Dloop_ready_z010,20 seconds,11.8,3.562,63.058
+Dloop_ready_z010,20 seconds,11.85,3.686,63.058
+Dloop_ready_z010,20 seconds,11.9,3.839,63.058
+Dloop_ready_z010,20 seconds,11.95,4.002,63.058
+Dloop_ready_z010,20 seconds,12.0,4.189,63.058
+Dloop_ready_z010,20 seconds,12.05,4.4,63.058
+Dloop_ready_z010,20 seconds,12.1,4.604,63.058
+Dloop_ready_z010,20 seconds,12.15,4.795,63.058
+Dloop_ready_z010,20 seconds,12.2,4.933,63.058
+Dloop_ready_z010,20 seconds,12.25,5.024,63.058
+Dloop_ready_z010,20 seconds,12.3,5.092,63.058
+Dloop_ready_z010,20 seconds,12.35,5.165,63.058
+Dloop_ready_z010,20 seconds,12.4,5.25,63.058
+Dloop_ready_z010,20 seconds,12.45,5.328,63.058
+Dloop_ready_z010,20 seconds,12.5,5.404,63.058
+Dloop_ready_z010,20 seconds,12.55,4.999,63.058
+Dloop_ready_z010,20 seconds,12.6,4.298,63.058
+Dloop_ready_z010,20 seconds,12.65,4.1,63.058
+Dloop_ready_z010,20 seconds,12.7,4.155,63.058
+Dloop_ready_z010,20 seconds,12.75,4.34,63.058
+Dloop_ready_z010,20 seconds,12.8,4.578,63.058
+Dloop_ready_z010,20 seconds,12.85,4.787,63.058
+Dloop_ready_z010,20 seconds,12.9,5.007,63.058
+Dloop_ready_z010,20 seconds,12.95,5.298,63.058
+Dloop_ready_z010,20 seconds,13.0,5.626,63.058
+Dloop_ready_z010,20 seconds,13.05,5.935,63.058
+Dloop_ready_z010,20 seconds,13.1,6.26,63.058
+Dloop_ready_z010,20 seconds,13.15,6.51,63.058
+Dloop_ready_z010,20 seconds,13.2,6.686,63.058
+Dloop_ready_z010,20 seconds,13.25,6.829,63.058
+Dloop_ready_z010,20 seconds,13.3,6.934,63.058
+Dloop_ready_z010,20 seconds,13.35,7.026,63.058
+Dloop_ready_z010,20 seconds,13.4,7.133,63.058
+Dloop_ready_z010,20 seconds,13.45,7.275,63.058
+Dloop_ready_z010,20 seconds,13.5,7.435,63.058
+Dloop_ready_z010,20 seconds,13.55,7.169,63.058
+Dloop_ready_z010,20 seconds,13.6,6.631,63.058
+Dloop_ready_z010,20 seconds,13.65,6.52,63.058
+Dloop_ready_z010,20 seconds,13.7,6.65,63.058
+Dloop_ready_z010,20 seconds,13.75,6.871,63.058
+Dloop_ready_z010,20 seconds,13.8,7.101,63.058
+Dloop_ready_z010,20 seconds,13.85,7.325,63.058
+Dloop_ready_z010,20 seconds,13.9,7.557,63.058
+Dloop_ready_z010,20 seconds,13.95,7.768,63.058
+Dloop_ready_z010,20 seconds,14.0,8.002,63.058
+Dloop_ready_z010,20 seconds,14.05,7.917,63.058
+Dloop_ready_z010,20 seconds,14.1,7.57,63.058
+Dloop_ready_z010,20 seconds,14.15,7.519,63.058
+Dloop_ready_z010,20 seconds,14.2,7.639,63.058
+Dloop_ready_z010,20 seconds,14.25,7.81,63.058
+Dloop_ready_z010,20 seconds,14.3,7.986,63.058
+Dloop_ready_z010,20 seconds,14.35,8.152,63.058
+Dloop_ready_z010,20 seconds,14.4,8.32,63.058
+Dloop_ready_z010,20 seconds,14.45,8.51,63.058
+Dloop_ready_z010,20 seconds,14.5,8.687,63.058
+Dloop_ready_z010,20 seconds,14.55,8.822,63.058
+Dloop_ready_z010,20 seconds,14.6,8.929,63.058
+Dloop_ready_z010,20 seconds,14.65,9.018,63.058
+Dloop_ready_z010,20 seconds,14.7,9.102,63.058
+Dloop_ready_z010,20 seconds,14.75,9.19,63.058
+Dloop_ready_z010,20 seconds,14.8,9.302,63.058
+Dloop_ready_z010,20 seconds,14.85,9.441,63.058
+Dloop_ready_z010,20 seconds,14.9,9.605,63.058
+Dloop_ready_z010,20 seconds,14.95,9.821,63.058
+Dloop_ready_z010,20 seconds,15.0,10.105,63.058
+Dloop_ready_z010,20 seconds,15.05,10.307,63.058
+Dloop_ready_z010,20 seconds,15.1,10.425,63.058
+Dloop_ready_z010,20 seconds,15.15,10.898,63.058
+Dloop_ready_z010,20 seconds,15.2,12.303,63.058
+Dloop_ready_z010,20 seconds,15.25,14.996,63.058
+Dloop_ready_z010,20 seconds,15.3,18.924,63.058
+Dloop_ready_z010,20 seconds,15.35,24.174,63.058
+Dloop_ready_z010,20 seconds,15.4,30.846,63.058
+Dloop_ready_z010,20 seconds,15.45,38.447,63.058
+Dloop_ready_z010,20 seconds,15.5,46.181,63.058
+Dloop_ready_z010,20 seconds,15.55,53.681,63.058
+Dloop_ready_z010,20 seconds,15.6,60.247,63.058
+Dloop_ready_z010,20 seconds,15.65,64.758,63.058
+Dloop_ready_z010,20 seconds,15.7,66.993,63.058
+Dloop_ready_z010,20 seconds,15.75,67.696,63.058
+Dloop_ready_z010,20 seconds,15.8,67.961,63.058
+Dloop_ready_z010,20 seconds,15.85,68.296,63.058
+Dloop_ready_z010,20 seconds,15.9,68.833,63.058
+Dloop_ready_z010,20 seconds,15.95,69.446,63.058
+Dloop_ready_z010,20 seconds,16.0,70.002,63.058
+Dloop_ready_z010,20 seconds,16.05,70.563,63.058
+Dloop_ready_z010,20 seconds,16.1,71.346,63.058
+Dloop_ready_z010,20 seconds,16.15,72.339,63.058
+Dloop_ready_z010,20 seconds,16.2,73.384,63.058
+Dloop_ready_z010,20 seconds,16.25,74.277,63.058
+Dloop_ready_z010,20 seconds,16.3,74.97,63.058
+Dloop_ready_z010,20 seconds,16.35,75.546,63.058
+Dloop_ready_z010,20 seconds,16.4,76.129,63.058
+Dloop_ready_z010,20 seconds,16.45,76.895,63.058
+Dloop_ready_z010,20 seconds,16.5,77.69,63.058
+Dloop_ready_z010,20 seconds,16.55,78.01,63.058
+Dloop_ready_z010,20 seconds,16.6,78.054,63.058
+Dloop_ready_z010,20 seconds,16.65,78.333,63.058
+Dloop_ready_z010,20 seconds,16.7,78.718,63.058
+Dloop_ready_z010,20 seconds,16.75,79.158,63.058
+Dloop_ready_z010,20 seconds,16.8,79.643,63.058
+Dloop_ready_z010,20 seconds,16.85,80.173,63.058
+Dloop_ready_z010,20 seconds,16.9,80.727,63.058
+Dloop_ready_z010,20 seconds,16.95,81.292,63.058
+Dloop_ready_z010,20 seconds,17.0,81.725,63.058
+Dloop_ready_z010,20 seconds,17.05,81.865,63.058
+Dloop_ready_z010,20 seconds,17.1,81.825,63.058
+Dloop_ready_z010,20 seconds,17.15,81.763,63.058
+Dloop_ready_z010,20 seconds,17.2,81.558,63.058
+Dloop_ready_z010,20 seconds,17.25,81.16,63.058
+Dloop_ready_z010,20 seconds,17.3,80.6,63.058
+Dloop_ready_z010,20 seconds,17.35,79.865,63.058
+Dloop_ready_z010,20 seconds,17.4,79.077,63.058
+Dloop_ready_z010,20 seconds,17.45,78.349,63.058
+Dloop_ready_z010,20 seconds,17.5,77.676,63.058
+Dloop_ready_z010,20 seconds,17.55,75.733,63.058
+Dloop_ready_z010,20 seconds,17.6,72.302,63.058
+Dloop_ready_z010,20 seconds,17.65,69.176,63.058
+Dloop_ready_z010,20 seconds,17.7,66.846,63.058
+Dloop_ready_z010,20 seconds,17.75,65.058,63.058
+Dloop_ready_z010,20 seconds,17.8,63.06,63.058
+Dloop_ready_z010,20 seconds,17.85,59.823,63.058
+Dloop_ready_z010,20 seconds,17.9,54.948,63.058
+Dloop_ready_z010,20 seconds,17.95,48.386,63.058
+Dloop_ready_z010,20 seconds,18.0,40.578,63.058
+Dloop_ready_z010,20 seconds,18.05,32.148,63.058
+Dloop_ready_z010,20 seconds,18.1,24.202,63.058
+Dloop_ready_z010,20 seconds,18.15,17.933,63.058
+Dloop_ready_z010,20 seconds,18.2,13.877,63.058
+Dloop_ready_z010,20 seconds,18.25,11.839,63.058
+Dloop_ready_z010,20 seconds,18.3,11.178,63.058
+Dloop_ready_z010,20 seconds,18.35,11.013,63.058
+Dloop_ready_z010,20 seconds,18.4,10.934,63.058
+Dloop_ready_z010,20 seconds,18.45,10.82,63.058
+Dloop_ready_z010,20 seconds,18.5,10.689,63.058
+Dloop_ready_z010,20 seconds,18.55,10.584,63.058
+Dloop_ready_z010,20 seconds,18.6,10.504,63.058
+Dloop_ready_z010,20 seconds,18.65,10.43,63.058
+Dloop_ready_z010,20 seconds,18.7,10.321,63.058
+Dloop_ready_z010,20 seconds,18.75,10.154,63.058
+Dloop_ready_z010,20 seconds,18.8,10.0,63.058
+Dloop_ready_z010,20 seconds,18.85,9.895,63.058
+Dloop_ready_z010,20 seconds,18.9,9.812,63.058
+Dloop_ready_z010,20 seconds,18.95,9.762,63.073
+Dloop_ready_z010,20 seconds,19.0,9.913,63.52
+Dloop_ready_z010,20 seconds,19.05,10.095,63.827
+Dloop_ready_z010,20 seconds,19.1,10.563,63.793
+Dloop_ready_z010,20 seconds,19.15,11.164,63.714
+Dloop_ready_z010,20 seconds,19.2,11.974,63.632
+Dloop_ready_z010,20 seconds,19.25,13.193,63.6
+Dloop_ready_z010,20 seconds,19.3,14.707,63.597
+Dloop_ready_z010,20 seconds,19.35,16.408,63.596
+Dloop_ready_z010,20 seconds,19.4,18.42,63.596
+Dloop_ready_z010,20 seconds,19.45,20.785,63.596
+Dloop_ready_z010,20 seconds,19.5,23.085,63.596
+Dloop_ready_z010,20 seconds,19.55,27.046,63.596
+Dloop_ready_z010,20 seconds,19.6,34.684,63.596
+Dloop_ready_z010,20 seconds,19.65,43.423,63.596
+Dloop_ready_z010,20 seconds,19.7,51.713,63.596
+Dloop_ready_z010,20 seconds,19.75,58.66,63.596
+Dloop_ready_z010,20 seconds,19.8,63.447,63.596
+Dloop_ready_z010,20 seconds,19.85,66.085,63.596
+Dloop_ready_z010,20 seconds,19.9,67.316,63.596
+Dloop_ready_z010,20 seconds,19.95,68.869,63.596
+Dloop_ready_z010,20 seconds,20.0,72.022,63.596
+Hloop_ready_z010,20 seconds,0.05,9.906,162.743
+Hloop_ready_z010,20 seconds,0.1,9.883,162.744
+Hloop_ready_z010,20 seconds,0.15,10.388,162.744
+Hloop_ready_z010,20 seconds,0.2,11.7,162.744
+Hloop_ready_z010,20 seconds,0.25,14.024,162.744
+Hloop_ready_z010,20 seconds,0.3,17.413,162.744
+Hloop_ready_z010,20 seconds,0.35,21.858,162.744
+Hloop_ready_z010,20 seconds,0.4,27.215,162.744
+Hloop_ready_z010,20 seconds,0.45,33.187,162.744
+Hloop_ready_z010,20 seconds,0.5,39.516,162.744
+Hloop_ready_z010,20 seconds,0.55,46.518,162.744
+Hloop_ready_z010,20 seconds,0.6,54.381,162.744
+Hloop_ready_z010,20 seconds,0.65,61.159,162.744
+Hloop_ready_z010,20 seconds,0.7,65.536,162.744
+Hloop_ready_z010,20 seconds,0.75,67.484,162.744
+Hloop_ready_z010,20 seconds,0.8,67.997,162.744
+Hloop_ready_z010,20 seconds,0.85,67.582,162.744
+Hloop_ready_z010,20 seconds,0.9,65.83,162.744
+Hloop_ready_z010,20 seconds,0.95,63.432,162.744
+Hloop_ready_z010,20 seconds,1.0,61.962,162.744
+Hloop_ready_z010,20 seconds,1.05,60.695,162.744
+Hloop_ready_z010,20 seconds,1.1,59.272,162.744
+Hloop_ready_z010,20 seconds,1.15,59.217,162.744
+Hloop_ready_z010,20 seconds,1.2,60.377,162.744
+Hloop_ready_z010,20 seconds,1.25,62.131,162.744
+Hloop_ready_z010,20 seconds,1.3,63.896,162.744
+Hloop_ready_z010,20 seconds,1.35,65.006,162.744
+Hloop_ready_z010,20 seconds,1.4,64.895,162.744
+Hloop_ready_z010,20 seconds,1.45,63.134,162.744
+Hloop_ready_z010,20 seconds,1.5,59.441,162.744
+Hloop_ready_z010,20 seconds,1.55,53.591,162.744
+Hloop_ready_z010,20 seconds,1.6,45.515,162.744
+Hloop_ready_z010,20 seconds,1.65,36.573,162.744
+Hloop_ready_z010,20 seconds,1.7,27.893,162.744
+Hloop_ready_z010,20 seconds,1.75,20.232,162.744
+Hloop_ready_z010,20 seconds,1.8,14.237,162.744
+Hloop_ready_z010,20 seconds,1.85,10.444,162.744
+Hloop_ready_z010,20 seconds,1.9,8.656,162.744
+Hloop_ready_z010,20 seconds,1.95,8.068,162.744
+Hloop_ready_z010,20 seconds,2.0,7.906,162.744
+Hloop_ready_z010,20 seconds,2.05,7.85,162.744
+Hloop_ready_z010,20 seconds,2.1,7.813,162.744
+Hloop_ready_z010,20 seconds,2.15,7.767,162.744
+Hloop_ready_z010,20 seconds,2.2,7.705,162.744
+Hloop_ready_z010,20 seconds,2.25,7.616,162.744
+Hloop_ready_z010,20 seconds,2.3,7.489,162.744
+Hloop_ready_z010,20 seconds,2.35,7.343,162.744
+Hloop_ready_z010,20 seconds,2.4,7.205,162.744
+Hloop_ready_z010,20 seconds,2.45,7.084,162.744
+Hloop_ready_z010,20 seconds,2.5,6.97,162.744
+Hloop_ready_z010,20 seconds,2.55,6.368,162.744
+Hloop_ready_z010,20 seconds,2.6,5.508,162.744
+Hloop_ready_z010,20 seconds,2.65,5.353,162.744
+Hloop_ready_z010,20 seconds,2.7,5.74,162.744
+Hloop_ready_z010,20 seconds,2.75,6.425,162.744
+Hloop_ready_z010,20 seconds,2.8,7.357,162.744
+Hloop_ready_z010,20 seconds,2.85,8.855,162.744
+Hloop_ready_z010,20 seconds,2.9,11.862,162.744
+Hloop_ready_z010,20 seconds,2.95,16.817,162.744
+Hloop_ready_z010,20 seconds,3.0,21.689,162.744
+Hloop_ready_z010,20 seconds,3.05,26.792,162.744
+Hloop_ready_z010,20 seconds,3.1,35.296,162.744
+Hloop_ready_z010,20 seconds,3.15,44.648,162.744
+Hloop_ready_z010,20 seconds,3.2,53.304,162.744
+Hloop_ready_z010,20 seconds,3.25,60.641,162.744
+Hloop_ready_z010,20 seconds,3.3,65.884,162.744
+Hloop_ready_z010,20 seconds,3.35,68.602,162.744
+Hloop_ready_z010,20 seconds,3.4,69.83,162.744
+Hloop_ready_z010,20 seconds,3.45,71.339,162.744
+Hloop_ready_z010,20 seconds,3.5,74.4,162.744
+Hloop_ready_z010,20 seconds,3.55,79.37,162.744
+Hloop_ready_z010,20 seconds,3.6,84.714,162.744
+Hloop_ready_z010,20 seconds,3.65,87.62,162.744
+Hloop_ready_z010,20 seconds,3.7,87.478,162.744
+Hloop_ready_z010,20 seconds,3.75,84.8,162.744
+Hloop_ready_z010,20 seconds,3.8,80.257,162.744
+Hloop_ready_z010,20 seconds,3.85,75.13,162.744
+Hloop_ready_z010,20 seconds,3.9,70.695,162.744
+Hloop_ready_z010,20 seconds,3.95,66.61,162.744
+Hloop_ready_z010,20 seconds,4.0,61.668,162.744
+Hloop_ready_z010,20 seconds,4.05,55.169,162.744
+Hloop_ready_z010,20 seconds,4.1,46.964,162.744
+Hloop_ready_z010,20 seconds,4.15,38.031,162.744
+Hloop_ready_z010,20 seconds,4.2,29.163,162.744
+Hloop_ready_z010,20 seconds,4.25,21.108,162.744
+Hloop_ready_z010,20 seconds,4.3,14.608,162.744
+Hloop_ready_z010,20 seconds,4.35,10.267,162.744
+Hloop_ready_z010,20 seconds,4.4,8.092,162.744
+Hloop_ready_z010,20 seconds,4.45,7.331,162.744
+Hloop_ready_z010,20 seconds,4.5,7.135,162.744
+Hloop_ready_z010,20 seconds,4.55,7.072,162.744
+Hloop_ready_z010,20 seconds,4.6,7.009,162.744
+Hloop_ready_z010,20 seconds,4.65,6.914,162.744
+Hloop_ready_z010,20 seconds,4.7,6.795,162.744
+Hloop_ready_z010,20 seconds,4.75,6.672,162.744
+Hloop_ready_z010,20 seconds,4.8,6.536,162.744
+Hloop_ready_z010,20 seconds,4.85,6.375,162.744
+Hloop_ready_z010,20 seconds,4.9,6.218,162.744
+Hloop_ready_z010,20 seconds,4.95,6.072,162.744
+Hloop_ready_z010,20 seconds,5.0,5.898,162.744
+Hloop_ready_z010,20 seconds,5.05,5.251,162.744
+Hloop_ready_z010,20 seconds,5.1,4.29,162.744
+Hloop_ready_z010,20 seconds,5.15,3.768,162.744
+Hloop_ready_z010,20 seconds,5.2,3.546,162.744
+Hloop_ready_z010,20 seconds,5.25,3.459,162.744
+Hloop_ready_z010,20 seconds,5.3,3.465,162.744
+Hloop_ready_z010,20 seconds,5.35,3.803,161.935
+Hloop_ready_z010,20 seconds,5.4,4.742,160.546
+Hloop_ready_z010,20 seconds,5.45,6.949,158.956
+Hloop_ready_z010,20 seconds,5.5,8.854,157.663
+Hloop_ready_z010,20 seconds,5.55,10.319,156.552
+Hloop_ready_z010,20 seconds,5.6,12.475,156.299
+Hloop_ready_z010,20 seconds,5.65,14.431,156.075
+Hloop_ready_z010,20 seconds,5.7,16.461,155.907
+Hloop_ready_z010,20 seconds,5.75,18.842,155.728
+Hloop_ready_z010,20 seconds,5.8,21.93,155.603
+Hloop_ready_z010,20 seconds,5.85,26.496,155.598
+Hloop_ready_z010,20 seconds,5.9,32.567,155.598
+Hloop_ready_z010,20 seconds,5.95,38.052,155.598
+Hloop_ready_z010,20 seconds,6.0,41.813,155.598
+Hloop_ready_z010,20 seconds,6.05,45.763,155.598
+Hloop_ready_z010,20 seconds,6.1,52.311,155.598
+Hloop_ready_z010,20 seconds,6.15,58.055,155.598
+Hloop_ready_z010,20 seconds,6.2,61.315,155.598
+Hloop_ready_z010,20 seconds,6.25,63.097,155.598
+Hloop_ready_z010,20 seconds,6.3,64.408,155.598
+Hloop_ready_z010,20 seconds,6.35,64.638,155.598
+Hloop_ready_z010,20 seconds,6.4,63.534,155.598
+Hloop_ready_z010,20 seconds,6.45,62.002,155.598
+Hloop_ready_z010,20 seconds,6.5,60.153,155.598
+Hloop_ready_z010,20 seconds,6.55,56.243,155.598
+Hloop_ready_z010,20 seconds,6.6,48.389,155.598
+Hloop_ready_z010,20 seconds,6.65,39.457,155.598
+Hloop_ready_z010,20 seconds,6.7,31.105,155.598
+Hloop_ready_z010,20 seconds,6.75,24.139,155.598
+Hloop_ready_z010,20 seconds,6.8,19.155,155.598
+Hloop_ready_z010,20 seconds,6.85,16.223,155.598
+Hloop_ready_z010,20 seconds,6.9,15.062,155.598
+Hloop_ready_z010,20 seconds,6.95,14.774,155.598
+Hloop_ready_z010,20 seconds,7.0,14.731,155.598
+Hloop_ready_z010,20 seconds,7.05,14.694,155.598
+Hloop_ready_z010,20 seconds,7.1,14.621,155.598
+Hloop_ready_z010,20 seconds,7.15,14.53,155.598
+Hloop_ready_z010,20 seconds,7.2,14.433,155.598
+Hloop_ready_z010,20 seconds,7.25,14.322,155.597
+Hloop_ready_z010,20 seconds,7.3,14.335,155.416
+Hloop_ready_z010,20 seconds,7.35,14.279,155.017
+Hloop_ready_z010,20 seconds,7.4,14.212,154.511
+Hloop_ready_z010,20 seconds,7.45,14.119,153.906
+Hloop_ready_z010,20 seconds,7.5,14.036,153.152
+Hloop_ready_z010,20 seconds,7.55,14.356,152.558
+Hloop_ready_z010,20 seconds,7.6,15.112,152.541
+Hloop_ready_z010,20 seconds,7.65,15.5,152.541
+Hloop_ready_z010,20 seconds,7.7,16.671,152.541
+Hloop_ready_z010,20 seconds,7.75,19.602,152.541
+Hloop_ready_z010,20 seconds,7.8,24.68,152.541
+Hloop_ready_z010,20 seconds,7.85,31.851,152.541
+Hloop_ready_z010,20 seconds,7.9,40.356,152.541
+Hloop_ready_z010,20 seconds,7.95,49.226,152.541
+Hloop_ready_z010,20 seconds,8.0,57.605,152.541
+Hloop_ready_z010,20 seconds,8.05,64.369,152.541
+Hloop_ready_z010,20 seconds,8.1,68.124,152.541
+Hloop_ready_z010,20 seconds,8.15,69.477,152.541
+Hloop_ready_z010,20 seconds,8.2,70.992,152.541
+Hloop_ready_z010,20 seconds,8.25,73.9,152.541
+Hloop_ready_z010,20 seconds,8.3,75.997,152.541
+Hloop_ready_z010,20 seconds,8.35,75.092,152.541
+Hloop_ready_z010,20 seconds,8.4,72.124,152.541
+Hloop_ready_z010,20 seconds,8.45,68.848,152.541
+Hloop_ready_z010,20 seconds,8.5,65.46,152.541
+Hloop_ready_z010,20 seconds,8.55,60.849,152.541
+Hloop_ready_z010,20 seconds,8.6,53.865,152.541
+Hloop_ready_z010,20 seconds,8.65,45.438,152.541
+Hloop_ready_z010,20 seconds,8.7,36.434,152.541
+Hloop_ready_z010,20 seconds,8.75,27.661,152.541
+Hloop_ready_z010,20 seconds,8.8,19.992,152.541
+Hloop_ready_z010,20 seconds,8.85,14.15,152.541
+Hloop_ready_z010,20 seconds,8.9,10.503,152.541
+Hloop_ready_z010,20 seconds,8.95,8.792,152.541
+Hloop_ready_z010,20 seconds,9.0,8.285,152.541
+Hloop_ready_z010,20 seconds,9.05,8.163,152.541
+Hloop_ready_z010,20 seconds,9.1,8.094,152.541
+Hloop_ready_z010,20 seconds,9.15,8.006,152.541
+Hloop_ready_z010,20 seconds,9.2,7.891,152.541
+Hloop_ready_z010,20 seconds,9.25,7.75,152.541
+Hloop_ready_z010,20 seconds,9.3,7.597,152.541
+Hloop_ready_z010,20 seconds,9.35,7.444,152.541
+Hloop_ready_z010,20 seconds,9.4,7.284,152.541
+Hloop_ready_z010,20 seconds,9.45,7.134,152.541
+Hloop_ready_z010,20 seconds,9.5,6.983,152.541
+Hloop_ready_z010,20 seconds,9.55,6.413,152.541
+Hloop_ready_z010,20 seconds,9.6,5.57,152.541
+Hloop_ready_z010,20 seconds,9.65,5.173,152.541
+Hloop_ready_z010,20 seconds,9.7,5.086,152.541
+Hloop_ready_z010,20 seconds,9.75,5.072,152.541
+Hloop_ready_z010,20 seconds,9.8,5.004,152.541
+Hloop_ready_z010,20 seconds,9.85,4.936,152.509
+Hloop_ready_z010,20 seconds,9.9,5.113,151.256
+Hloop_ready_z010,20 seconds,9.95,5.269,149.826
+Hloop_ready_z010,20 seconds,10.0,5.24,148.496
+Hloop_ready_z010,20 seconds,10.05,5.352,146.992
+Hloop_ready_z010,20 seconds,10.1,5.347,145.466
+Hloop_ready_z010,20 seconds,10.15,5.337,143.865
+Hloop_ready_z010,20 seconds,10.2,5.209,142.189
+Hloop_ready_z010,20 seconds,10.25,5.025,140.554
+Hloop_ready_z010,20 seconds,10.3,4.921,138.646
+Hloop_ready_z010,20 seconds,10.35,4.947,136.51
+Hloop_ready_z010,20 seconds,10.4,4.868,134.551
+Hloop_ready_z010,20 seconds,10.45,4.659,133.0
+Hloop_ready_z010,20 seconds,10.5,4.55,131.582
+Hloop_ready_z010,20 seconds,10.55,4.381,129.641
+Hloop_ready_z010,20 seconds,10.6,4.447,127.314
+Hloop_ready_z010,20 seconds,10.65,4.441,125.23
+Hloop_ready_z010,20 seconds,10.7,4.441,122.838
+Hloop_ready_z010,20 seconds,10.75,4.498,120.952
+Hloop_ready_z010,20 seconds,10.8,4.531,118.629
+Hloop_ready_z010,20 seconds,10.85,4.485,116.615
+Hloop_ready_z010,20 seconds,10.9,4.63,114.312
+Hloop_ready_z010,20 seconds,10.95,4.641,112.125
+Hloop_ready_z010,20 seconds,11.0,4.698,109.828
+Hloop_ready_z010,20 seconds,11.05,4.743,107.565
+Hloop_ready_z010,20 seconds,11.1,4.831,105.359
+Hloop_ready_z010,20 seconds,11.15,4.785,103.179
+Hloop_ready_z010,20 seconds,11.2,4.793,100.899
+Hloop_ready_z010,20 seconds,11.25,4.817,98.661
+Hloop_ready_z010,20 seconds,11.3,4.873,96.668
+Hloop_ready_z010,20 seconds,11.35,4.943,94.788
+Hloop_ready_z010,20 seconds,11.4,5.064,92.884
+Hloop_ready_z010,20 seconds,11.45,5.195,91.278
+Hloop_ready_z010,20 seconds,11.5,5.313,90.167
+Hloop_ready_z010,20 seconds,11.55,5.244,88.787
+Hloop_ready_z010,20 seconds,11.6,5.058,87.175
+Hloop_ready_z010,20 seconds,11.65,4.875,85.754
+Hloop_ready_z010,20 seconds,11.7,4.846,84.146
+Hloop_ready_z010,20 seconds,11.75,4.88,82.631
+Hloop_ready_z010,20 seconds,11.8,4.993,81.188
+Hloop_ready_z010,20 seconds,11.85,5.068,79.734
+Hloop_ready_z010,20 seconds,11.9,5.023,78.606
+Hloop_ready_z010,20 seconds,11.95,5.073,77.457
+Hloop_ready_z010,20 seconds,12.0,5.054,76.594
+Hloop_ready_z010,20 seconds,12.05,4.995,75.861
+Hloop_ready_z010,20 seconds,12.1,5.038,75.127
+Hloop_ready_z010,20 seconds,12.15,5.119,74.323
+Hloop_ready_z010,20 seconds,12.2,5.166,73.555
+Hloop_ready_z010,20 seconds,12.25,5.214,72.929
+Hloop_ready_z010,20 seconds,12.3,5.202,72.355
+Hloop_ready_z010,20 seconds,12.35,5.256,71.92
+Hloop_ready_z010,20 seconds,12.4,5.231,71.688
+Hloop_ready_z010,20 seconds,12.45,5.298,71.255
+Hloop_ready_z010,20 seconds,12.5,5.289,70.851
+Hloop_ready_z010,20 seconds,12.55,5.162,70.627
+Hloop_ready_z010,20 seconds,12.6,4.959,70.555
+Hloop_ready_z010,20 seconds,12.65,4.912,70.513
+Hloop_ready_z010,20 seconds,12.7,4.935,70.515
+Hloop_ready_z010,20 seconds,12.75,4.997,70.515
+Hloop_ready_z010,20 seconds,12.8,5.075,70.515
+Hloop_ready_z010,20 seconds,12.85,5.156,70.515
+Hloop_ready_z010,20 seconds,12.9,5.231,70.515
+Hloop_ready_z010,20 seconds,12.95,5.299,70.515
+Hloop_ready_z010,20 seconds,13.0,5.362,70.515
+Hloop_ready_z010,20 seconds,13.05,5.434,70.515
+Hloop_ready_z010,20 seconds,13.1,5.506,70.515
+Hloop_ready_z010,20 seconds,13.15,5.592,70.515
+Hloop_ready_z010,20 seconds,13.2,5.694,70.515
+Hloop_ready_z010,20 seconds,13.25,5.798,70.515
+Hloop_ready_z010,20 seconds,13.3,5.902,70.515
+Hloop_ready_z010,20 seconds,13.35,6.007,70.515
+Hloop_ready_z010,20 seconds,13.4,6.124,70.515
+Hloop_ready_z010,20 seconds,13.45,6.247,70.515
+Hloop_ready_z010,20 seconds,13.5,6.367,70.515
+Hloop_ready_z010,20 seconds,13.55,6.413,70.515
+Hloop_ready_z010,20 seconds,13.6,6.425,70.515
+Hloop_ready_z010,20 seconds,13.65,6.513,70.515
+Hloop_ready_z010,20 seconds,13.7,6.632,70.515
+Hloop_ready_z010,20 seconds,13.75,6.772,70.515
+Hloop_ready_z010,20 seconds,13.8,6.908,70.515
+Hloop_ready_z010,20 seconds,13.85,7.034,70.515
+Hloop_ready_z010,20 seconds,13.9,7.164,70.515
+Hloop_ready_z010,20 seconds,13.95,7.303,70.515
+Hloop_ready_z010,20 seconds,14.0,7.482,70.515
+Hloop_ready_z010,20 seconds,14.05,7.693,70.515
+Hloop_ready_z010,20 seconds,14.1,7.887,70.515
+Hloop_ready_z010,20 seconds,14.15,8.072,70.515
+Hloop_ready_z010,20 seconds,14.2,8.259,70.515
+Hloop_ready_z010,20 seconds,14.25,8.442,70.515
+Hloop_ready_z010,20 seconds,14.3,8.633,70.515
+Hloop_ready_z010,20 seconds,14.35,8.831,70.515
+Hloop_ready_z010,20 seconds,14.4,9.028,70.515
+Hloop_ready_z010,20 seconds,14.45,9.196,70.515
+Hloop_ready_z010,20 seconds,14.5,9.339,70.515
+Hloop_ready_z010,20 seconds,14.55,9.412,70.515
+Hloop_ready_z010,20 seconds,14.6,9.439,70.515
+Hloop_ready_z010,20 seconds,14.65,9.501,70.515
+Hloop_ready_z010,20 seconds,14.7,9.589,70.515
+Hloop_ready_z010,20 seconds,14.75,9.676,70.515
+Hloop_ready_z010,20 seconds,14.8,9.741,70.515
+Hloop_ready_z010,20 seconds,14.85,9.805,70.515
+Hloop_ready_z010,20 seconds,14.9,9.882,70.515
+Hloop_ready_z010,20 seconds,14.95,9.958,70.515
+Hloop_ready_z010,20 seconds,15.0,10.011,70.515
+Hloop_ready_z010,20 seconds,15.05,10.053,70.515
+Hloop_ready_z010,20 seconds,15.1,10.09,70.515
+Hloop_ready_z010,20 seconds,15.15,10.145,70.515
+Hloop_ready_z010,20 seconds,15.2,10.247,70.515
+Hloop_ready_z010,20 seconds,15.25,10.415,70.515
+Hloop_ready_z010,20 seconds,15.3,10.701,70.515
+Hloop_ready_z010,20 seconds,15.35,11.226,70.515
+Hloop_ready_z010,20 seconds,15.4,11.845,70.515
+Hloop_ready_z010,20 seconds,15.45,12.214,70.515
+Hloop_ready_z010,20 seconds,15.5,12.332,70.515
+Hloop_ready_z010,20 seconds,15.55,12.436,70.515
+Hloop_ready_z010,20 seconds,15.6,12.496,70.515
+Hloop_ready_z010,20 seconds,15.65,12.871,70.515
+Hloop_ready_z010,20 seconds,15.7,14.525,70.515
+Hloop_ready_z010,20 seconds,15.75,18.05,70.515
+Hloop_ready_z010,20 seconds,15.8,23.5,70.515
+Hloop_ready_z010,20 seconds,15.85,30.542,70.515
+Hloop_ready_z010,20 seconds,15.9,38.628,70.515
+Hloop_ready_z010,20 seconds,15.95,46.902,70.515
+Hloop_ready_z010,20 seconds,16.0,54.461,70.515
+Hloop_ready_z010,20 seconds,16.05,61.141,70.515
+Hloop_ready_z010,20 seconds,16.1,66.274,70.515
+Hloop_ready_z010,20 seconds,16.15,68.991,70.515
+Hloop_ready_z010,20 seconds,16.2,69.977,70.515
+Hloop_ready_z010,20 seconds,16.25,70.356,70.515
+Hloop_ready_z010,20 seconds,16.3,70.79,70.515
+Hloop_ready_z010,20 seconds,16.35,71.473,70.515
+Hloop_ready_z010,20 seconds,16.4,72.35,70.515
+Hloop_ready_z010,20 seconds,16.45,73.289,70.515
+Hloop_ready_z010,20 seconds,16.5,74.273,70.515
+Hloop_ready_z010,20 seconds,16.55,75.368,70.515
+Hloop_ready_z010,20 seconds,16.6,76.582,70.515
+Hloop_ready_z010,20 seconds,16.65,77.99,70.515
+Hloop_ready_z010,20 seconds,16.7,79.364,70.515
+Hloop_ready_z010,20 seconds,16.75,80.508,70.515
+Hloop_ready_z010,20 seconds,16.8,81.6,70.515
+Hloop_ready_z010,20 seconds,16.85,82.76,70.515
+Hloop_ready_z010,20 seconds,16.9,83.865,70.515
+Hloop_ready_z010,20 seconds,16.95,84.703,70.515
+Hloop_ready_z010,20 seconds,17.0,85.237,70.515
+Hloop_ready_z010,20 seconds,17.05,85.625,70.515
+Hloop_ready_z010,20 seconds,17.1,85.938,70.515
+Hloop_ready_z010,20 seconds,17.15,86.104,70.515
+Hloop_ready_z010,20 seconds,17.2,86.178,70.515
+Hloop_ready_z010,20 seconds,17.25,86.052,70.515
+Hloop_ready_z010,20 seconds,17.3,85.542,70.515
+Hloop_ready_z010,20 seconds,17.35,84.635,70.515
+Hloop_ready_z010,20 seconds,17.4,83.158,70.515
+Hloop_ready_z010,20 seconds,17.45,81.11,70.515
+Hloop_ready_z010,20 seconds,17.5,79.058,70.515
+Hloop_ready_z010,20 seconds,17.55,77.713,70.515
+Hloop_ready_z010,20 seconds,17.6,76.988,70.515
+Hloop_ready_z010,20 seconds,17.65,75.904,70.515
+Hloop_ready_z010,20 seconds,17.7,74.343,70.515
+Hloop_ready_z010,20 seconds,17.75,72.656,70.515
+Hloop_ready_z010,20 seconds,17.8,71.031,70.515
+Hloop_ready_z010,20 seconds,17.85,69.562,70.515
+Hloop_ready_z010,20 seconds,17.9,68.293,70.515
+Hloop_ready_z010,20 seconds,17.95,66.615,70.515
+Hloop_ready_z010,20 seconds,18.0,63.638,70.515
+Hloop_ready_z010,20 seconds,18.05,58.273,70.515
+Hloop_ready_z010,20 seconds,18.1,50.282,70.515
+Hloop_ready_z010,20 seconds,18.15,41.376,70.515
+Hloop_ready_z010,20 seconds,18.2,32.605,70.515
+Hloop_ready_z010,20 seconds,18.25,24.633,70.515
+Hloop_ready_z010,20 seconds,18.3,18.393,70.515
+Hloop_ready_z010,20 seconds,18.35,14.473,70.515
+Hloop_ready_z010,20 seconds,18.4,12.615,70.515
+Hloop_ready_z010,20 seconds,18.45,12.061,70.515
+Hloop_ready_z010,20 seconds,18.5,11.941,70.515
+Hloop_ready_z010,20 seconds,18.55,11.893,70.515
+Hloop_ready_z010,20 seconds,18.6,11.843,70.515
+Hloop_ready_z010,20 seconds,18.65,11.776,70.515
+Hloop_ready_z010,20 seconds,18.7,11.697,70.515
+Hloop_ready_z010,20 seconds,18.75,11.622,70.515
+Hloop_ready_z010,20 seconds,18.8,11.541,70.515
+Hloop_ready_z010,20 seconds,18.85,11.439,70.515
+Hloop_ready_z010,20 seconds,18.9,11.31,70.515
+Hloop_ready_z010,20 seconds,18.95,11.18,70.515
+Hloop_ready_z010,20 seconds,19.0,11.074,70.515
+Hloop_ready_z010,20 seconds,19.05,12.265,70.515
+Hloop_ready_z010,20 seconds,19.1,16.565,70.515
+Hloop_ready_z010,20 seconds,19.15,23.026,70.515
+Hloop_ready_z010,20 seconds,19.2,31.0,70.515
+Hloop_ready_z010,20 seconds,19.25,39.927,70.515
+Hloop_ready_z010,20 seconds,19.3,48.947,70.515
+Hloop_ready_z010,20 seconds,19.35,57.232,70.515
+Hloop_ready_z010,20 seconds,19.4,63.783,70.515
+Hloop_ready_z010,20 seconds,19.45,67.847,70.515
+Hloop_ready_z010,20 seconds,19.5,69.694,70.515
+Hloop_ready_z010,20 seconds,19.55,70.464,70.515
+Hloop_ready_z010,20 seconds,19.6,71.163,70.515
+Hloop_ready_z010,20 seconds,19.65,71.877,70.515
+Hloop_ready_z010,20 seconds,19.7,71.863,70.515
+Hloop_ready_z010,20 seconds,19.75,70.946,70.515
+Hloop_ready_z010,20 seconds,19.8,69.481,70.515
+Hloop_ready_z010,20 seconds,19.85,67.107,70.515
+Hloop_ready_z010,20 seconds,19.9,63.036,70.515
+Hloop_ready_z010,20 seconds,19.95,57.652,70.515
+Hloop_ready_z010,20 seconds,20.0,51.697,70.515

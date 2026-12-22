@@ -1,6 +1,6 @@
 # MuJoCo에서 UR5 Push-T 학습하기
 
-[처음으로](../README.md)　/　[연구 과정](../STORY.md)　/　[학습 방법](HOW_TRAINING_WORKS.md)　/　[결과표](RESULTS.md)
+[처음으로](../README.md)　/　[연구 과정](../STORY.md)　/　[학습 방법](HOW_TRAINING_WORKS.md)　/　[결과표](RESULTS.md)　/　[실물 원인 분석](sim2real/README.md)
 
 ## 데이터와 평가의 흐름
 
@@ -11,6 +11,7 @@
 | 1라운드 | 여러 버전의 시연을 섞어 40,000스텝 학습했다. 중간 체크포인트 10개를 직접 시험했다. | [예측 오차와 성공률](RESULTS.md#3-단계별-학습) |
 | 2라운드 | 실물 카메라·그리퍼 방향을 반영하고 실물 시연을 더해 77,000스텝까지 학습했다. | [데이터 구성과 평가](RESULTS.md#6-2라운드-전체-학습) |
 | 3라운드 | 윗면을 누르기 직전의 상태에서 전문가가 복구하는 시연을 수집했다. | [A–H 실험](../STORY.md#round3) · [최종 평가](RESULTS.md#최종-시험-한-번만) |
+| 실물 시험 이후 | 높이만 반복하고 밀지 못하는 원인을 영상·상태·후보로 나눠 진단했다. | [실물 원인 분석](sim2real/README.md) |
 
 ## 1라운드 저장본 고르기
 
@@ -57,10 +58,14 @@
 
 ## 차트 다시 만들기
 
-저장소 루트에서 Python 3.10 이상으로 실행합니다. 별도 패키지는 필요 없습니다.
+저장소 루트에서 Python 3.10 이상으로 실행합니다. 모두 저장소에 있는 CSV만 읽습니다.
 
 ```bash
-python simulation/plot_results.py
+python simulation/plots/plot_results.py             # 후보 비교, 실행 방법, 최종 평가 (추가 패키지 없음)
+python simulation/plots/plot_height_diagnosis.py    # 높이 반복 진단 5장 (numpy, matplotlib)
+python simulation/plots/plot_sim2real_followup.py   # 실물 경로와 후속 실험 4장 (numpy, matplotlib)
 ```
 
-[스크립트](plot_results.py)는 [결과표](RESULTS.md)에서 실행 방식과 후보 비교를, [최종 평가 CSV](data/D_020000_final.csv)에서 종료 사유 차트를 만듭니다. CSV의 각 행은 반복 번호, 배치 번호, 성공 판정(1 또는 0), 종료 사유, 소요 시간(초), 최종 거리(mm)와 각도 오차(°)입니다. 기존 1라운드 그래프는 별도 자료입니다.
+색과 글꼴은 [viz_style.py](plots/viz_style.py)에서 한꺼번에 바꿉니다. 한글 글꼴(Noto Sans CJK, 맑은 고딕, Apple SD 고딕 Neo 중 하나)이 필요합니다.
+
+[최종 평가 CSV](data/D_020000_final.csv)의 각 행은 반복 번호, 배치 번호, 성공 판정(1 또는 0), 종료 사유, 소요 시간(초), 최종 거리(mm)와 각도 오차(°)입니다. 1라운드 그래프는 별도로 만든 그림입니다.

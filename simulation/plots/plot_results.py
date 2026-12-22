@@ -5,7 +5,7 @@ from collections import Counter
 from html import escape
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 INK, MUTED, GREEN, ORANGE, BLUE = "#172b43", "#50657b", "#007c72", "#cf572d", "#5479bd"
 PAPER = "#f4f7fb"
 

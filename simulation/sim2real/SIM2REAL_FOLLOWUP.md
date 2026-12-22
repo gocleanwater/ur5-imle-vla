@@ -1,6 +1,6 @@
 # 실물 실패 이후의 원인 분리·전처리·예측 분기 실험
 
-[처음으로](../README.md) · [실물 시험](REAL_ROBOT_ROUND3.md) · [높이 반복 진단](SIM2REAL_HEIGHT_ANALYSIS.md) · [현재 추론 구조](INFERENCE_PIPELINE.md)
+[처음으로](../../README.md) · [실물 시험](REAL_ROBOT_ROUND3.md) · [높이 반복 진단](SIM2REAL_HEIGHT_ANALYSIS.md) · [현재 추론 구조](INFERENCE_PIPELINE.md)
 
 2026년 12월 22일 저장된 실물 사진·상태·행동 기록으로 실행한 후속 진단이다. 실물 로봇을 움직이거나 카메라를 새로 열지 않았고 추가 학습도 하지 않았다. 기존 모델 입력 변환과 `model_state(pose, 0, ...)`의 손 방향을 유지했다. 여기에는 수치 자료와 수치에서 그린 그림만 추가 공개한다.
 
@@ -30,11 +30,11 @@
 
 핵심 정상 측면 밀기 대조의 평균 목표 방향 이동 41.85 mm를 유지했다. 초기의 넓은 금지영역은 정상 밀기도 막아 폐기했다. 최종 필터가 개입하지 않은 D 362경로와 F/H 290경로는 원래 모의 재생과 물리 상태가 비트 단위로 같았다. 위 표는 한정된 명목 형상의 모의 재생 결과이며 실물 안전성이나 정책 성공률이 아니다. 누름을 막아도 원래 XY가 없는 예측은 정체할 수 있다.
 
-정체 검사는 알려진 D 반복 구간 60–120초의 80/80개 검사 창을 감지했다. 앞서 진전이 있던 시험의 12–40초에서는 높이 반복 경고 0/35개, 별도 추종 오차 경고 2개였다. 전체 시험의 검사 창 집계는 이 선택 구간 집계와 구분해 [CSV](data/sim2real_followup/stall_benchmark.csv)에 보관했다. 검사 기준은 오프라인 프로토타입의 규칙이며 신경망의 높이 전환 임계값이 아니다.
+정체 검사는 알려진 D 반복 구간 60–120초의 80/80개 검사 창을 감지했다. 앞서 진전이 있던 시험의 12–40초에서는 높이 반복 경고 0/35개, 별도 추종 오차 경고 2개였다. 전체 시험의 검사 창 집계는 이 선택 구간 집계와 구분해 [CSV](../data/sim2real_followup/stall_benchmark.csv)에 보관했다. 검사 기준은 오프라인 프로토타입의 규칙이며 신경망의 높이 전환 임계값이 아니다.
 
-![오프라인 누름 검사와 카메라 비교](assets/sim2real_followup/guard_and_camera_comparison.png)
+![오프라인 누름 검사와 카메라 비교](../assets/sim2real_followup/guard_and_camera_comparison.png)
 
-[영상 조건별 수치](data/sim2real_followup/ablation_summary.csv) · [작업물 색 보호 대조](data/sim2real_followup/protected_task_control.csv) · [가드 기준 원본](data/sim2real_followup/guard_baseline.csv) · [가드 D 요약](data/sim2real_followup/guard_final_summary.csv) · [F/H 전후 요약](data/sim2real_followup/holdout_FH_summary.csv) · [코드와 26개 단위 시험](offline_safety/README.md)
+[영상 조건별 수치](../data/sim2real_followup/ablation_summary.csv) · [작업물 색 보호 대조](../data/sim2real_followup/protected_task_control.csv) · [가드 기준 원본](../data/sim2real_followup/guard_baseline.csv) · [가드 D 요약](../data/sim2real_followup/guard_final_summary.csv) · [F/H 전후 요약](../data/sim2real_followup/holdout_FH_summary.csv) · [코드와 26개 단위 시험](offline_safety/README.md)
 
 ## 2. 중앙을 자르지 않고 전체 영상을 넣으면 나아질까?
 
@@ -62,13 +62,13 @@ D 반복 6관측, H 6관측과 D 누름 1관측을 사용했다. 각 관측에�
 
 D 누름 장면은 기존 23/24가 누름으로 끝났고 BB에서는 누름과 접촉 모두 0/24였다. UU에서는 D 반복 128/144, 누름 장면 24/24가 눌렀다. 모델이 좌우 반전 입력으로 추가 학습됐으므로 반전 제거는 별도 분포 변화다.
 
-![전체 영상의 전체 50행동과 선택 앞부분 비교](assets/sim2real_followup/full_frame_comparison.png)
+![전체 영상의 전체 50행동과 선택 앞부분 비교](../assets/sim2real_followup/full_frame_comparison.png)
 
 **두 여백 처리 경로의 픽셀 값도 달랐다.** 본 환경에 설치된 원본 모델 내부 함수에 직사각형 float [0,1] 영상을 직접 넣으면 여백에 -1을 채운 뒤 ×2−1 정규화를 적용해 인코더 여백이 -3이 됐다. 원본 공개 클라이언트의 uint8 검은 여백은 0→-1로 처리됐다. 실제 원본 함수를 호출해 경로별 인코더 입력 130개를 검사했고, 수정 없이 두 경로를 분리했다. 내부 직접 처리의 결과를 자르기 효과만으로 해석할 수 없다.
 
 전체 영상을 넣으면 같은 입력 크기에서 물체가 작아진다. 외부는 중앙 자르기 대비 선형 크기 약 56%, 손목은 약 75%다. 현재 모델의 학습 전처리와도 달라진다. 따라서 이 결과는 기존 중앙 자르기가 최선이라는 증명도, 전체 영상 처리가 더 우수하다는 증명도 아니다. 256×256에 먼저 여백을 넣고 내부에서 224×224로 바꾸는 별도 경로는 이 실험에 포함하지 않았다.
 
-[전체 수치](data/sim2real_followup/full_frame_comparison_summary.csv) · [선택된 실행 앞부분](data/sim2real_followup/full_frame_selected_prefixes.csv) · [검증 집계](data/sim2real_followup/full_frame_verification.json)
+[전체 수치](../data/sim2real_followup/full_frame_comparison_summary.csv) · [선택된 실행 앞부분](../data/sim2real_followup/full_frame_selected_prefixes.csv) · [검증 집계](../data/sim2real_followup/full_frame_verification.json)
 
 ## 3. 실물 실패 상태에서 시작한 8개 예측 분기
 
@@ -76,7 +76,7 @@ D 누름 장면은 기존 23/24가 누름으로 끝났고 BB에서는 누름과 
 
 최대 60초·1,200제어스텝까지 실행하되 기존 윗면 누름 5주기 연속, 도달 범위 밖, 목표 10 mm·5° 및 정지 유지 조건으로 종료했다. 초기·후속 예측의 8×50행동 전체를 내부에 저장했고, 공개 CSV는 그중 선택·제한된 XYZ 명령과 시뮬레이션 상태다.
 
-![실패 상태에서 시작한 예측 기반 분기](assets/sim2real_followup/predicted_paths.png)
+![실패 상태에서 시작한 예측 기반 분기](../assets/sim2real_followup/predicted_paths.png)
 
 | 시작 장면 | 목표 정지 | 누름 중단 | 60초 종료 |
 | --- | ---: | ---: | ---: |
@@ -90,15 +90,15 @@ D 누름 장면은 기존 23/24가 누름으로 끝났고 BB에서는 누름과 
 
 D 반복 장면에서 원래 선택되는 2번은 시간 종료했고 4번은 성공했다. 후보 간 유사도는 성공 가능성을 직접 평가하지 않는다. 동시에 결과는 후속 관측·행동에도 의존하므로 이것만으로 선택기가 유일한 원인이라는 결론은 내리지 않는다. D의 1번은 종료 순간 6.97 mm·1.17°였지만 정지 유지 조건을 만족하지 못했다.
 
-[분기별 종료 결과](data/predicted_rollouts/branch_summary.csv) · [집계](data/predicted_rollouts/group_summary.json) · [검증](data/predicted_rollouts/verification.json). 각 `*_predicted_path.csv`는 `target_*`에 제한 후 예측 명령, `sim_tcp_*`에 시뮬레이션 추종 위치를 담는다.
+[분기별 종료 결과](../data/predicted_rollouts/branch_summary.csv) · [집계](../data/predicted_rollouts/group_summary.json) · [검증](../data/predicted_rollouts/verification.json). 각 `*_predicted_path.csv`는 `target_*`에 제한 후 예측 명령, `sim_tcp_*`에 시뮬레이션 추종 위치를 담는다.
 
 ## 4. 비교용 실제 전체 시험 기록
 
-![실물 전체 TCP 기록](assets/sim2real_followup/observed_paths.png)
+![실물 전체 TCP 기록](../assets/sim2real_followup/observed_paths.png)
 
 이 그림은 앞의 예측 분기와 달리 실물 시험의 실제 기록이다. D 239.1초, H 240.0초, D 누름 11.5초의 6,644개 제어 기록과 630개 정책 호출 시점의 TCP를 모두 포함해 초기점을 더한 7,277점을 그렸다. 회색 T는 시험 시작 위치 추정이며 이후 블록 이동을 표시한 것은 아니다.
 
-[실제 기록 CSV와 시간 범위](data/real_trial_paths/manifest.json). `*_full_path.csv`에서 `*_actual_m`은 실제 TCP, `*_target_m`은 명령 위치다. 시간에는 추론·대기 구간이 포함돼 단순히 기록 개수/20과 같지 않다.
+[실제 기록 CSV와 시간 범위](../data/real_trial_paths/manifest.json). `*_full_path.csv`에서 `*_actual_m`은 실제 TCP, `*_target_m`은 명령 위치다. 시간에는 추론·대기 구간이 포함돼 단순히 기록 개수/20과 같지 않다.
 
 ## 판단과 다음 비교
 
@@ -113,9 +113,9 @@ D 반복 장면에서 원래 선택되는 2번은 시간 종료했고 4번은 �
 실물 사진·새 영상·가중치·대용량 추론 배열·내부 SSH 설정은 추가 공개하지 않았다. 실물 사진 위 경로 표시는 연구실 및 사용자 로컬 파일로 보관한다. 공개 CSV와 그림은 픽셀을 포함하지 않는 수치 결과다.
 
 ```bash
-python simulation/plot_sim2real_followup.py --check-only
-python simulation/plot_sim2real_followup.py
-python -m unittest discover -s simulation/offline_safety -v
+python simulation/plots/plot_sim2real_followup.py --check-only
+python simulation/plots/plot_sim2real_followup.py
+python -m unittest discover -s simulation/sim2real/offline_safety -v
 ```
 
-차트에는 NumPy와 Matplotlib, 오프라인 모듈 시험에는 추가로 SciPy·OpenCV가 필요하다. 공개 CSV에서 네 그림을 다시 생성할 수 있다. 실제 추론 재실행에는 공개하지 않은 실물 관측·체크포인트 및 해당 MuJoCo 환경이 필요하다. CSV 검증을 원본 추론·물리 재현으로 표현하지 않는다.
+차트에는 NumPy와 Matplotlib, 오프라인 모듈 시험에는 추가로 SciPy·OpenCV가 필요하다. 공개 CSV에서 이 문서의 네 그림을 다시 생성할 수 있다. 실제 추론 재실행에는 공개하지 않은 실물 관측·체크포인트 및 해당 MuJoCo 환경이 필요하다. CSV 검증을 원본 추론·물리 재현으로 표현하지 않는다.

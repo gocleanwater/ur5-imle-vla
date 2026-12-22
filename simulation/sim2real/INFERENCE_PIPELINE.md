@@ -1,6 +1,6 @@
 # 현재 실물 Push-T의 RGB 입력부터 최종 명령까지
 
-[처음으로](../README.md) · [후속 진단](SIM2REAL_FOLLOWUP.md)
+[처음으로](../../README.md) · [후속 진단](SIM2REAL_FOLLOWUP.md)
 
 2026년 12월 21일 D/F/H 실물 시험에 사용한 LIBERO 기반 IMLE-VLA 경로와 이후 오프라인 진단을 기준으로 정리한다. 모든 IMLE-VLA 로봇용 체크포인트의 공통 규격을 뜻하지 않는다.
 

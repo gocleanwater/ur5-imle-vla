@@ -4,11 +4,44 @@
 
 **시뮬레이션에서 블록을 밀던 로봇이 실물에서는 왜 멈췄을까?**
 
-[연구 과정](STORY.md)　·　[실험 결과](simulation/RESULTS.md)　·　[학습 방법](simulation/HOW_TRAINING_WORKS.md)　·　[실험 장비](hardware/README.md)
+[연구 과정](STORY.md)　·　[실험 결과](simulation/RESULTS.md)　·　[실물 원인 분석](simulation/sim2real/README.md)　·　[학습 방법](simulation/HOW_TRAINING_WORKS.md)　·　[실험 장비](hardware/README.md)
 
 </div>
 
 외부 카메라와 손목 카메라를 보고 UR5가 빨간 T자 블록을 초록 목표에 맞춰 미는 과제입니다. 공개 IMLE-VLA 모델을 세 차례에 걸쳐 추가 학습했습니다. 연구의 전환점은 **실물 로봇이 블록 윗면을 누르다 세 번 모두 보호 정지한 순간**이었습니다. 이후 시뮬레이션의 실패 판정과 학습 데이터를 함께 바꿨습니다.
+
+## 지금 풀고 있는 문제
+
+**블록 옆까지는 가는데, 높이만 오르내리고 옆으로 밀지 못합니다.** 윗면을 누르다 멈추던 문제를 고치려고 3라운드를 학습한 뒤, 실물 시험에서 주로 나타난 실패입니다.
+
+![실물 시험의 손끝 경로. 블록 옆에 도착한 뒤 수평으로는 거의 움직이지 않고 높이만 오르내린다](simulation/assets/sim2real_followup/observed_paths.png)
+
+모델에 주는 상태와 난수는 그대로 두고 카메라 영상만 바꿔 봤습니다. 외부 카메라를 시뮬레이션 영상으로 바꾸자 수평 이동 계획이 크게 늘었습니다. **실물과 시뮬레이션의 영상 차이가 주요 원인 후보**입니다.
+
+![카메라 영상만 바꿨을 때의 높이 변화와 수평 이동](simulation/assets/height_diagnosis/height_and_camera.png)
+
+다음 단계는 두 가지 추가 학습입니다. 실물과 비슷한 영상 조건을 넣는 것과, 멈춰 버린 상태에서 접촉 → 수평 밀기 → 정지로 이어지는 교정 시연을 넣는 것입니다. [원인 분석을 순서대로 읽기 →](simulation/sim2real/README.md)
+
+## 여기까지 온 길
+
+```mermaid
+flowchart LR
+    A["<b>공개 모델</b><br/>그대로는 못 함"] --> B["<b>1라운드</b><br/>시뮬레이션 56/200"]
+    B --> C["<b>실물 0/7</b><br/>블록을 지나침"]
+    C --> D["<b>2라운드</b><br/>실물처럼 보이는 시뮬레이션"]
+    D --> E["<b>실물 0/3</b><br/>윗면을 누르고 정지"]
+    E --> F["<b>3라운드</b><br/>모델 자신의 실수로 교정"]
+    F --> G["<b>실물 성공 없음</b><br/>높이만 반복"]
+    G -.-> H["<b>다음</b><br/>영상 조건 + 밀기 교정"]
+    classDef fail fill:#fbe9e2,stroke:#cf572d,color:#172b43
+    classDef step fill:#e8f1fc,stroke:#257de0,color:#172b43
+    classDef next fill:#e3f4f1,stroke:#007c72,color:#172b43
+    class C,E,G fail
+    class A,B,D,F step
+    class H next
+```
+
+## 시뮬레이션에서의 성공과 실패
 
 | 목표에 맞춰 정지 · 12.4초 | 윗면을 눌러 실패 · 35.8초 |
 | :---: | :---: |
@@ -47,11 +80,11 @@
 
 실행 길이를 바꾸고, 로봇을 정지시킨 채 50스텝의 전체 예측도 확인했습니다. 정체된 한 장면에서는 D 모델의 후보 8개 모두 50스텝을 예측해도 수평 최대 이동량이 5 mm 미만이었습니다. 현재는 **학습된 모델이 접근 이후의 밀기 경로를 충분히 예측하지 못하는 문제**로 판단합니다.
 
-[실물 영상과 실패 분석 자세히 보기 →](simulation/REAL_ROBOT_ROUND3.md)
+[실물 영상과 실패 분석 자세히 보기 →](simulation/sim2real/REAL_ROBOT_ROUND3.md)
 
-12월 22일에는 저장된 실물 관측으로 상태·난수를 고정하고 카메라 입력을 교차 비교했습니다. 실물 영상에서 작았던 수평 이동 예측이 시뮬레이션 영상으로 바꾸면 증가했습니다. 낮은 옆면 접근 위치에서도 초기 상승은 나왔지만 시뮬레이션에서 계속 관측하며 실행하면 이후 밀기도 발생했습니다. 추가 진단 27회에서 목표 정지 성공은 없었고, 9회는 윗면 누름으로 중단됐습니다. [높이 반복과 영상 차이를 분리한 실험 →](simulation/SIM2REAL_HEIGHT_ANALYSIS.md)
+12월 22일에는 저장된 실물 관측으로 상태·난수를 고정하고 카메라 입력을 교차 비교했습니다. 실물 영상에서 작았던 수평 이동 예측이 시뮬레이션 영상으로 바꾸면 증가했습니다. 낮은 옆면 접근 위치에서도 초기 상승은 나왔지만 시뮬레이션에서 계속 관측하며 실행하면 이후 밀기도 발생했습니다. 추가 진단 27회에서 목표 정지 성공은 없었고, 9회는 윗면 누름으로 중단됐습니다. [높이 반복과 영상 차이를 분리한 실험 →](simulation/sim2real/SIM2REAL_HEIGHT_ANALYSIS.md)
 
-이후 전체 영상·여백 전처리를 390배치로 비교하고, 실패 관측의 초기 8후보를 각각 따라가는 최대 60초 시뮬레이션 분기 24개도 실행했습니다. 첫 관측 이후에는 시뮬레이션 영상을 사용하므로 **실물 성공률이나 모델 순위로 해석하지 않습니다.** 누름·정체 검사 코드와 수치 자료도 함께 공개합니다. [후속 실험과 예측 경로 →](simulation/SIM2REAL_FOLLOWUP.md) · [두 RGB에서 최종 명령까지 →](simulation/INFERENCE_PIPELINE.md)
+이후 전체 영상·여백 전처리를 390배치로 비교하고, 실패 관측의 초기 8후보를 각각 따라가는 최대 60초 시뮬레이션 분기 24개도 실행했습니다. 첫 관측 이후에는 시뮬레이션 영상을 사용하므로 **실물 성공률이나 모델 순위로 해석하지 않습니다.** 누름·정체 검사 코드와 수치 자료도 함께 공개합니다. [후속 실험과 예측 경로 →](simulation/sim2real/SIM2REAL_FOLLOWUP.md) · [두 RGB에서 최종 명령까지 →](simulation/sim2real/INFERENCE_PIPELINE.md)
 
 ## 실험 결과가 바꾼 세 가지 결정
 
@@ -73,7 +106,25 @@ D와 F는 400회 중 6회 차이였습니다. 실물에서 관찰한 세 장면�
 | 시연은 어떻게 만들고 검증했나? | [시연 영상](simulation/README.md#시연-영상) · [데이터 버전과 실패 기록](simulation/DEMO_HISTORY.md) |
 | 모델의 어느 부분을 학습했나? | [LoRA와 동작 모델 학습](simulation/HOW_TRAINING_WORKS.md) · [체크포인트별 결과](simulation/RESULTS.md) |
 | 실물 환경은 어떻게 구성했나? | [UR5와 카메라 마운트 STL](hardware/README.md) · [카메라 배치](hardware/camera-observations.md) · [실물 시험 영상](simulation/RESULTS.md#7-실물-ur5-시험) |
-| 두 RGB 영상에서 최종 액션은 어떻게 나오나? | [입출력 차원·후보 선택·TCP 제어](simulation/INFERENCE_PIPELINE.md) · [추가 진단과 공개 CSV](simulation/SIM2REAL_FOLLOWUP.md) |
+| 두 RGB 영상에서 최종 액션은 어떻게 나오나? | [입출력 차원·후보 선택·TCP 제어](simulation/sim2real/INFERENCE_PIPELINE.md) · [추가 진단과 공개 CSV](simulation/sim2real/SIM2REAL_FOLLOWUP.md) |
+
+## 폴더 지도
+
+```text
+.
+├── STORY.md                  연구 과정: 왜 했고, 무엇에 막혔고, 어떻게 바꿨나
+├── simulation/               추가 학습과 평가
+│   ├── RESULTS.md                모든 시험 결과표
+│   ├── HOW_TRAINING_WORKS.md     시연 → 학습 → 평가 방법
+│   ├── DEMO_HISTORY.md           시연 데이터 버전과 문제 기록
+│   ├── sim2real/                 실물 실패의 원인 분석  ← 지금 하는 일
+│   │   └── offline_safety/           누름·정체 검사 코드와 시험
+│   ├── plots/                    모든 차트를 그리는 코드
+│   ├── data/                     차트와 표의 원본 수치 (CSV)
+│   └── assets/ · videos/         그림과 영상
+├── sim/                      추가 학습 전, 공개 모델을 시험한 코드
+└── hardware/                 UR5, 카메라 배치, 3D 프린팅 부품
+```
 
 이 저장소에는 초기 오프라인 추론 코드, 장비 설계, 실험 기록과 평가 자료가 있습니다. 추가 학습 코드 전체와 학습된 가중치는 포함하지 않습니다. [차트 다시 만들기](simulation/README.md#차트-다시-만들기)
 

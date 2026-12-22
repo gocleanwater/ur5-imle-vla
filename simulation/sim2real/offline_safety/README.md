@@ -11,7 +11,7 @@
 시험에는 Python, NumPy, SciPy, OpenCV가 필요하다. `SurfaceGuard.from_model()`의 MuJoCo 형상 추출에는 추가로 MuJoCo와 해당 모델이 필요하지만 아래 단위 시험은 합성 형상을 사용한다.
 
 ```bash
-cd simulation/offline_safety
+cd simulation/sim2real/offline_safety
 python -m unittest discover -v
 ```
 

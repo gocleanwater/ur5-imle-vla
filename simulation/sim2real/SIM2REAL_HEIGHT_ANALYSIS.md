@@ -1,6 +1,6 @@
 # 높이 반복을 영상 차이와 분리한 추가 진단
 
-[처음으로](../README.md) · [실물 실패 기록](REAL_ROBOT_ROUND3.md)
+[처음으로](../../README.md) · [실물 실패 기록](REAL_ROBOT_ROUND3.md)
 
 2026년 12월 22일, 저장된 실물 관측을 복원해 세 가지 오프라인 실험을 실행했다. 실물 로봇은 움직이지 않았다. D 20,000과 H 5,000을 사용했고, 기존 학습 코드와 `model_state(pose, 0, ...)`의 손 방향 및 입력 변환을 유지했다. 이 추가 진단에는 F를 사용하지 않았다.
 
@@ -39,7 +39,7 @@ D 누름 장면, D 높이 반복 장면, H 장면을 기준으로 XY 위치·높
 
 시연 생성 코드에는 10 mm 접촉 높이와 70 mm 이동 높이, 들어 올림→이동→내림→밀기 순서가 있다. 이 결과는 낮은 상태를 이동 준비 단계로 해석하는 경향과 양립하지만, 학습 데이터의 단계 빈도를 조사한 것은 아니므로 원인으로 확정하지 않는다. 이 값들은 **시연 생성에 사용되는 값이며 추론 코드의 높이 전환 임계값이 아니다.**
 
-![높이별 첫 10행동의 수직 이동](assets/height_diagnosis/height_sweep.png)
+![높이별 첫 10행동의 수직 이동](../assets/height_diagnosis/height_sweep.png)
 
 첫 예측만으로 정체를 단정하지 않기 위해, 시뮬레이션에서 매번 새 영상을 관측하며 최대 20초 실행했다. 9시작 조건×3시드, 총 27회다. 매 호출의 8후보×50행동을 저장했고, 추가 누름 방지 필터는 연결하지 않았다.
 
@@ -50,7 +50,7 @@ D 누름 장면, D 높이 반복 장면, H 장면을 기준으로 XY 위치·높
 
 선택한 실패 장면의 진단 실험이므로 이 27회는 전체 정책 성공률의 추정치가 아니다.
 
-![재관측 실행의 높이와 목표 거리 변화, 시드 1001](assets/height_diagnosis/closed_loop_height_goal.png)
+![재관측 실행의 높이와 목표 거리 변화, 시드 1001](../assets/height_diagnosis/closed_loop_height_goal.png)
 
 ## 3. 상태·난수는 같게 두고 카메라만 교체
 
@@ -65,12 +65,12 @@ R은 저장된 실물 영상, S는 복원한 시뮬레이션 영상이다. 첫 �
 
 수치는 50행동 누적 예측 경로의 시작점 대비 최대 수평 변위다. 외부 카메라를 바꾼 RR→SR에서 수평 행동이 크게 늘었다. 손목만 바꾼 RR→RS의 수평 이동은 작았지만, 첫 10행동의 평균 높이 이동은 하강으로 바뀌었다. H는 손목도 시뮬레이션으로 바꾼 SR→SS에서 수평 이동이 더 늘었다. 두 카메라가 서로 다른 방식으로 영향을 준다.
 
-![높이 관측 쌍과 카메라 교체 비교](assets/height_diagnosis/height_and_camera.png)
+![높이 관측 쌍과 카메라 교체 비교](../assets/height_diagnosis/height_and_camera.png)
 
 여기서 동일한 접촉 위험은 **복원한 명목 기하 조건**에서의 동일성을 뜻한다. 실제 블록 위치가 정확히 알려져 있지 않으므로 실물의 실제 접촉 위험까지 같다고 증명하지 않았다.
 
-![D의 네 입력 조건별 8후보 전체 50행동](assets/height_diagnosis/161621_p1_low_paths50.png)
-![H의 네 입력 조건별 8후보 전체 50행동](assets/height_diagnosis/165628_p1_low_paths50.png)
+![D의 네 입력 조건별 8후보 전체 50행동](../assets/height_diagnosis/161621_p1_low_paths50.png)
+![H의 네 입력 조건별 8후보 전체 50행동](../assets/height_diagnosis/165628_p1_low_paths50.png)
 
 ## 원인 판단과 남은 한계
 
@@ -86,4 +86,4 @@ R은 저장된 실물 영상, S는 복원한 시뮬레이션 영상이다. 첫 �
 
 연구실 PC의 TITAN RTX GPU1, 서버 두 대의 RTX2080Ti 총 네 장에 추론을 분산했다. CPU 물리 재생은 PC 8작업자·서버별 16작업자를 사용했다. 다른 사용자의 프로세스를 중단하지 않았고 종료 후 모델 GPU 메모리를 반환했다.
 
-공개 자료는 [관측 쌍](data/height_diagnosis/height_pairs.csv), [카메라 비교](data/height_diagnosis/domain_comparison.csv), [재관측 요약](data/height_diagnosis/closed_loop_summary.csv), [밀 준비 위치의 첫 예측](data/height_diagnosis/near_ready_first_prediction.csv), [검증 집계](data/height_diagnosis/verification.json)다. 차트와 표는 같은 저장 결과에서 생성했다. 실물 비교 사진·새 영상·모델 가중치·전체 추론 배열은 이 추가 공개 자료에 포함하지 않았다. 이 표만으로 정책 추론을 재현할 수 있는 것은 아니다.
+공개 자료는 [관측 쌍](../data/height_diagnosis/height_pairs.csv), [카메라 비교](../data/height_diagnosis/domain_comparison.csv), [재관측 요약](../data/height_diagnosis/closed_loop_summary.csv), [밀 준비 위치의 첫 예측](../data/height_diagnosis/near_ready_first_prediction.csv), [높이별 첫 예측](../data/height_diagnosis/height_sweep.csv), [재관측 실행의 시간별 값](../data/height_diagnosis/closed_loop_seed1001.csv), [8후보 전체 경로](../data/height_diagnosis/paths50_seed1001.csv), [검증 집계](../data/height_diagnosis/verification.json)다. 차트는 이 CSV에서 [plot_height_diagnosis.py](../plots/plot_height_diagnosis.py)로 다시 그릴 수 있다. 실물 비교 사진·새 영상·모델 가중치·전체 추론 배열은 이 추가 공개 자료에 포함하지 않았다. 이 표만으로 정책 추론을 재현할 수 있는 것은 아니다.
