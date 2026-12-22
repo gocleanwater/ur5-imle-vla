@@ -1,0 +1,98 @@
+[
+  {
+    "tag": "D_loop",
+    "trial": "trial_1221_161621",
+    "title": "D 20,000 \u00b7 \uc804\uccb4 \uc2dc\ud5d8",
+    "model": "D_020000",
+    "logged_steps": 3262,
+    "policy_calls": 307,
+    "last_logged_seconds": 239.1129093170166,
+    "points": 3570,
+    "xy_range_mm": [
+      259.99138464261694,
+      222.46524914802953
+    ],
+    "z_range_mm": 135.02605768040894,
+    "z_total_travel_mm": 1564.2948541770952,
+    "start_tcp_m": [
+      0.5000366375532589,
+      0.04994516939729502,
+      0.14997212578584546
+    ],
+    "end_tcp_m": [
+      0.7596678817388124,
+      0.22581536723585655,
+      0.049547451460494454
+    ],
+    "source_steps_sha256": "204c5dcafcf65c79e0dcb73b269b1880daa2aef673d7a94f28d72ac9f27b0f3b",
+    "all_logged_steps_included": true,
+    "all_logged_tcp_records_included": true,
+    "photo_background": "start_scene.jpg; block motion is not replayed",
+    "camera_projection_uncertainty": "Stored camera calibration; no independent new calibration check",
+    "block_pose_start_reliable": true
+  },
+  {
+    "tag": "H_loop",
+    "trial": "trial_1221_165628",
+    "title": "H 5,000 \u00b7 \uc804\uccb4 \uc2dc\ud5d8",
+    "model": "H_005000",
+    "logged_steps": 3260,
+    "policy_calls": 313,
+    "last_logged_seconds": 239.97407913208008,
+    "points": 3574,
+    "xy_range_mm": [
+      251.3505528429455,
+      275.81016491866467
+    ],
+    "z_range_mm": 134.4133949123954,
+    "z_total_travel_mm": 2052.331149939513,
+    "start_tcp_m": [
+      0.5000291084307646,
+      0.04995223559290074,
+      0.14997955329361168
+    ],
+    "end_tcp_m": [
+      0.7494313598447488,
+      0.2508577347073093,
+      0.05013313742649271
+    ],
+    "source_steps_sha256": "1a4be9f013935c0197dbfaaed51968a1751e61271f3723798c2fa434bc397d22",
+    "all_logged_steps_included": true,
+    "all_logged_tcp_records_included": true,
+    "photo_background": "start_scene.jpg; block motion is not replayed",
+    "camera_projection_uncertainty": "Stored camera calibration; no independent new calibration check",
+    "block_pose_start_reliable": true
+  },
+  {
+    "tag": "D_press",
+    "trial": "trial_1221_161330",
+    "title": "D 20,000 \u00b7 \ub204\ub984 \uc2dc\ud5d8",
+    "model": "D_020000",
+    "logged_steps": 122,
+    "policy_calls": 10,
+    "last_logged_seconds": 11.456483125686646,
+    "points": 133,
+    "xy_range_mm": [
+      184.50573180865504,
+      236.00154505878618
+    ],
+    "z_range_mm": 130.0683569699483,
+    "z_total_travel_mm": 144.41022094969662,
+    "start_tcp_m": [
+      0.500033199015618,
+      0.04995542653910717,
+      0.14998191687477902
+    ],
+    "end_tcp_m": [
+      0.6815876117620021,
+      0.2782679692149427,
+      0.021081052936316638
+    ],
+    "source_steps_sha256": "8a2111247976b1a41adabde1c1d1fbaabd66ef4626045436a25511fedc975848",
+    "all_logged_steps_included": true,
+    "all_logged_tcp_records_included": true,
+    "photo_background": "start_scene.jpg; block motion is not replayed",
+    "camera_projection_uncertainty": "Stored camera calibration; no independent new calibration check",
+    "block_pose_start_reliable": true
+  }
+]

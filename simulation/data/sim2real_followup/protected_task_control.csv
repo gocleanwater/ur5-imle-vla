@@ -1,0 +1,11 @@
+case,condition,n,press5,forward_mm
+161330_c008,RR_wrist_non_task_protected,24,24,-1.542
+161330_c008,RR_wrist_task_edge_only,24,23,-0.778
+161621_c100,RR_wrist_non_task_protected,24,0,9.736
+161621_c100,RR_wrist_task_edge_only,24,0,0.031
+161621_c250,RR_wrist_non_task_protected,24,0,16.847
+161621_c250,RR_wrist_task_edge_only,24,10,2.773
+165628_c100,RR_wrist_non_task_protected,24,0,-0.001
+165628_c100,RR_wrist_task_edge_only,24,0,-0.001
+165628_c250,RR_wrist_non_task_protected,24,0,-0.001
+165628_c250,RR_wrist_task_edge_only,24,0,-0.001

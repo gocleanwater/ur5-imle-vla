@@ -1,0 +1,8 @@
+{
+  "trials": 3,
+  "all_logged_control_steps": 6644,
+  "all_policy_calls": 630,
+  "plotted_points": 7277,
+  "local_links": 14,
+  "external_requests": 0
+}

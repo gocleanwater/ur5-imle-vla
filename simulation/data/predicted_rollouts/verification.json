@@ -1,0 +1,15 @@
+{
+  "groups": 3,
+  "branches": 24,
+  "initial_real_candidates_per_group": 8,
+  "verified_future_policy_calls": 958,
+  "future_predicted_actions_stored": 383200,
+  "simulated_control_steps": 15197,
+  "all_targets_recomputed_from_model_actions": true,
+  "initial_real_state_unchanged": true,
+  "future_observations_are_simulated": true,
+  "successes": 7,
+  "press_stops": 12,
+  "local_links_verified": 12,
+  "external_requests": 0
+}

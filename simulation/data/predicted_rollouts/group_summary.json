@@ -1,0 +1,20 @@
+[
+  {
+    "group": "D_loop",
+    "success": 1,
+    "press_stop": 4,
+    "timeout": 3
+  },
+  {
+    "group": "H_loop",
+    "success": 6,
+    "press_stop": 1,
+    "timeout": 1
+  },
+  {
+    "group": "D_press",
+    "success": 0,
+    "press_stop": 7,
+    "timeout": 1
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "trial": "trial_1221_161330",
+    "first_height_loop_warning_s": null,
+    "height_loop_windows": 0,
+    "total_windows": 10
+  },
+  {
+    "trial": "trial_1221_161621",
+    "first_height_loop_warning_s": 17.656805992126465,
+    "height_loop_windows": 230,
+    "total_windows": 324
+  },
+  {
+    "trial": "trial_1221_165628",
+    "first_height_loop_warning_s": 48.65492844581604,
+    "height_loop_windows": 214,
+    "total_windows": 324
+  },
+  {
+    "trial": "trial_1221_154458",
+    "first_height_loop_warning_s": 74.07620811462402,
+    "height_loop_windows": 29,
+    "total_windows": 149
+  }
+]

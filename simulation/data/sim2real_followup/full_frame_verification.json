@@ -1,0 +1,11 @@
+{
+  "batches": 390,
+  "candidate_paths": 3120,
+  "predicted_actions": 156000,
+  "same_state_noise_across_conditions": true,
+  "image_hash_checks": 780,
+  "baseline_max_action_difference_vs_phase3": 0.0,
+  "baseline_max_action_difference_between_studies": 0.0,
+  "native_padding_encoder_min": -3.0,
+  "public_client_black_padding_encoder_min": -1.0
+}

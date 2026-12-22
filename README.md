@@ -51,6 +51,8 @@
 
 12월 22일에는 저장된 실물 관측으로 상태·난수를 고정하고 카메라 입력을 교차 비교했습니다. 실물 영상에서 작았던 수평 이동 예측이 시뮬레이션 영상으로 바꾸면 증가했습니다. 낮은 옆면 접근 위치에서도 초기 상승은 나왔지만 시뮬레이션에서 계속 관측하며 실행하면 이후 밀기도 발생했습니다. 추가 진단 27회에서 목표 정지 성공은 없었고, 9회는 윗면 누름으로 중단됐습니다. [높이 반복과 영상 차이를 분리한 실험 →](simulation/SIM2REAL_HEIGHT_ANALYSIS.md)
 
+이후 전체 영상·여백 전처리를 390배치로 비교하고, 실패 관측의 초기 8후보를 각각 따라가는 최대 60초 시뮬레이션 분기 24개도 실행했습니다. 첫 관측 이후에는 시뮬레이션 영상을 사용하므로 **실물 성공률이나 모델 순위로 해석하지 않습니다.** 누름·정체 검사 코드와 수치 자료도 함께 공개합니다. [후속 실험과 예측 경로 →](simulation/SIM2REAL_FOLLOWUP.md) · [두 RGB에서 최종 명령까지 →](simulation/INFERENCE_PIPELINE.md)
+
 ## 실험 결과가 바꾼 세 가지 결정
 
 | 관찰 | 다음 실험 | 확인한 결과 |
@@ -71,6 +73,7 @@ D와 F는 400회 중 6회 차이였습니다. 실물에서 관찰한 세 장면�
 | 시연은 어떻게 만들고 검증했나? | [시연 영상](simulation/README.md#시연-영상) · [데이터 버전과 실패 기록](simulation/DEMO_HISTORY.md) |
 | 모델의 어느 부분을 학습했나? | [LoRA와 동작 모델 학습](simulation/HOW_TRAINING_WORKS.md) · [체크포인트별 결과](simulation/RESULTS.md) |
 | 실물 환경은 어떻게 구성했나? | [UR5와 카메라 마운트 STL](hardware/README.md) · [카메라 배치](hardware/camera-observations.md) · [실물 시험 영상](simulation/RESULTS.md#7-실물-ur5-시험) |
+| 두 RGB 영상에서 최종 액션은 어떻게 나오나? | [입출력 차원·후보 선택·TCP 제어](simulation/INFERENCE_PIPELINE.md) · [추가 진단과 공개 CSV](simulation/SIM2REAL_FOLLOWUP.md) |
 
 이 저장소에는 초기 오프라인 추론 코드, 장비 설계, 실험 기록과 평가 자료가 있습니다. 추가 학습 코드 전체와 학습된 가중치는 포함하지 않습니다. [차트 다시 만들기](simulation/README.md#차트-다시-만들기)
 
