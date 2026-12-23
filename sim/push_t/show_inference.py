@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageTk
 
-from libero_input import BASE_X, TABLE_TOP_Z, model_image
+from libero_input import BASE_X, TABLE_TOP_Z, model_image, project
 from record import read_episode, read_frame
 
 FONT = "/usr/share/fonts/opentype/noto/NotoSansCJK-{}.ttc"
@@ -30,19 +30,6 @@ SCENES = [
     ("recorded", 667, "장면 1 · 손가락이 블록에 닿은 순간"),
     ("libero", 500, "장면 2 · 닿기 전, 카메라와 손을 학습 환경처럼 맞춤"),
 ]
-
-
-def project(camera, point, size):
-    """Pixel (u, v) of a world point in the upright, unmirrored square image."""
-    position = np.asarray(camera["position_m"], dtype=float)
-    forward = np.asarray(camera["target_m"], dtype=float) - position
-    forward /= np.linalg.norm(forward)
-    right = np.cross(forward, camera["up"])
-    right /= np.linalg.norm(right)
-    offset = np.asarray(point, dtype=float) - position
-    focal = size / 2 / np.tan(np.deg2rad(camera["fovy_deg"]) / 2)
-    depth = offset @ forward
-    return size / 2 + focal * (offset @ right) / depth, size / 2 - focal * (offset @ np.cross(right, forward)) / depth
 
 
 class Pages:

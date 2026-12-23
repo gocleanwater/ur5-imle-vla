@@ -51,6 +51,19 @@ def model_image(image):
     return np.asarray(square.resize((IMAGE_SIZE, IMAGE_SIZE), Image.Resampling.BOX))[:, ::-1].copy()
 
 
+def project(camera, point, size):
+    """Pixel (u, v) of a world point in the upright, unmirrored square image."""
+    position = np.asarray(camera["position_m"], dtype=float)
+    forward = np.asarray(camera["target_m"], dtype=float) - position
+    forward /= np.linalg.norm(forward)
+    right = np.cross(forward, camera["up"])
+    right /= np.linalg.norm(right)
+    offset = np.asarray(point, dtype=float) - position
+    focal = size / 2 / np.tan(np.deg2rad(camera["fovy_deg"]) / 2)
+    depth = offset @ forward
+    return size / 2 + focal * (offset @ right) / depth, size / 2 - focal * (offset @ np.cross(right, forward)) / depth
+
+
 def mirror_state(state):
     """State of the same scene reflected in the robot's x-z plane (y -> -y)."""
     reflect = np.diag([1, -1, 1])

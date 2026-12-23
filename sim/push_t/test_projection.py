@@ -1,6 +1,6 @@
 import numpy as np
 
-from show_inference import project
+from libero_input import project
 
 LIBERO_AGENTVIEW = {
     "position_m": [0.6586, 0.0, 1.6104],
