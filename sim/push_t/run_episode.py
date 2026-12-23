@@ -27,7 +27,7 @@ def touch_position(config):
     """TCP position at which the closed fingers just meet the centre of the bar's outer face."""
     block = config["block"]
     x, bar_y = block["initial_bar_center_xy_m"]
-    y = bar_y - block["bar_size_m"][1] / 2 - config["gripper"]["finger_half_width_m"]
+    y = bar_y - block["bar_size_m"][1] / 2 - config["gripper"]["finger_half_extent_y_m"]
     return [x, y, config["table"]["top_z_m"] + config["motion"]["tip_height_m"]]
 
 
@@ -54,11 +54,11 @@ def plan_tcp_path(config):
     return phases, np.concatenate(path)
 
 
-def solve_joint_targets(model, config, path):
+def solve_joint_targets(model, config, path, seed=None):
     """Damped least-squares IK along the path, each solve seeded by the previous one."""
     data = mujoco.MjData(model)  # planning copy, separate from the simulated state
     site = model.site("tcp").id
-    q = np.array(config["robot"]["ik_seed_rad"], dtype=float)
+    q = np.array(config["robot"]["ik_seed_rad"] if seed is None else seed, dtype=float)
     goal_quat = np.array(scene.TOOL_DOWN_WXYZ)
     jacobian, error, quat, inverse, delta = np.zeros((6, model.nv)), np.zeros(6), *np.zeros((3, 4))
     targets = []

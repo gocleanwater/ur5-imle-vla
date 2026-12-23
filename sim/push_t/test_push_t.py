@@ -296,6 +296,28 @@ def test_gripper_matches_the_manufacturer_specification(built):
     np.testing.assert_allclose(to_flange @ data.site("tcp").xmat.reshape(3, 3), np.eye(3), atol=1e-9)
 
 
+def test_wrist_camera_sees_the_gripper_level_from_the_robot_side(built):
+    import mujoco
+    from run_episode import solve_joint_targets
+
+    _, config, model = built
+    data = mujoco.MjData(model)
+    data.qpos[:6] = solve_joint_targets(model, config, [[0.5, -0.2, 0.1]])[0]
+    mujoco.mj_forward(model, data)
+    camera = data.camera("wrist")
+    axes = camera.xmat.reshape(3, 3)  # columns: image right, image up, backwards
+    position = camera.xpos - data.site("tcp").xpos
+    assert position[0] < -0.05 and position[1] == pytest.approx(0, abs=1e-5)
+    np.testing.assert_allclose(axes[2, 0], 0, atol=1e-5)  # the image is not rolled
+    left, right = sorted(
+        ((data.body(f"gripper_{side}_inner_finger").xpos - camera.xpos) @ axes for side in ("left", "right")),
+        key=lambda p: p[0],
+    )
+    assert left[0] == pytest.approx(-right[0], abs=1e-5)  # fingers left and right of the centre line
+    np.testing.assert_allclose(left[1:], right[1:], atol=1e-5)  # and at the same height
+    assert left[1] < 0  # in the lower half of the image
+
+
 def test_tcp_is_the_lowest_point_between_the_fingertips(built):
     import mujoco
     from run_episode import solve_joint_targets
@@ -316,12 +338,19 @@ def test_fingers_just_touch_the_bar_at_the_planned_touch_point(built):
 
     scene, config, model = built
     data = mujoco.MjData(model)
-    data.qpos[:6] = solve_joint_targets(model, config, [touch_position(config)])[0]
-    mujoco.mj_forward(model, data)
-    fingers = gripper_points(model, data, scene.geom_groups(model)["tool"])
-    body = gripper_points(model, data, scene.geom_groups(model)["gripper_body"])
+    groups = scene.geom_groups(model)
+
+    def touching(shift):
+        tcp = np.add(touch_position(config), [0, shift, 0])
+        data.qpos[:6] = solve_joint_targets(model, config, [tcp])[0]
+        mujoco.mj_forward(model, data)
+        pairs = [{model.geom(int(g)).name for g in contact.geom} for contact in data.contact]
+        return any("block_bar" in pair and pair & set(groups["tool"]) for pair in pairs)
+
+    assert not touching(-2e-4)
+    assert touching(2e-4)
+    body = gripper_points(model, data, groups["gripper_body"])
     bar = gripper_points(model, data, ["block_bar"])
-    assert fingers[:, 1].max() == pytest.approx(bar[:, 1].min(), abs=1e-4)
     assert body[:, 2].min() > bar[:, 2].max() + 0.005  # wider gripper parts pass above the block
 
 
@@ -343,7 +372,7 @@ def test_path_is_a_straight_clear_push_along_the_symmetry_axis(built):
     face_y = config["block"]["initial_bar_center_xy_m"][1] - config["block"]["bar_size_m"][1] / 2
     assert np.ptp(push[:, 0]) == 0 and np.ptp(push[:, 2]) == 0
     assert push[0, 0] == config["block"]["initial_bar_center_xy_m"][0]
-    assert push[-1, 1] + config["gripper"]["finger_half_width_m"] - face_y == pytest.approx(0.030)
+    assert push[-1, 1] + config["gripper"]["finger_half_extent_y_m"] - face_y == pytest.approx(0.030)
     assert path[:, 2].min() >= 0.01
     assert np.all(np.diff(path[:, 1]) >= 0)
 

@@ -1,3 +1,4 @@
 /runs/
 .codex-attachments/
 __pycache__/
+.DS_Store

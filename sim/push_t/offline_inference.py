@@ -122,7 +122,8 @@ def libero_view(metadata, rows, steps):
     with mujoco.Renderer(model, 256, 256) as renderer:
         for k in steps:
             data.qpos[:6] = rows[k]["joint_positions_rad"]
-            data.qpos[5] -= np.pi / 2  # the tool axis is vertical, so this only turns the hand
+            # the tool axis is vertical, so this only turns the hand to LIBERO's direction
+            data.qpos[5] -= np.deg2rad(config["gripper"]["yaw_in_tool0_deg"])
             data.qpos[6:9] = rows[k]["block_pose"]["position_m"]
             data.qpos[9:13] = rows[k]["block_pose"]["quaternion_wxyz"]
             mujoco.mj_forward(model, data)

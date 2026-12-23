@@ -9,6 +9,8 @@ from pathlib import Path
 import mujoco
 import numpy as np
 
+from block_geometry import to_world
+
 CONFIG_PATH = Path(__file__).with_name("fixed_scene.json")
 JOINT_NAMES = [
     "shoulder_pan_joint",
@@ -118,6 +120,11 @@ def block_start_position(config):
     return [*config["block"]["initial_bar_center_xy_m"], config["table"]["top_z_m"] + config["block"]["height_m"] / 2]
 
 
+def goal_quaternion(config):
+    half = config["goal"].get("yaw_rad", 0.0) / 2
+    return [float(np.cos(half)), 0.0, 0.0, float(np.sin(half))]
+
+
 def goal_position(config):
     return [*config["goal"]["bar_center_xy_m"], config["table"]["top_z_m"] + config["block"]["height_m"] / 2]
 
@@ -202,11 +209,12 @@ def build_spec(config):
             friction=block["friction"],
             rgba=[0.82, 0.24, 0.18, 1],
         )
-        goal_xy = np.add(config["goal"]["bar_center_xy_m"], position[:2])
+        goal_xy = to_world(position[:2], [*config["goal"]["bar_center_xy_m"], config["goal"].get("yaw_rad", 0.0)])
         world.add_geom(
             name=f"goal_{name}",
             type=mujoco.mjtGeom.mjGEOM_BOX,
             pos=[*goal_xy, goal_z],
+            quat=goal_quaternion(config),
             size=[size[0], size[1], 0.0005],
             contype=0,
             conaffinity=0,

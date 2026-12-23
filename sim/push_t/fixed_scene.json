@@ -16,9 +16,9 @@
     "com_from_flange_m": 0.06,
     "inertia_kgm2": {"finger_motion_axis": 0.00418, "finger_width_axis": 0.00508, "approach_axis": 0.00125},
     "coupling_thickness_m": 0.011,
-    "yaw_in_tool0_deg": 90,
+    "yaw_in_tool0_deg": 180,
     "tcp_from_flange_m": 0.174,
-    "finger_half_width_m": 0.011
+    "finger_half_extent_y_m": 0.0228
   },
   "table": {
     "center_xy_m": [0.45, 0.0],
@@ -55,10 +55,10 @@
       "fovy_deg": 45
     },
     "wrist": {
-      "position_m": [0.1, 0.06, 0.05],
-      "target_m": [0.0, -0.02, 0.15],
-      "up": [0, 0, -1],
-      "fovy_deg": 60
+      "position_m": [-0.068, 0.0, 0.049],
+      "target_m": [0.3546, 0.0, 0.9553],
+      "up": [-1, 0, 0],
+      "fovy_deg": 69
     }
   }
 }
