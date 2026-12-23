@@ -1,0 +1,7 @@
+model,spot,games,success,pressed,time_up,horizontal_loops,longest_hover_median_s
+D,D 막힌 자리,40,5,30,5,0,1.9
+D,R7D 막힌 자리,40,11,24,6,0,1.9
+D,처음 자리,40,10,30,0,0,2.1
+R7D,D 막힌 자리,40,5,24,11,0,1.9
+R7D,R7D 막힌 자리,40,8,29,2,0,2.0
+R7D,처음 자리,40,13,25,4,0,2.3

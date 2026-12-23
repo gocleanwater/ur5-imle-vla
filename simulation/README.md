@@ -12,7 +12,7 @@
 | 2라운드 | 실물 카메라·그리퍼 방향을 반영하고 실물 시연을 더해 77,000스텝까지 학습했다. | [데이터 구성과 평가](RESULTS.md#6-2라운드-전체-학습) |
 | 3라운드 | 윗면을 누르기 직전의 상태에서 전문가가 복구하는 시연을 수집했다. | [A–H 실험](../STORY.md#round3) · [최종 평가](RESULTS.md#최종-시험-한-번만) |
 | 실물 시험 이후 | 높이만 반복하고 밀지 못하는 원인을 영상·상태·후보로 나눠 진단했다. | [실물 원인 분석](sim2real/README.md) |
-| R7D | 배경을 섞은 영상으로 D를 5,000스텝 더 학습하고 실물에서 D와 비교했다. | [12월 23일 실물 시험](sim2real/REAL_ROBOT_1223.md) |
+| R7D | 배경을 섞은 영상으로 D를 5,000스텝 더 학습하고 실물에서 D와 비교했다. | [만든 과정](sim2real/R7D_TRAINING.md) · [12월 23일 실물 시험](sim2real/REAL_ROBOT_1223.md) · [수평 반복 분석](sim2real/HORIZONTAL_LOOP_1223.md) |
 
 ## 1라운드 저장본 고르기
 
@@ -66,6 +66,7 @@ python simulation/plots/plot_results.py             # 최종 평가 400회 (추�
 python simulation/plots/plot_height_diagnosis.py    # 높이 반복 진단 5장 (numpy, matplotlib)
 python simulation/plots/plot_sim2real_followup.py   # 실물 경로와 후속 실험 4장 (numpy, matplotlib)
 python simulation/plots/plot_real_1223.py           # 12월 23일 실물 경로 1장 (numpy, matplotlib)
+python simulation/plots/plot_loop_1223.py           # 수평 반복 분석 2장 (numpy, matplotlib)
 ```
 
 색과 글꼴은 [viz_style.py](plots/viz_style.py)에서 한꺼번에 바꿉니다. 한글 글꼴(Noto Sans CJK, 맑은 고딕, Apple SD 고딕 Neo 중 하나)이 필요합니다.
